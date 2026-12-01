@@ -1,0 +1,307 @@
+{
+  "estado": "CORRECTO",
+  "comparaciones": 60,
+  "pruebas": [
+    {
+      "prueba": "Cobertura I01",
+      "dax": 469,
+      "independiente": "469"
+    },
+    {
+      "prueba": "Cobertura I02",
+      "dax": 470,
+      "independiente": "470"
+    },
+    {
+      "prueba": "Cobertura I03",
+      "dax": 470,
+      "independiente": "470"
+    },
+    {
+      "prueba": "Cobertura I04",
+      "dax": 470,
+      "independiente": "470"
+    },
+    {
+      "prueba": "Cobertura I05",
+      "dax": 573,
+      "independiente": "573"
+    },
+    {
+      "prueba": "Cobertura I06",
+      "dax": 469,
+      "independiente": "469"
+    },
+    {
+      "prueba": "Cobertura I07",
+      "dax": 573,
+      "independiente": "573"
+    },
+    {
+      "prueba": "Cobertura I08",
+      "dax": 739,
+      "independiente": "739"
+    },
+    {
+      "prueba": "Cobertura I09",
+      "dax": 573,
+      "independiente": "573"
+    },
+    {
+      "prueba": "Cobertura I10",
+      "dax": 557,
+      "independiente": "557"
+    },
+    {
+      "prueba": "Cobertura I11",
+      "dax": 423,
+      "independiente": "423"
+    },
+    {
+      "prueba": "Cobertura I12",
+      "dax": 470,
+      "independiente": "470"
+    },
+    {
+      "prueba": "Cobertura I13",
+      "dax": 469,
+      "independiente": "469"
+    },
+    {
+      "prueba": "Cobertura I14",
+      "dax": 469,
+      "independiente": "469"
+    },
+    {
+      "prueba": "Cobertura I15",
+      "dax": 469,
+      "independiente": "469"
+    },
+    {
+      "prueba": "Cobertura I16",
+      "dax": 419,
+      "independiente": "419"
+    },
+    {
+      "prueba": "I01 Brecha ejecución y cobro",
+      "dax": 45.707903607993885,
+      "independiente": "45.70790360799388167092883556"
+    },
+    {
+      "prueba": "I02 PIM sobre emisión",
+      "dax": 80.2831858110279,
+      "independiente": "80.28318581102790822402653555"
+    },
+    {
+      "prueba": "I03 Recaudado por afecto",
+      "dax": 159.74997335611147,
+      "independiente": "159.7499733561114754314481078"
+    },
+    {
+      "prueba": "I04 PIM por afecto",
+      "dax": 165.50967786231445,
+      "independiente": "165.5096778623144633590595824"
+    },
+    {
+      "prueba": "I05 Diferencia relativa entre fuentes",
+      "dax": 0,
+      "independiente": "0"
+    },
+    {
+      "prueba": "I07 Ordinaria por caja",
+      "dax": 62.4032924112428,
+      "independiente": "62.40329241124279447490337272"
+    },
+    {
+      "prueba": "I08 Saldo sobre caja",
+      "dax": 1.0179387243924825,
+      "independiente": "1.017938724392482486355739016"
+    },
+    {
+      "prueba": "I09 Recuperación anterior por caja",
+      "dax": 34.0910430064713,
+      "independiente": "34.09104300647130484856988694"
+    },
+    {
+      "prueba": "Universo",
+      "dax": 1874,
+      "independiente": "1874"
+    },
+    {
+      "prueba": "Cobertura I14",
+      "dax": 25.02668089647812,
+      "independiente": "25.02668089647812166488794023"
+    },
+    {
+      "prueba": "Web n 0",
+      "dax": 420,
+      "independiente": "420"
+    },
+    {
+      "prueba": "Web cumplimiento 0",
+      "dax": 21.19047619047619,
+      "independiente": "21.19047619047619047619047619"
+    },
+    {
+      "prueba": "Web n 1",
+      "dax": 49,
+      "independiente": "49"
+    },
+    {
+      "prueba": "Web cumplimiento 1",
+      "dax": 44.89795918367347,
+      "independiente": "44.89795918367346938775510204"
+    },
+    {
+      "prueba": "A revisar",
+      "dax": 132,
+      "independiente": "132"
+    },
+    {
+      "prueba": "Solicitan",
+      "dax": 67,
+      "independiente": "67"
+    },
+    {
+      "prueba": "I15",
+      "dax": 50.75757575757576,
+      "independiente": "50.75757575757575757575757576"
+    },
+    {
+      "prueba": "Todos n10",
+      "dax": 557,
+      "independiente": "557"
+    },
+    {
+      "prueba": "Todos I10",
+      "dax": 1.2113744200286707,
+      "independiente": "1.211374420028670616059113829"
+    },
+    {
+      "prueba": "Todos n11",
+      "dax": 423,
+      "independiente": "423"
+    },
+    {
+      "prueba": "Todos I11",
+      "dax": -7.035836022291541,
+      "independiente": "-7.03583602229154305219492916"
+    },
+    {
+      "prueba": "Todos n12",
+      "dax": 470,
+      "independiente": "470"
+    },
+    {
+      "prueba": "Todos I12",
+      "dax": 5.206778390132342,
+      "independiente": "5.20677839013234040858732473"
+    },
+    {
+      "prueba": "Baja n10",
+      "dax": 186,
+      "independiente": "186"
+    },
+    {
+      "prueba": "Baja I10",
+      "dax": 0,
+      "independiente": "0"
+    },
+    {
+      "prueba": "Baja n11",
+      "dax": 141,
+      "independiente": "141"
+    },
+    {
+      "prueba": "Baja I11",
+      "dax": -11.376538970753977,
+      "independiente": "-11.37653897075397484454135987"
+    },
+    {
+      "prueba": "Baja n12",
+      "dax": 157,
+      "independiente": "157"
+    },
+    {
+      "prueba": "Baja I12",
+      "dax": 5.532439422616953,
+      "independiente": "5.53243942261695469962579946"
+    },
+    {
+      "prueba": "Media n10",
+      "dax": 185,
+      "independiente": "185"
+    },
+    {
+      "prueba": "Media I10",
+      "dax": 0,
+      "independiente": "0"
+    },
+    {
+      "prueba": "Media n11",
+      "dax": 141,
+      "independiente": "141"
+    },
+    {
+      "prueba": "Media I11",
+      "dax": -9.080724854578861,
+      "independiente": "-9.08072485457887257345143270"
+    },
+    {
+      "prueba": "Media n12",
+      "dax": 156,
+      "independiente": "156"
+    },
+    {
+      "prueba": "Media I12",
+      "dax": -0.9534077231780387,
+      "independiente": "-0.95340772317803756799168098"
+    },
+    {
+      "prueba": "Alta n10",
+      "dax": 186,
+      "independiente": "186"
+    },
+    {
+      "prueba": "Alta I10",
+      "dax": 6.774630749923241,
+      "independiente": "6.774630749923241367714982855"
+    },
+    {
+      "prueba": "Alta n11",
+      "dax": 141,
+      "independiente": "141"
+    },
+    {
+      "prueba": "Alta I11",
+      "dax": -6.297576131165343,
+      "independiente": "-6.29757613116533716121156875"
+    },
+    {
+      "prueba": "Alta n12",
+      "dax": 157,
+      "independiente": "157"
+    },
+    {
+      "prueba": "Alta I12",
+      "dax": 10.907238085128597,
+      "independiente": "10.90723808512858844266868458"
+    },
+    {
+      "prueba": "I16",
+      "dax": -0.31992771020870236,
+      "independiente": "-0.31992771020869545756235736"
+    },
+    {
+      "prueba": "Universo protegido de filtro web",
+      "dax": 1874,
+      "independiente": "1874"
+    },
+    {
+      "prueba": "Elegibles protegidos de filtro web",
+      "dax": 469,
+      "independiente": "469"
+    }
+  ],
+  "priorizados": 67
+}

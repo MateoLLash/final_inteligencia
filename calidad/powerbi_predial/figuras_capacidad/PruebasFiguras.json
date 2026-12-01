@@ -1,0 +1,59 @@
+﻿{
+    "estado":  "CORRECTO",
+    "pruebas":  [
+                    {
+                        "archivo":  "Lima_Carga_comparada_SVG.svg",
+                        "figura":  "Carga comparada SVG",
+                        "escenario":  "Lima",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "Lima_Conectividad_comparada_SVG.svg",
+                        "figura":  "Conectividad comparada SVG",
+                        "escenario":  "Lima",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "Lima_Peso_personal_comparado_SVG.svg",
+                        "figura":  "Peso personal comparado SVG",
+                        "escenario":  "Lima",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "Nacional_Carga_comparada_SVG.svg",
+                        "figura":  "Carga comparada SVG",
+                        "escenario":  "Nacional",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "Nacional_Conectividad_comparada_SVG.svg",
+                        "figura":  "Conectividad comparada SVG",
+                        "escenario":  "Nacional",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "Nacional_Peso_personal_comparado_SVG.svg",
+                        "figura":  "Peso personal comparado SVG",
+                        "escenario":  "Nacional",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "UnMunicipio_Carga_comparada_SVG.svg",
+                        "figura":  "Carga comparada SVG",
+                        "escenario":  "UnMunicipio",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "UnMunicipio_Conectividad_comparada_SVG.svg",
+                        "figura":  "Conectividad comparada SVG",
+                        "escenario":  "UnMunicipio",
+                        "xml":  "CORRECTO"
+                    },
+                    {
+                        "archivo":  "UnMunicipio_Peso_personal_comparado_SVG.svg",
+                        "figura":  "Peso personal comparado SVG",
+                        "escenario":  "UnMunicipio",
+                        "xml":  "CORRECTO"
+                    }
+                ]
+}

@@ -1,0 +1,15 @@
+﻿{
+    "schema":  "codex.powerbi.trustDebtLedger.v1",
+    "root":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "generated":  "2026-11-30T17:47:52",
+    "overallTrustScore":  0,
+    "releaseDecision":  "No-Go",
+    "debtItemCount":  0,
+    "releaseBlockerCount":  0,
+    "optionalEvidence":  [
+
+                         ],
+    "debtItems":  [
+
+                  ]
+}

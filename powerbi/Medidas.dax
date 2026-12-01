@@ -1,0 +1,106 @@
+// Medidas de la versión Spark Parquet. Identidad municipal: UBIGEO.
+
+PIA =
+IF(HASONEVALUE(DimAno[Ano]), SUM(FactPresupuesto[PIA]))
+
+PIM =
+IF(HASONEVALUE(DimAno[Ano]), SUM(FactPresupuesto[PIM]))
+
+Ingresos recaudados =
+SUM(FactRecaudacion[Recaudado])
+
+Avance de recaudacion =
+DIVIDE([Ingresos recaudados], [PIM])
+
+Recaudacion mensual =
+[Ingresos recaudados]
+
+Recaudacion acumulada =
+VAR AnoElegido = SELECTEDVALUE(DimAno[Ano])
+VAR FechaLimite = MAX(DimFecha[Fecha])
+RETURN
+IF(NOT ISBLANK(AnoElegido),
+    CALCULATE([Ingresos recaudados],
+        FILTER(ALL(DimFecha), DimFecha[Ano] = AnoElegido && DimFecha[Fecha] <= FechaLimite)))
+
+Variacion interanual =
+VAR AnoElegido = SELECTEDVALUE(DimAno[Ano])
+VAR MesCorte = SELECTEDVALUE(DimAno[MesComparacion], 12)
+VAR MesesElegidos = FILTER(VALUES(DimFecha[Mes]), DimFecha[Mes] <= MesCorte)
+VAR EntidadesActuales =
+    CALCULATETABLE(VALUES(FactRecaudacion[UBIGEO]), REMOVEFILTERS(DimFecha))
+VAR EntidadesAnteriores =
+    CALCULATETABLE(VALUES(FactRecaudacion[UBIGEO]),
+        REMOVEFILTERS(DimAno), REMOVEFILTERS(DimFecha),
+        TREATAS({AnoElegido - 1}, DimAno[Ano]))
+VAR EntidadesComunes = INTERSECT(EntidadesActuales, EntidadesAnteriores)
+VAR ActualComparable =
+    CALCULATE([Ingresos recaudados], TREATAS(EntidadesComunes, FactRecaudacion[UBIGEO]), KEEPFILTERS(TREATAS(MesesElegidos, DimFecha[Mes])))
+VAR AnteriorComparable =
+    CALCULATE([Ingresos recaudados], REMOVEFILTERS(DimAno), REMOVEFILTERS(DimFecha),
+        TREATAS({AnoElegido - 1}, DimAno[Ano]),
+        TREATAS(MesesElegidos, DimFecha[Mes]),
+        TREATAS(EntidadesComunes, FactRecaudacion[UBIGEO]))
+RETURN IF(NOT ISBLANK(AnoElegido), DIVIDE(ActualComparable - AnteriorComparable, AnteriorComparable))
+
+Participacion del mes =
+DIVIDE([Ingresos recaudados], CALCULATE([Ingresos recaudados], ALLSELECTED(DimFecha)))
+
+Recaudacion por fuente =
+[Ingresos recaudados]
+
+Recaudacion por rubro =
+[Ingresos recaudados]
+
+Participacion del rubro =
+DIVIDE([Ingresos recaudados], CALCULATE([Ingresos recaudados], ALLSELECTED(DimRubro)))
+
+Participacion de impuestos =
+VAR Impuestos = CALCULATE([Ingresos recaudados], FILTER(ALL(DimGenerica), DimGenerica[Generica] = "1"))
+VAR TotalIngresos = CALCULATE([Ingresos recaudados], REMOVEFILTERS(DimGenerica))
+RETURN DIVIDE(Impuestos, TotalIngresos)
+
+Recaudacion por municipalidad =
+[Ingresos recaudados]
+
+Avance por municipalidad =
+[Avance de recaudacion]
+
+Brecha frente al PIM =
+[PIM] - [Ingresos recaudados]
+
+Municipalidades con recaudacion =
+COUNTROWS(FILTER(VALUES(DimMunicipalidad[UBIGEO]), CALCULATE([Ingresos recaudados]) > 0))
+
+Predial del ejercicio actual =
+IF(HASONEVALUE(DimAno[Ano]), SUM(FactPredialAnual[ActualOrdinaria]) + SUM(FactPredialAnual[ActualCoactiva]))
+
+Predial de ejercicios anteriores =
+IF(HASONEVALUE(DimAno[Ano]), SUM(FactPredialAnual[AnteriorOrdinaria]) + SUM(FactPredialAnual[AnteriorCoactiva]))
+
+Predial total reportado =
+[Predial del ejercicio actual] + [Predial de ejercicios anteriores]
+
+Participacion recuperacion anterior =
+DIVIDE([Predial de ejercicios anteriores], [Predial total reportado])
+
+Saldo ordinario =
+IF(HASONEVALUE(DimAno[Ano]), SUM(FactSaldosPredial[SaldoOrdinario]))
+
+Saldo coactivo =
+IF(HASONEVALUE(DimAno[Ano]), SUM(FactSaldosPredial[SaldoCoactivo]))
+
+Saldo predial total =
+[Saldo ordinario] + [Saldo coactivo]
+
+Participacion saldo coactivo =
+DIVIDE([Saldo coactivo], [Saldo predial total])
+
+Municipalidades con reporte predial =
+DISTINCTCOUNT(FactPredialAnual[UBIGEO])
+
+Municipalidades con reporte de saldos =
+DISTINCTCOUNT(FactSaldosPredial[UBIGEO])
+
+Cobertura predial parcial =
+COUNTROWS(FILTER(FactPredialAnual, FactPredialAnual[MesesReportados] < 12))

@@ -1,0 +1,23 @@
+{
+  "RECAUDACION": {
+    "aplicacion": 2023,
+    "periodo": 1,
+    "formularios": [
+      "7"
+    ]
+  },
+  "EMISION": {
+    "aplicacion": 2023,
+    "periodo": 1,
+    "formularios": [
+      "6"
+    ]
+  },
+  "SALDOS": {
+    "aplicacion": 2024,
+    "periodo": 2,
+    "formularios": [
+      "8"
+    ]
+  }
+}

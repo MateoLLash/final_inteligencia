@@ -1,0 +1,36 @@
+﻿{
+    "schema":  "codex.powerbi.rlsLeakage.v1",
+    "root":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "generated":  "2026-11-30T17:07:57",
+    "mode":  "DraftOnly",
+    "rolesPath":  "",
+    "roleTestCount":  1,
+    "highRiskCount":  1,
+    "signals":  [
+
+                ],
+    "roleTests":  [
+                      {
+                          "roleName":  "RLS role draft",
+                          "tableName":  "CandidateTable",
+                          "source":  "DraftFallback",
+                          "sourcePath":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+                          "filterExpression":  "",
+                          "daxTestQueryDrafts":  [
+                                                     "EVALUATE ROW(\"role\", \"RLS role draft\", \"visibleRows\", CALCULATE(COUNTROWS(\u0027CandidateTable\u0027)))",
+                                                     "EVALUATE TOPN(50, SUMMARIZE(\u0027CandidateTable\u0027, \u0027CandidateTable\u0027[RLS validation column]))"
+                                                 ],
+                          "expectedPolicy":  {
+                                                 "filterExpression":  "",
+                                                 "note":  "Policy inferred from TMDL/model metadata; confirm expected allowed and denied slices before release."
+                                             },
+                          "leakageRisk":  "High",
+                          "status":  "Draft",
+                          "releaseGateImpact":  "Block release until RLS policy is specified and live validation passes."
+                      }
+                  ],
+    "liveValidationResults":  [
+
+                              ],
+    "releaseGateImpact":  "Blocked until RLS expectations are specified and validated."
+}

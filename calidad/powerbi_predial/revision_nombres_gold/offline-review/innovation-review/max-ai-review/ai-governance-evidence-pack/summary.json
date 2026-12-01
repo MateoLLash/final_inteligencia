@@ -1,0 +1,13 @@
+﻿{
+    "schema":  "codex.powerbi.aiGovernanceEvidencePack.v1",
+    "generated":  "2026-11-30T17:48:52",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "outputDirectory":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\revision_nombres_gold\\offline-review\\innovation-review\\max-ai-review\\ai-governance-evidence-pack",
+    "releaseDecision":  "No-Go",
+    "aiSuggestionCount":  0,
+    "acceptedCount":  0,
+    "rejectedCount":  0,
+    "signoffGapCount":  1,
+    "residualRiskCount":  3,
+    "changeJournalStatus":  null
+}

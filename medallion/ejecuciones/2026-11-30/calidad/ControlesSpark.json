@@ -1,0 +1,82 @@
+[
+  {
+    "regla": "PK_GESTION_RENAMU2022",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PREDIAL_CLASIFICADOR",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_PREDIAL_SIAF2022",
+    "resultado": "CUMPLE",
+    "detalle": "1567 filas / 1567 claves"
+  },
+  {
+    "regla": "PREDIAL_SIAF_UBIGEO",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PREDIAL_SIAF_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_PREDIAL_FORMULARIOS",
+    "resultado": "CUMPLE",
+    "detalle": "98 filas / 98 claves"
+  },
+  {
+    "regla": "PREDIAL_ANUAL_RECAUDACION",
+    "resultado": "CUMPLE",
+    "detalle": "Falta resumen anual; no imputar otro corte"
+  },
+  {
+    "regla": "PREDIAL_CONFLICTOS_RECAUDACION",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PREDIAL_ANUAL_EMISION",
+    "resultado": "CUMPLE",
+    "detalle": "Falta resumen anual; no imputar otro corte"
+  },
+  {
+    "regla": "PREDIAL_CONFLICTOS_EMISION",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PREDIAL_ANUAL_SALDOS",
+    "resultado": "CUMPLE",
+    "detalle": "Falta resumen anual; no imputar otro corte"
+  },
+  {
+    "regla": "PREDIAL_CONFLICTOS_SALDOS",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_PREDIAL_SIS2022",
+    "resultado": "CUMPLE",
+    "detalle": "836 filas / 836 claves"
+  },
+  {
+    "regla": "PK_PREDIAL_DIM_REFERENCIA",
+    "resultado": "CUMPLE",
+    "detalle": "1894 filas / 1894 claves"
+  },
+  {
+    "regla": "PK_PREDIAL_INTEGRADO2022",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PREDIAL_UNIVERSO_CONSERVADO",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  }
+]

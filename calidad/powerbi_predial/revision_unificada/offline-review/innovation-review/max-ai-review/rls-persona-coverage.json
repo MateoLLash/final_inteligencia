@@ -1,0 +1,18 @@
+﻿{
+    "schema":  "codex.powerbi.rlsPersonaCoverageMatrix.v1",
+    "generated":  "2026-11-30T17:14:21",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "personaCount":  1,
+    "coverageGapCount":  0,
+    "personas":  [
+                     {
+                         "persona":  "RLS role draft",
+                         "table":  "CandidateTable",
+                         "hasPositiveTest":  true,
+                         "hasNegativeTest":  true,
+                         "visualReferenceCount":  0,
+                         "coverageStatus":  "Covered",
+                         "releaseGateImpact":  "Block release until RLS policy is specified and live validation passes."
+                     }
+                 ]
+}

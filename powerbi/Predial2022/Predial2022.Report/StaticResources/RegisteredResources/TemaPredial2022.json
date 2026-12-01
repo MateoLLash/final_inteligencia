@@ -1,0 +1,59 @@
+{
+  "name": "Predial · Atlántico",
+  "dataColors": [
+    "#00A79D",
+    "#4E75D9",
+    "#ED786B",
+    "#F3B34C",
+    "#8C77C7",
+    "#55BCD5",
+    "#90C7B5"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#20334D",
+  "tableAccent": "#00A79D",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#20334D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#65778C"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#20334D"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E1E8F0"
+              }
+            },
+            "radius": 12
+          }
+        ]
+      }
+    }
+  }
+}

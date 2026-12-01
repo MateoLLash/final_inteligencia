@@ -1,0 +1,34 @@
+{
+  "run": "2026-11-30",
+  "estado": "CORRECTO",
+  "publicado": true,
+  "municipalidades": 1874,
+  "comparaciones_celda": 89952,
+  "elegibles": {
+    "1": 469,
+    "2": 470,
+    "3": 470,
+    "4": 470,
+    "5": 573,
+    "6": 469,
+    "7": 573,
+    "8": 739,
+    "9": 573,
+    "10": 557,
+    "11": 423,
+    "12": 470,
+    "13": 469,
+    "14": 469,
+    "15": 469,
+    "16": 419
+  },
+  "observaciones_personal": 14,
+  "revisar_cobro_emision": 35,
+  "tablasGold": {
+    "DimGestion2022": 1874,
+    "FactSiafPredial2022": 1567,
+    "FactSismeprePredial2022": 836,
+    "FactPredialIntegrado2022": 1874
+  },
+  "perfilSHA256": "3508c51a887eca73dbfcf0ef91c0f67b15a07392511f006dca3297e17fb9e7b9"
+}

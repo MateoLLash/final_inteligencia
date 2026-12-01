@@ -1,0 +1,29 @@
+﻿[
+    {
+        "Type":  "PBIP",
+        "Name":  "Predial2022.pbip",
+        "FullName":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022\\Predial2022.pbip",
+        "RelativePath":  "Predial2022.pbip",
+        "SizeKB":  0.2,
+        "LastWriteTime":  "\/Date(1796076300680)\/",
+        "EditableText":  true
+    },
+    {
+        "Type":  "PBISM",
+        "Name":  "definition.pbism",
+        "FullName":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022\\Predial2022.SemanticModel\\definition.pbism",
+        "RelativePath":  "Predial2022.SemanticModel\\definition.pbism",
+        "SizeKB":  0.1,
+        "LastWriteTime":  "\/Date(1796076299657)\/",
+        "EditableText":  true
+    },
+    {
+        "Type":  "BIM",
+        "Name":  "model.bim",
+        "FullName":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022\\Predial2022.SemanticModel\\model.bim",
+        "RelativePath":  "Predial2022.SemanticModel\\model.bim",
+        "SizeKB":  76,
+        "LastWriteTime":  "\/Date(1796076299654)\/",
+        "EditableText":  true
+    }
+]

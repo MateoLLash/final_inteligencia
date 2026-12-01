@@ -1,0 +1,17 @@
+{
+  "run": "2026-11-17_migracion_spark",
+  "datos": "VALIDADOS_Y_PUBLICADOS",
+  "controlesCarga": 203,
+  "fallas": 0,
+  "pruebasIndependientes": 76,
+  "powerbi": "PARQUET_CONFIGURADO_PENDIENTE_ACTUALIZACION_DESKTOP",
+  "referenciasModeloVerificadas": 322,
+  "documentoWord": "documentacion/Proyecto_municipal_PySpark.docx",
+  "paginasWordRevisadas": 6,
+  "limites": [
+    "271 municipalidades sin categoria",
+    "2026 parcial",
+    "BD_Muestra_2022_0.xlsx ausente",
+    "Control del escritorio no disponible para actualizar Power BI"
+  ]
+}

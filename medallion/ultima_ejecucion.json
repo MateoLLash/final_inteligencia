@@ -1,0 +1,30 @@
+{
+  "run": "2026-11-17_migracion_spark",
+  "motor": "PySpark",
+  "estado": "PUBLICADO_LOCAL",
+  "directorio": "medallion/ejecuciones/2026-11-17_migracion_spark",
+  "silver": "medallion/silver",
+  "gold": "medallion/gold",
+  "formato": "Parquet",
+  "pkMunicipal": "ubigeo",
+  "anos": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}

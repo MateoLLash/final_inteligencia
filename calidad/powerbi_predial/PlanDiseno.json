@@ -1,0 +1,25 @@
+{
+  "estado": "BORRADOR_PBIP_PENDIENTE_VALIDACION_DESKTOP",
+  "modelo": "Predial2022",
+  "fuente": "Gold Parquet local",
+  "tablas": 20,
+  "medidas": 87,
+  "paginas": 6,
+  "visuales": 140,
+  "nativos": [
+    "card",
+    "clusteredBarChart",
+    "clusteredColumnChart",
+    "donutChart",
+    "scatterChart",
+    "slicer",
+    "tableEx",
+    "textbox"
+  ],
+  "reglas": [
+    "Medianas municipales; razones almacenadas en puntos porcentuales, formato sin multiplicación adicional.",
+    "n mínimo por grupo=10; faltantes permanecen BLANK.",
+    "Cobertura ignora filtros de capacidad y conserva filtros territoriales/categoría.",
+    "Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "estado": "FORMATO_Y_COMENTARIOS_APLICADOS",
+  "formateador": "Black 25.1.0 con destino Python 3.8",
+  "archivos": 13,
+  "comprobacion": "AST equivalente excluyendo docstrings y normalizando agrupacion de imports; mismos calculos, consultas y operaciones",
+  "detalle": [
+    {
+      "archivo": "pipelines/spark/comun.py",
+      "lineasAntes": 64,
+      "lineasAhora": 131,
+      "logicaASTSinCambios": true,
+      "sha256": "aaa253839f84388d0a81d76eef780521b52bf3eafc3e606ac6aca046a7b8243e"
+    },
+    {
+      "archivo": "pipelines/spark/conceptos.py",
+      "lineasAntes": 10,
+      "lineasAhora": 22,
+      "logicaASTSinCambios": true,
+      "sha256": "abc55745ec0250d5fa2db0fd53c2dafb107cd8b096bc8789927ce37c3aa8ffcb"
+    },
+    {
+      "archivo": "pipelines/spark/consultar_auditoria.py",
+      "lineasAntes": 31,
+      "lineasAhora": 40,
+      "logicaASTSinCambios": true,
+      "sha256": "a4c3544a23efd9075bb5adcbae45ebc467640d0c3e1bee086ba040a96daf7c57"
+    },
+    {
+      "archivo": "pipelines/spark/descargar.py",
+      "lineasAntes": 62,
+      "lineasAhora": 143,
+      "logicaASTSinCambios": true,
+      "sha256": "8e95702b6c66db4cfc125baefc6a02bdd79bf96c3d08c312d3887b4280063961"
+    },
+    {
+      "archivo": "pipelines/spark/ejecutar.py",
+      "lineasAntes": 31,
+      "lineasAhora": 72,
+      "logicaASTSinCambios": true,
+      "sha256": "b1827f91ee8778a2c3a90073cddd67f199dee9de8d23ff45881e62737fec89d0"
+    },
+    {
+      "archivo": "pipelines/spark/ingesta.py",
+      "lineasAntes": 78,
+      "lineasAhora": 167,
+      "logicaASTSinCambios": true,
+      "sha256": "f92a2c2995075606a2ec9f670c147db64776dc0fbe22be11dd9b64d00113c69c"
+    },
+    {
+      "archivo": "pipelines/spark/inspeccionar.py",
+      "lineasAntes": 19,
+      "lineasAhora": 50,
+      "logicaASTSinCambios": true,
+      "sha256": "5493d58dcb27e9e682eec04e4ba8d00ab62b4fec1fd2b142c0f435ae885b4b2c"
+    },
+    {
+      "archivo": "pipelines/spark/oro.py",
+      "lineasAntes": 73,
+      "lineasAhora": 285,
+      "logicaASTSinCambios": true,
+      "sha256": "eb20bfda103e8684ebc00176cc1f81082cf7b87f9856cd121b00b5fba3027149"
+    },
+    {
+      "archivo": "pipelines/spark/plata.py",
+      "lineasAntes": 164,
+      "lineasAhora": 544,
+      "logicaASTSinCambios": true,
+      "sha256": "f89196fd03b772de8583283f9d00fd48e7041d7ff2a6133a3026e2b08bb39530"
+    },
+    {
+      "archivo": "pipelines/spark/pruebas_operacion.py",
+      "lineasAntes": 80,
+      "lineasAhora": 157,
+      "logicaASTSinCambios": true,
+      "sha256": "d5d065150197661f267cb4349263d9615db13088e12e5a419453ac6e03fdc01e"
+    },
+    {
+      "archivo": "pipelines/spark/publicar.py",
+      "lineasAntes": 42,
+      "lineasAhora": 93,
+      "logicaASTSinCambios": true,
+      "sha256": "6cf990ac1fa20fe993b67836c4dfa2f5b70b53979efa46ab2d3ada2d59d5cbb2"
+    },
+    {
+      "archivo": "pipelines/spark/reconstruir_auditoria.py",
+      "lineasAntes": 38,
+      "lineasAhora": 67,
+      "logicaASTSinCambios": true,
+      "sha256": "b5d6ba1c181340357e9b60ff8e623cc47545abd16bc16bc90f87e5ac2dce7ebd"
+    },
+    {
+      "archivo": "pipelines/spark/verificar.py",
+      "lineasAntes": 50,
+      "lineasAhora": 136,
+      "logicaASTSinCambios": true,
+      "sha256": "7393638d1d2a70492ccbd0c8d04b2eed511e300770dedf21d2529b9d93cda166"
+    }
+  ],
+  "compilacionDocker": "CORRECTA",
+  "pruebasOperacion": 6
+}

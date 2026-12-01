@@ -1,0 +1,1196 @@
+{
+  "silver": {
+    "auditoria": {
+      "filas": 29,
+      "columnas": [
+        {
+          "nombre": "fuente",
+          "tipo": "string"
+        },
+        {
+          "nombre": "archivo_bronze",
+          "tipo": "string"
+        },
+        {
+          "nombre": "sha256",
+          "tipo": "string"
+        },
+        {
+          "nombre": "bytes",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "carga_utc",
+          "tipo": "timestamp"
+        },
+        {
+          "nombre": "segundos",
+          "tipo": "double"
+        },
+        {
+          "nombre": "estado",
+          "tipo": "string"
+        },
+        {
+          "nombre": "errores",
+          "tipo": "string"
+        },
+        {
+          "nombre": "origen_tiempo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "manifiesto",
+          "tipo": "string"
+        },
+        {
+          "nombre": "ruta_actual",
+          "tipo": "string"
+        }
+      ]
+    },
+    "candidatos_pendientes": {
+      "filas": 702,
+      "columnas": [
+        {
+          "nombre": "nombre_clave",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Municipalidad",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "fila_origen",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "n_categorias",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "n_candidatos",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "estado",
+          "tipo": "string"
+        }
+      ]
+    },
+    "cortes_sismepre": {
+      "filas": 65,
+      "columnas": [
+        {
+          "nombre": "ANO_ESTADISTICA",
+          "tipo": "string"
+        },
+        {
+          "nombre": "ANO_APLICACION",
+          "tipo": "string"
+        },
+        {
+          "nombre": "PERIODO",
+          "tipo": "string"
+        },
+        {
+          "nombre": "FORMULARIO_ID",
+          "tipo": "string"
+        },
+        {
+          "nombre": "MES_ESTADISTICA",
+          "tipo": "string"
+        },
+        {
+          "nombre": "rol_seleccionado",
+          "tipo": "string"
+        },
+        {
+          "nombre": "modo",
+          "tipo": "string"
+        }
+      ]
+    },
+    "dim_anio": {
+      "filas": 18,
+      "columnas": [
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        },
+        {
+          "nombre": "mes_corte",
+          "tipo": "int"
+        }
+      ]
+    },
+    "dim_municipalidad": {
+      "filas": 1894,
+      "columnas": [
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "sec_ejec",
+          "tipo": "string"
+        },
+        {
+          "nombre": "municipalidad",
+          "tipo": "string"
+        },
+        {
+          "nombre": "departamento",
+          "tipo": "string"
+        },
+        {
+          "nombre": "provincia",
+          "tipo": "string"
+        },
+        {
+          "nombre": "distrito",
+          "tipo": "string"
+        },
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        },
+        {
+          "nombre": "filas_categoria_origen",
+          "tipo": "string"
+        },
+        {
+          "nombre": "categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "estado_categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "presente_renamu_2022",
+          "tipo": "string"
+        }
+      ]
+    },
+    "fact_siaf": {
+      "filas": 12725126,
+      "columnas": [
+        {
+          "nombre": "mes",
+          "tipo": "int"
+        },
+        {
+          "nombre": "nivel_gobierno",
+          "tipo": "string"
+        },
+        {
+          "nombre": "nivel_gobierno_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "sector",
+          "tipo": "string"
+        },
+        {
+          "nombre": "sector_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "pliego",
+          "tipo": "string"
+        },
+        {
+          "nombre": "pliego_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "sec_ejec",
+          "tipo": "string"
+        },
+        {
+          "nombre": "ejecutora",
+          "tipo": "string"
+        },
+        {
+          "nombre": "ejecutora_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "departamento_ejecutora",
+          "tipo": "string"
+        },
+        {
+          "nombre": "departamento_ejecutora_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "provincia_ejecutora",
+          "tipo": "string"
+        },
+        {
+          "nombre": "provincia_ejecutora_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "distrito_ejecutora",
+          "tipo": "string"
+        },
+        {
+          "nombre": "distrito_ejecutora_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "fuente_financiamiento",
+          "tipo": "string"
+        },
+        {
+          "nombre": "fuente_financiamiento_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "rubro",
+          "tipo": "string"
+        },
+        {
+          "nombre": "rubro_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "tipo_recurso",
+          "tipo": "string"
+        },
+        {
+          "nombre": "tipo_recurso_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "generica",
+          "tipo": "string"
+        },
+        {
+          "nombre": "generica_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "subgenerica",
+          "tipo": "string"
+        },
+        {
+          "nombre": "subgenerica_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "subgenerica_det",
+          "tipo": "string"
+        },
+        {
+          "nombre": "subgenerica_det_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "especifica",
+          "tipo": "string"
+        },
+        {
+          "nombre": "especifica_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "especifica_det",
+          "tipo": "string"
+        },
+        {
+          "nombre": "especifica_det_nombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "monto_pia",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "monto_pim",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "monto_recaudado",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "_source_file",
+          "tipo": "string"
+        },
+        {
+          "nombre": "_ingest_ts",
+          "tipo": "timestamp"
+        },
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        }
+      ]
+    },
+    "fact_sismepre": {
+      "filas": 22404,
+      "columnas": [
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "rol",
+          "tipo": "string"
+        },
+        {
+          "nombre": "mon_recaudactual_ordin",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_recaudactual_coac",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_recaudanter_ordi",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_recaudanter_coac",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_saldopredial_ord",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_saldopredial_coac",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_emisionpredial_afecto",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "sec_ejec",
+          "tipo": "string"
+        },
+        {
+          "nombre": "ano_aplicacion",
+          "tipo": "int"
+        },
+        {
+          "nombre": "periodo",
+          "tipo": "int"
+        },
+        {
+          "nombre": "formulario",
+          "tipo": "string"
+        },
+        {
+          "nombre": "definicion",
+          "tipo": "string"
+        },
+        {
+          "nombre": "modo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "mes_corte",
+          "tipo": "int"
+        },
+        {
+          "nombre": "_source_file",
+          "tipo": "string"
+        },
+        {
+          "nombre": "_ingest_ts",
+          "tipo": "timestamp"
+        },
+        {
+          "nombre": "meses_reportados",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "corte",
+          "tipo": "string"
+        },
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        }
+      ]
+    },
+    "municipalidades_sin_categoria": {
+      "filas": 271,
+      "columnas": [
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "sec_ejec",
+          "tipo": "string"
+        },
+        {
+          "nombre": "municipalidad",
+          "tipo": "string"
+        },
+        {
+          "nombre": "departamento",
+          "tipo": "string"
+        },
+        {
+          "nombre": "provincia",
+          "tipo": "string"
+        },
+        {
+          "nombre": "distrito",
+          "tipo": "string"
+        },
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        },
+        {
+          "nombre": "filas_categoria_origen",
+          "tipo": "string"
+        },
+        {
+          "nombre": "categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "estado_categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "presente_renamu_2022",
+          "tipo": "string"
+        }
+      ]
+    },
+    "renamu_identificacion_2022": {
+      "filas": 1874,
+      "columnas": [
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "departamento",
+          "tipo": "string"
+        },
+        {
+          "nombre": "provincia",
+          "tipo": "string"
+        },
+        {
+          "nombre": "distrito",
+          "tipo": "string"
+        },
+        {
+          "nombre": "tipo_municipal_codigo",
+          "tipo": "string"
+        }
+      ]
+    },
+    "sismepre_detalle": {
+      "filas": 42582,
+      "columnas": [
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "mes",
+          "tipo": "int"
+        },
+        {
+          "nombre": "ano_aplicacion",
+          "tipo": "int"
+        },
+        {
+          "nombre": "periodo",
+          "tipo": "int"
+        },
+        {
+          "nombre": "sec_ejec",
+          "tipo": "string"
+        },
+        {
+          "nombre": "formulario",
+          "tipo": "string"
+        },
+        {
+          "nombre": "rol",
+          "tipo": "string"
+        },
+        {
+          "nombre": "modo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "definicion",
+          "tipo": "string"
+        },
+        {
+          "nombre": "_source_file",
+          "tipo": "string"
+        },
+        {
+          "nombre": "_ingest_ts",
+          "tipo": "timestamp"
+        },
+        {
+          "nombre": "mon_recaudactual_ordin",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_recaudactual_coac",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_recaudanter_ordi",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_recaudanter_coac",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_saldopredial_ord",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_saldopredial_coac",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "mon_emisionpredial_afecto",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        }
+      ]
+    },
+    "trazabilidad_categorias": {
+      "filas": 2325,
+      "columnas": [
+        {
+          "nombre": "nombre_clave",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Municipalidad",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "fila_origen",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "n_categorias",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "ubigeo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "n_candidatos",
+          "tipo": "bigint"
+        },
+        {
+          "nombre": "estado",
+          "tipo": "string"
+        }
+      ]
+    }
+  },
+  "gold": {
+    "DimAno": {
+      "filas": 18,
+      "columnas": [
+        {
+          "nombre": "Ano",
+          "tipo": "int"
+        },
+        {
+          "nombre": "MesCorteSIAF",
+          "tipo": "int"
+        },
+        {
+          "nombre": "MesComparacion",
+          "tipo": "int"
+        },
+        {
+          "nombre": "EstadoSIAF",
+          "tipo": "string"
+        }
+      ]
+    },
+    "DimFecha": {
+      "filas": 6574,
+      "columnas": [
+        {
+          "nombre": "Fecha",
+          "tipo": "date"
+        },
+        {
+          "nombre": "Ano",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Mes",
+          "tipo": "int"
+        },
+        {
+          "nombre": "MesNombre",
+          "tipo": "string"
+        },
+        {
+          "nombre": "AnoMes",
+          "tipo": "string"
+        }
+      ]
+    },
+    "DimFuente": {
+      "filas": 4,
+      "columnas": [
+        {
+          "nombre": "Fuente",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Nombre",
+          "tipo": "string"
+        }
+      ]
+    },
+    "DimGenerica": {
+      "filas": 9,
+      "columnas": [
+        {
+          "nombre": "Generica",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Nombre",
+          "tipo": "string"
+        }
+      ]
+    },
+    "DimMunicipalidad": {
+      "filas": 1894,
+      "columnas": [
+        {
+          "nombre": "UBIGEO",
+          "tipo": "string"
+        },
+        {
+          "nombre": "SEC_EJEC",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Municipalidad",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Departamento",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Provincia",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Distrito",
+          "tipo": "string"
+        },
+        {
+          "nombre": "AnoReferencia",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "EstadoCategoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "PresenteRENAMU2022",
+          "tipo": "string"
+        }
+      ]
+    },
+    "DimRubro": {
+      "filas": 6,
+      "columnas": [
+        {
+          "nombre": "Rubro",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Nombre",
+          "tipo": "string"
+        }
+      ]
+    },
+    "FactPredialAnual": {
+      "filas": 8763,
+      "columnas": [
+        {
+          "nombre": "Ano",
+          "tipo": "int"
+        },
+        {
+          "nombre": "UBIGEO",
+          "tipo": "string"
+        },
+        {
+          "nombre": "SEC_EJEC",
+          "tipo": "string"
+        },
+        {
+          "nombre": "AnoAplicacion",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Periodo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Corte",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Formulario",
+          "tipo": "string"
+        },
+        {
+          "nombre": "MesesReportados",
+          "tipo": "int"
+        },
+        {
+          "nombre": "MesCorte",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Definicion",
+          "tipo": "string"
+        },
+        {
+          "nombre": "ActualOrdinaria",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "ActualCoactiva",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "AnteriorOrdinaria",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "AnteriorCoactiva",
+          "tipo": "decimal(24,2)"
+        }
+      ]
+    },
+    "FactPresupuesto": {
+      "filas": 421897,
+      "columnas": [
+        {
+          "nombre": "Ano",
+          "tipo": "int"
+        },
+        {
+          "nombre": "UBIGEO",
+          "tipo": "string"
+        },
+        {
+          "nombre": "SEC_EJEC",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Fuente",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Rubro",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Generica",
+          "tipo": "string"
+        },
+        {
+          "nombre": "PIA",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "PIM",
+          "tipo": "decimal(24,2)"
+        }
+      ]
+    },
+    "FactRecaudacion": {
+      "filas": 3156198,
+      "columnas": [
+        {
+          "nombre": "Ano",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Mes",
+          "tipo": "int"
+        },
+        {
+          "nombre": "UBIGEO",
+          "tipo": "string"
+        },
+        {
+          "nombre": "SEC_EJEC",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Fuente",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Rubro",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Generica",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Fecha",
+          "tipo": "date"
+        },
+        {
+          "nombre": "Recaudado",
+          "tipo": "decimal(24,2)"
+        }
+      ]
+    },
+    "FactSaldosPredial": {
+      "filas": 7354,
+      "columnas": [
+        {
+          "nombre": "Ano",
+          "tipo": "int"
+        },
+        {
+          "nombre": "UBIGEO",
+          "tipo": "string"
+        },
+        {
+          "nombre": "SEC_EJEC",
+          "tipo": "string"
+        },
+        {
+          "nombre": "AnoAplicacion",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Periodo",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Corte",
+          "tipo": "string"
+        },
+        {
+          "nombre": "Formulario",
+          "tipo": "string"
+        },
+        {
+          "nombre": "MesesReportados",
+          "tipo": "int"
+        },
+        {
+          "nombre": "MesCorte",
+          "tipo": "int"
+        },
+        {
+          "nombre": "Definicion",
+          "tipo": "string"
+        },
+        {
+          "nombre": "SaldoOrdinario",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "SaldoCoactivo",
+          "tipo": "decimal(24,2)"
+        }
+      ]
+    },
+    "ingreso_categoria_anio": {
+      "filas": 144,
+      "columnas": [
+        {
+          "nombre": "categoria",
+          "tipo": "string"
+        },
+        {
+          "nombre": "recaudado",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "pia",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "pim",
+          "tipo": "decimal(24,2)"
+        },
+        {
+          "nombre": "anio",
+          "tipo": "int"
+        }
+      ]
+    }
+  },
+  "ejemplos": {
+    "municipalidades": [
+      {
+        "ubigeo": "010604",
+        "sec_ejec": "300069",
+        "municipalidad": "MUNICIPALIDAD DISTRITAL DE HUAMBO",
+        "departamento": "AMAZONAS",
+        "provincia": "RODRIGUEZ DE MENDOZA",
+        "distrito": "HUAMBO",
+        "anio": 2026,
+        "filas_categoria_origen": null,
+        "categoria": "Sin categoria identificada",
+        "estado_categoria": "SIN_CATEGORIA_ASIGNADA",
+        "presente_renamu_2022": "SI"
+      },
+      {
+        "ubigeo": "040507",
+        "sec_ejec": "300401",
+        "municipalidad": "MUNICIPALIDAD DISTRITAL DE HUAMBO",
+        "departamento": "AREQUIPA",
+        "provincia": "CAYLLOMA",
+        "distrito": "HUAMBO",
+        "anio": 2026,
+        "filas_categoria_origen": null,
+        "categoria": "Sin categoria identificada",
+        "estado_categoria": "SIN_CATEGORIA_ASIGNADA",
+        "presente_renamu_2022": "SI"
+      },
+      {
+        "ubigeo": "090612",
+        "sec_ejec": "300863",
+        "municipalidad": "MUNICIPALIDAD DISTRITAL DE SAN ISIDRO - HUIRPACANCHA",
+        "departamento": "HUANCAVELICA",
+        "provincia": "HUAYTARA",
+        "distrito": "SAN ISIDRO",
+        "anio": 2026,
+        "filas_categoria_origen": "330",
+        "categoria": "G",
+        "estado_categoria": "COINCIDENCIA_UNIVOCA",
+        "presente_renamu_2022": "SI"
+      },
+      {
+        "ubigeo": "150132",
+        "sec_ejec": "301281",
+        "municipalidad": "MUNICIPALIDAD DISTRITAL DE SAN JUAN DE LURIGANCHO",
+        "departamento": "LIMA",
+        "provincia": "LIMA",
+        "distrito": "SAN JUAN DE LURIGANCHO",
+        "anio": 2026,
+        "filas_categoria_origen": "474",
+        "categoria": "C",
+        "estado_categoria": "COINCIDENCIA_UNIVOCA",
+        "presente_renamu_2022": "SI"
+      }
+    ],
+    "pendientes_por_estado": [
+      {
+        "estado_categoria": "SIN_CATEGORIA_ASIGNADA",
+        "count": 221
+      },
+      {
+        "estado_categoria": "IDENTIDAD_AMBIGUA_CATEGORIA_COMUN",
+        "count": 50
+      }
+    ],
+    "categorias": [
+      {
+        "nombre_clave": "MD SAN ISIDRO",
+        "Municipalidad": "M. D. DE SAN ISIDRO",
+        "Categoria": "C",
+        "fila_origen": 479,
+        "n_categorias": 1,
+        "ubigeo": "090612",
+        "n_candidatos": 2,
+        "estado": "IDENTIDAD_AMBIGUA_CATEGORIA_COMUN"
+      },
+      {
+        "nombre_clave": "MD HUAMBO",
+        "Municipalidad": "M. D. DE HUAMBO",
+        "Categoria": "G",
+        "fila_origen": 954,
+        "n_categorias": 2,
+        "ubigeo": "040507",
+        "n_candidatos": 2,
+        "estado": "CATEGORIA_AMBIGUA"
+      },
+      {
+        "nombre_clave": "MD HUAMBO",
+        "Municipalidad": "M. D. DE HUAMBO",
+        "Categoria": "G",
+        "fila_origen": 954,
+        "n_categorias": 2,
+        "ubigeo": "010604",
+        "n_candidatos": 2,
+        "estado": "CATEGORIA_AMBIGUA"
+      },
+      {
+        "nombre_clave": "MD HUAMBO",
+        "Municipalidad": "M. D. DE HUAMBO",
+        "Categoria": "F",
+        "fila_origen": 23,
+        "n_categorias": 2,
+        "ubigeo": "040507",
+        "n_candidatos": 2,
+        "estado": "CATEGORIA_AMBIGUA"
+      },
+      {
+        "nombre_clave": "MD HUAMBO",
+        "Municipalidad": "M. D. DE HUAMBO",
+        "Categoria": "F",
+        "fila_origen": 23,
+        "n_categorias": 2,
+        "ubigeo": "010604",
+        "n_candidatos": 2,
+        "estado": "CATEGORIA_AMBIGUA"
+      },
+      {
+        "nombre_clave": "MD SAN JUAN LURIGANCHO",
+        "Municipalidad": "M. D. SAN JUAN DE LURIGANCHO",
+        "Categoria": "C",
+        "fila_origen": 474,
+        "n_categorias": 1,
+        "ubigeo": "150132",
+        "n_candidatos": 1,
+        "estado": "COINCIDENCIA_UNIVOCA"
+      },
+      {
+        "nombre_clave": "MD HUAMBOS",
+        "Municipalidad": "M. D. DE HUAMBOS",
+        "Categoria": "G",
+        "fila_origen": 1624,
+        "n_categorias": 1,
+        "ubigeo": "060409",
+        "n_candidatos": 1,
+        "estado": "COINCIDENCIA_UNIVOCA"
+      },
+      {
+        "nombre_clave": "MD SAN ISIDRO HUIRPACANCHA",
+        "Municipalidad": "M. D. SAN ISIDRO HUIRPACANCHA",
+        "Categoria": "G",
+        "fila_origen": 330,
+        "n_categorias": 1,
+        "ubigeo": "090612",
+        "n_candidatos": 1,
+        "estado": "COINCIDENCIA_UNIVOCA"
+      }
+    ],
+    "fila_siaf": [
+      {
+        "anio": 2025,
+        "mes": 3,
+        "ubigeo": "150132",
+        "sec_ejec": "301281",
+        "ejecutora_nombre": "MUNICIPALIDAD DISTRITAL DE SAN JUAN DE LURIGANCHO",
+        "generica_nombre": "SALDOS DE BALANCE",
+        "especifica_det_nombre": "SALDOS DE BALANCE",
+        "monto_pia": "0.00",
+        "monto_pim": "0.00",
+        "monto_recaudado": "1400483.19"
+      },
+      {
+        "anio": 2025,
+        "mes": 9,
+        "ubigeo": "150132",
+        "sec_ejec": "301281",
+        "ejecutora_nombre": "MUNICIPALIDAD DISTRITAL DE SAN JUAN DE LURIGANCHO",
+        "generica_nombre": "DONACIONES Y TRANSFERENCIAS",
+        "especifica_det_nombre": "FONDO DE COMPENSACION MUNICIPAL",
+        "monto_pia": "0.00",
+        "monto_pim": "0.00",
+        "monto_recaudado": "9121483.37"
+      }
+    ],
+    "oro_siaf": [
+      {
+        "Ano": 2025,
+        "Mes": 3,
+        "UBIGEO": "150132",
+        "SEC_EJEC": "301281",
+        "Fuente": "5",
+        "Rubro": "18",
+        "Generica": "9",
+        "Fecha": "2025-03-01",
+        "Recaudado": "5208168.89"
+      },
+      {
+        "Ano": 2025,
+        "Mes": 3,
+        "UBIGEO": "150132",
+        "SEC_EJEC": "301281",
+        "Fuente": "5",
+        "Rubro": "08",
+        "Generica": "9",
+        "Fecha": "2025-03-01",
+        "Recaudado": "19103398.34"
+      }
+    ],
+    "predial": [
+      {
+        "Ano": 2025,
+        "UBIGEO": "150132",
+        "SEC_EJEC": "301281",
+        "AnoAplicacion": 2025,
+        "Periodo": "2",
+        "Corte": "ANUAL_DESDE_MESES",
+        "Formulario": "7",
+        "MesesReportados": 12,
+        "MesCorte": 12,
+        "Definicion": "3B. INFORMACIÓN SOBRE LA RECAUDACIÓN DE IMPUESTO PREDIAL (INSOLUTO + REAJUSTE)",
+        "ActualOrdinaria": "42192948.19",
+        "ActualCoactiva": "5354366.67",
+        "AnteriorOrdinaria": "17123499.71",
+        "AnteriorCoactiva": "19237627.94"
+      }
+    ]
+  }
+}

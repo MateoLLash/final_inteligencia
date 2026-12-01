@@ -1,0 +1,2664 @@
+{
+  "name": "Predial2022",
+  "compatibilityLevel": 1606,
+  "model": {
+    "culture": "es-PE",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "expressions": [
+      {
+        "name": "FolderGold",
+        "kind": "m",
+        "expression": "\"C:\\Users\\MATEO\\Desktop\\final_inteligencia\\medallion\\gold\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "lineageTag": "08601e48-e451-5a38-91f9-7e7562548aec"
+      },
+      {
+        "name": "LeerGold",
+        "kind": "m",
+        "expression": "(Nombre as text) as table =>\nlet\n  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\\" & Nombre), each [Extension] = \".parquet\"),\n  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), (Archivo) => let\n    Carpeta = Record.Field(Archivo, \"Folder Path\"),\n    Tabla = Parquet.Document(File.Contents(Carpeta & Archivo[Name])),\n    ConParticion = if Nombre = \"ingreso_categoria_anio\" and not Table.HasColumns(Tabla, \"anio\")\n      then Table.AddColumn(Tabla, \"anio\", each Number.FromText(Text.BeforeDelimiter(Text.AfterDelimiter(Carpeta, \"anio=\"), \"\\\")), Int64.Type)\n      else Tabla\n    in ConParticion))\nin Datos",
+        "lineageTag": "bbcde400-e3ba-5dd4-b5e0-1b05c2243964"
+      }
+    ],
+    "tables": [
+      {
+        "name": "DimGestion2022",
+        "isHidden": false,
+        "lineageTag": "7acda2c2-6102-50dd-bb0f-3241597e3e93",
+        "columns": [
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none",
+            "lineageTag": "abbc9270-95b8-5c58-a744-1722d8651672",
+            "isHidden": true
+          },
+          {
+            "name": "Departamento",
+            "dataType": "string",
+            "sourceColumn": "Departamento",
+            "summarizeBy": "none",
+            "lineageTag": "289d1c7b-b54b-5c25-9561-ff304b6c0ccd"
+          },
+          {
+            "name": "Provincia",
+            "dataType": "string",
+            "sourceColumn": "Provincia",
+            "summarizeBy": "none",
+            "lineageTag": "ba29e549-3c6e-51f8-a7f4-44616b33e88c"
+          },
+          {
+            "name": "Distrito",
+            "dataType": "string",
+            "sourceColumn": "Distrito",
+            "summarizeBy": "none",
+            "lineageTag": "e4904029-867f-5991-b537-b956fd3229bd"
+          },
+          {
+            "name": "TipoMunicipal",
+            "dataType": "string",
+            "sourceColumn": "TipoMunicipal",
+            "summarizeBy": "none",
+            "lineageTag": "768f789e-6216-5b19-84b3-41408d450028"
+          },
+          {
+            "name": "Categoria",
+            "dataType": "string",
+            "sourceColumn": "Categoria",
+            "summarizeBy": "none",
+            "lineageTag": "13b549ff-e39a-59ce-b8d4-486bd2783903"
+          },
+          {
+            "name": "EstadoCategoria",
+            "dataType": "string",
+            "sourceColumn": "EstadoCategoria",
+            "summarizeBy": "none",
+            "lineageTag": "adfe75ef-a359-596a-8d16-29dd03934c22",
+            "isHidden": true
+          },
+          {
+            "name": "SistemaRentas",
+            "dataType": "int64",
+            "sourceColumn": "SistemaRentas",
+            "summarizeBy": "none",
+            "lineageTag": "9ec0a638-75fc-51e7-88c0-85ca7e355389"
+          },
+          {
+            "name": "PagoWeb",
+            "dataType": "int64",
+            "sourceColumn": "PagoWeb",
+            "summarizeBy": "none",
+            "lineageTag": "6be7714b-2083-556e-94df-36807fc678ab"
+          },
+          {
+            "name": "AsistenciaTributaria",
+            "dataType": "int64",
+            "sourceColumn": "AsistenciaTributaria",
+            "summarizeBy": "none",
+            "lineageTag": "245fee26-ef51-5c0e-9419-389f53433213"
+          },
+          {
+            "name": "AreaCoactiva",
+            "dataType": "int64",
+            "sourceColumn": "AreaCoactiva",
+            "summarizeBy": "none",
+            "lineageTag": "ac094ad0-da5f-5232-818c-6fa0ae331ad2"
+          },
+          {
+            "name": "Canales",
+            "dataType": "int64",
+            "sourceColumn": "Canales",
+            "summarizeBy": "none",
+            "lineageTag": "7284bf5f-2967-5dd2-8562-3a7c917a5890"
+          },
+          {
+            "name": "PersonalTributario",
+            "dataType": "int64",
+            "sourceColumn": "PersonalTributario",
+            "summarizeBy": "none",
+            "lineageTag": "1f56709b-40da-55e8-af7a-6d11885b0e71"
+          },
+          {
+            "name": "PersonalTotal",
+            "dataType": "double",
+            "sourceColumn": "PersonalTotal",
+            "summarizeBy": "none",
+            "lineageTag": "dfaeed1c-d275-52a7-9fa2-db5ce346e091"
+          },
+          {
+            "name": "Conectividad",
+            "dataType": "double",
+            "sourceColumn": "Conectividad",
+            "summarizeBy": "none",
+            "lineageTag": "e762f217-c986-5ed7-80ca-306133f3ef30"
+          },
+          {
+            "name": "GrupoConectividad",
+            "dataType": "string",
+            "sourceColumn": "GrupoConectividad",
+            "summarizeBy": "none",
+            "lineageTag": "1ee986a0-e19a-549d-a531-5660f3d94841"
+          },
+          {
+            "name": "SinPersonal",
+            "dataType": "boolean",
+            "sourceColumn": "SinPersonal",
+            "summarizeBy": "none",
+            "lineageTag": "90f495ef-b355-5bcf-9c38-b1f143bbf8e9"
+          },
+          {
+            "name": "ConflictoPersonal",
+            "dataType": "boolean",
+            "sourceColumn": "ConflictoPersonal",
+            "summarizeBy": "none",
+            "lineageTag": "7b5dc1ad-ab97-53f8-adc5-7f392d78ec0f"
+          },
+          {
+            "name": "Municipalidad",
+            "dataType": "string",
+            "sourceColumn": "Municipalidad",
+            "summarizeBy": "none",
+            "lineageTag": "4db11bc1-ab9c-5f3a-a74d-ef0411b29874"
+          },
+          {
+            "name": "GrupoSistema",
+            "dataType": "string",
+            "sourceColumn": "GrupoSistema",
+            "summarizeBy": "none",
+            "lineageTag": "c27c85aa-6def-5c85-9351-0c70df9930e6"
+          },
+          {
+            "name": "GrupoWeb",
+            "dataType": "string",
+            "sourceColumn": "GrupoWeb",
+            "summarizeBy": "none",
+            "lineageTag": "9c346fc7-a9b1-533e-a0c7-14f72edf585b"
+          },
+          {
+            "name": "GrupoArea",
+            "dataType": "string",
+            "sourceColumn": "GrupoArea",
+            "summarizeBy": "none",
+            "lineageTag": "f63ecb7d-7315-539f-90c8-ab78161a7a7f"
+          },
+          {
+            "name": "GrupoAsistencia",
+            "dataType": "string",
+            "sourceColumn": "GrupoAsistencia",
+            "summarizeBy": "none",
+            "lineageTag": "9457e98f-69f5-5827-b516-17a4e96e8f86"
+          },
+          {
+            "name": "CanalesPago",
+            "dataType": "string",
+            "sourceColumn": "CanalesPago",
+            "summarizeBy": "none",
+            "lineageTag": "0c691d3f-2f0c-58d9-a1a5-f7de07890102"
+          },
+          {
+            "name": "TipoMunicipalNombre",
+            "dataType": "string",
+            "sourceColumn": "TipoMunicipalNombre",
+            "summarizeBy": "none",
+            "lineageTag": "fee3c043-06f7-5d84-901b-f8d3e0c7c995"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimGestion2022",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Base = Table.SelectColumns(LeerGold(\"DimGestion2022\"), {\"UBIGEO\", \"Departamento\", \"Provincia\", \"Distrito\", \"TipoMunicipal\", \"Categoria\", \"EstadoCategoria\", \"SistemaRentas\", \"PagoWeb\", \"AsistenciaTributaria\", \"AreaCoactiva\", \"Canales\", \"PersonalTributario\", \"PersonalTotal\", \"Conectividad\", \"GrupoConectividad\", \"SinPersonal\", \"ConflictoPersonal\"}),",
+                "  Tipos = Table.TransformColumnTypes(Base, {{\"UBIGEO\", type text}, {\"Departamento\", type text}, {\"Provincia\", type text}, {\"Distrito\", type text}, {\"TipoMunicipal\", type text}, {\"Categoria\", type text}, {\"EstadoCategoria\", type text}, {\"SistemaRentas\", Int64.Type}, {\"PagoWeb\", Int64.Type}, {\"AsistenciaTributaria\", Int64.Type}, {\"AreaCoactiva\", Int64.Type}, {\"Canales\", Int64.Type}, {\"PersonalTributario\", Int64.Type}, {\"PersonalTotal\", type number}, {\"Conectividad\", type number}, {\"GrupoConectividad\", type text}, {\"SinPersonal\", type logical}, {\"ConflictoPersonal\", type logical}}),",
+                "  Identidad = Table.SelectColumns(LeerGold(\"DimMunicipalidad\"), {\"UBIGEO\", \"Municipalidad\"}),",
+                "  Cruce = Table.NestedJoin(Tipos, {\"UBIGEO\"}, Identidad, {\"UBIGEO\"}, \"Identidad\", JoinKind.LeftOuter),",
+                "  Nombre = Table.ExpandTableColumn(Cruce, \"Identidad\", {\"Municipalidad\"}, {\"Municipalidad\"}),",
+                "  Sistema = Table.AddColumn(Nombre, \"GrupoSistema\", each if [SistemaRentas] = null then \"Sin respuesta\" else if [SistemaRentas] = 1 then \"Con sistema\" else \"Sin sistema\", type text),",
+                "  Web = Table.AddColumn(Sistema, \"GrupoWeb\", each if [PagoWeb] = null then \"Sin respuesta\" else if [PagoWeb] = 1 then \"Con pago web\" else \"Sin pago web\", type text),",
+                "  Area = Table.AddColumn(Web, \"GrupoArea\", each if [AreaCoactiva] = null then \"Sin respuesta\" else if [AreaCoactiva] = 3 then \"Sin área\" else \"Con área\", type text),",
+                "  Asistencia = Table.AddColumn(Area, \"GrupoAsistencia\", each if [AsistenciaTributaria] = null then \"Sin respuesta\" else if [AsistenciaTributaria] = 1 then \"Solicita asistencia\" else \"No solicita\", type text),",
+                "  Canales = Table.AddColumn(Asistencia, \"CanalesPago\", each if [Canales] = null then \"Sin respuesta\" else Text.From([Canales]) & \" canales\", type text),",
+                "  Tipo = Table.AddColumn(Canales, \"TipoMunicipalNombre\", each if [TipoMunicipal] = \"1\" then \"Provincial\" else if [TipoMunicipal] = \"2\" then \"Distrital\" else if [TipoMunicipal] = \"3\" then \"Centro poblado\" else \"Sin identificar\", type text)",
+                "in Tipo"
+              ]
+            }
+          }
+        ],
+        "description": "Dimensión municipal: Gold/DimGestion2022, enriquecida con el nombre de Gold/DimMunicipalidad. Una fila por UBIGEO."
+      },
+      {
+        "name": "FactPredialIntegrado2022",
+        "isHidden": false,
+        "lineageTag": "696c23cf-7143-57e2-a7e3-20d3f61a846d",
+        "columns": [
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none",
+            "lineageTag": "7828a900-594b-5d46-86d7-dfb789ec620b",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none",
+            "lineageTag": "8c62c0cb-4303-50bb-8a81-a61a7b5276e3",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "PIM",
+            "dataType": "double",
+            "sourceColumn": "PIM",
+            "summarizeBy": "none",
+            "lineageTag": "45bc3b23-197a-503f-bd0b-a87ba73c4439",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Caja",
+            "dataType": "double",
+            "sourceColumn": "Caja",
+            "summarizeBy": "none",
+            "lineageTag": "97ae82ba-391e-57d6-b93e-d2d63bd067c4",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Emision",
+            "dataType": "double",
+            "sourceColumn": "Emision",
+            "summarizeBy": "none",
+            "lineageTag": "11d9e2fb-e4a2-5e28-ac9c-115f901ebf1c",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Afectos",
+            "dataType": "double",
+            "sourceColumn": "Afectos",
+            "summarizeBy": "none",
+            "lineageTag": "5fe65e26-a697-5aa8-9ec6-a774c2603235",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "CobranzaActual",
+            "dataType": "double",
+            "sourceColumn": "CobranzaActual",
+            "summarizeBy": "none",
+            "lineageTag": "611a13c4-a7ff-544a-b779-4c385c083731",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "CobranzaAnterior",
+            "dataType": "double",
+            "sourceColumn": "CobranzaAnterior",
+            "summarizeBy": "none",
+            "lineageTag": "04cd0e56-e7d9-5fc9-a0ba-1e4a16615f60",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "OrdinariaActual",
+            "dataType": "double",
+            "sourceColumn": "OrdinariaActual",
+            "summarizeBy": "none",
+            "lineageTag": "3e34989b-802f-51b8-bb56-b6441053fa16",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Coactiva",
+            "dataType": "double",
+            "sourceColumn": "Coactiva",
+            "summarizeBy": "none",
+            "lineageTag": "decd3b1b-2af1-5a14-ac75-2f75fd470698",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Saldo",
+            "dataType": "double",
+            "sourceColumn": "Saldo",
+            "summarizeBy": "none",
+            "lineageTag": "e1ce2955-df44-57f5-bc2f-89141a0a2929",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "TotalCobranza",
+            "dataType": "double",
+            "sourceColumn": "TotalCobranza",
+            "summarizeBy": "none",
+            "lineageTag": "da402096-4688-513a-9746-79211c847463",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "DiferenciaFuentes",
+            "dataType": "double",
+            "sourceColumn": "DiferenciaFuentes",
+            "summarizeBy": "none",
+            "lineageTag": "9f14c12d-ef24-535e-8b5d-9b984b03b683",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Ejecucion",
+            "dataType": "double",
+            "sourceColumn": "Ejecucion",
+            "summarizeBy": "none",
+            "lineageTag": "0a09aefe-d3bf-5e9e-ad21-e1c64e1e661e",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "CobroEmisionInicial",
+            "dataType": "double",
+            "sourceColumn": "CobroEmisionInicial",
+            "summarizeBy": "none",
+            "lineageTag": "bd25c84e-a8a9-5131-b5c9-d40b1bc54692",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "Carga",
+            "dataType": "double",
+            "sourceColumn": "Carga",
+            "summarizeBy": "none",
+            "lineageTag": "9f8405d4-1f90-5757-beba-d10f92576e93",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "PesoPersonal",
+            "dataType": "double",
+            "sourceColumn": "PesoPersonal",
+            "summarizeBy": "none",
+            "lineageTag": "3e0ff920-6b3c-51c2-8735-bda43d097b65",
+            "displayFolder": "Datos de Gold"
+          },
+          {
+            "name": "I01",
+            "dataType": "double",
+            "sourceColumn": "I01",
+            "summarizeBy": "none",
+            "lineageTag": "af75b924-8c9d-5184-8de8-1976c10c02f3",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I02",
+            "dataType": "double",
+            "sourceColumn": "I02",
+            "summarizeBy": "none",
+            "lineageTag": "2219c956-0626-59eb-aea0-b9975c4b6261",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I03",
+            "dataType": "double",
+            "sourceColumn": "I03",
+            "summarizeBy": "none",
+            "lineageTag": "4c2f5d79-e61b-5e56-907b-d41fff062df5",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I04",
+            "dataType": "double",
+            "sourceColumn": "I04",
+            "summarizeBy": "none",
+            "lineageTag": "1701fdee-e67b-57ac-94c9-9c2fb8fefa99",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I05",
+            "dataType": "double",
+            "sourceColumn": "I05",
+            "summarizeBy": "none",
+            "lineageTag": "b07a7f9f-656b-54db-b0d2-493e665f2b52",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I07",
+            "dataType": "double",
+            "sourceColumn": "I07",
+            "summarizeBy": "none",
+            "lineageTag": "a5380045-340b-52f9-affb-912ea9d783a1",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I08",
+            "dataType": "double",
+            "sourceColumn": "I08",
+            "summarizeBy": "none",
+            "lineageTag": "45cf848e-205b-527b-af9a-eb7b92706e09",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I09",
+            "dataType": "double",
+            "sourceColumn": "I09",
+            "summarizeBy": "none",
+            "lineageTag": "17ccdf43-932c-5217-ab28-bcd60f0293f3",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "I10",
+            "dataType": "double",
+            "sourceColumn": "I10",
+            "summarizeBy": "none",
+            "lineageTag": "98987b3f-e25f-5fe9-9064-3fbb879daaf1",
+            "displayFolder": "Indicadores calculados"
+          },
+          {
+            "name": "Elegible01",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible01",
+            "summarizeBy": "none",
+            "lineageTag": "e0e90ab3-58df-54a9-b08e-bbbe235df7d1",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible02",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible02",
+            "summarizeBy": "none",
+            "lineageTag": "a821b6a1-4174-5668-8b24-9c071b05a5df",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible03",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible03",
+            "summarizeBy": "none",
+            "lineageTag": "727585f1-1d2f-5f09-a8d2-7a1a1a132ed6",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible04",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible04",
+            "summarizeBy": "none",
+            "lineageTag": "1f2c1397-1316-5ac0-ad74-1116413e915d",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible05",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible05",
+            "summarizeBy": "none",
+            "lineageTag": "5d3ec1ee-5549-5fa9-aee7-760983809fb2",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible06",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible06",
+            "summarizeBy": "none",
+            "lineageTag": "7a7ac192-0772-5882-9def-08e35a212f92",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible07",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible07",
+            "summarizeBy": "none",
+            "lineageTag": "d5fa06c3-1824-5c58-b5af-21d58cf49987",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible08",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible08",
+            "summarizeBy": "none",
+            "lineageTag": "d6261027-c753-561a-8840-92be7377c7f3",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible09",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible09",
+            "summarizeBy": "none",
+            "lineageTag": "e5102e67-ea2d-5cb7-b899-ff8dc999b4d8",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible10",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible10",
+            "summarizeBy": "none",
+            "lineageTag": "fcef7b4d-e1b2-5aea-b275-769b5ee2249e",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible11",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible11",
+            "summarizeBy": "none",
+            "lineageTag": "36106cf1-f817-5aef-b678-0c2951e119e5",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible12",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible12",
+            "summarizeBy": "none",
+            "lineageTag": "d7e86453-5473-5f9a-a63e-85edbfc5112e",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible13",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible13",
+            "summarizeBy": "none",
+            "lineageTag": "6508f878-c1e8-5387-a7f9-d2be6641f873",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible14",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible14",
+            "summarizeBy": "none",
+            "lineageTag": "2f895c11-631a-535a-84c3-214f279c5255",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible15",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible15",
+            "summarizeBy": "none",
+            "lineageTag": "e14c9d4f-fc5b-55b0-b3c0-f89607eb10e9",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "Elegible16",
+            "dataType": "boolean",
+            "sourceColumn": "Elegible16",
+            "summarizeBy": "none",
+            "lineageTag": "4aa3a307-49db-506e-8ea3-7ef1bb0b349c",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "RevisarCobroMayorEmision",
+            "dataType": "boolean",
+            "sourceColumn": "RevisarCobroMayorEmision",
+            "summarizeBy": "none",
+            "lineageTag": "4bb5e763-a802-5bd2-a232-95ce1dfb61ad",
+            "displayFolder": "Control de calidad"
+          },
+          {
+            "name": "MotivoNoBasico",
+            "dataType": "string",
+            "sourceColumn": "MotivoNoBasico",
+            "summarizeBy": "none",
+            "lineageTag": "2fbe4333-2ab6-572f-b0ba-9ec62a5791dd",
+            "displayFolder": "Datos de Gold"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactPredialIntegrado2022",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Base = Table.SelectColumns(LeerGold(\"FactPredialIntegrado2022\"), {\"UBIGEO\", \"Ano\", \"PIM\", \"Caja\", \"Emision\", \"Afectos\", \"CobranzaActual\", \"CobranzaAnterior\", \"OrdinariaActual\", \"Coactiva\", \"Saldo\", \"TotalCobranza\", \"DiferenciaFuentes\", \"Ejecucion\", \"CobroEmisionInicial\", \"Carga\", \"PesoPersonal\", \"I01\", \"I02\", \"I03\", \"I04\", \"I05\", \"I07\", \"I08\", \"I09\", \"I10\", \"Elegible01\", \"Elegible02\", \"Elegible03\", \"Elegible04\", \"Elegible05\", \"Elegible06\", \"Elegible07\", \"Elegible08\", \"Elegible09\", \"Elegible10\", \"Elegible11\", \"Elegible12\", \"Elegible13\", \"Elegible14\", \"Elegible15\", \"Elegible16\", \"RevisarCobroMayorEmision\", \"MotivoNoBasico\"}),",
+                "  Tipos = Table.TransformColumnTypes(Base, {{\"UBIGEO\", type text}, {\"Ano\", Int64.Type}, {\"PIM\", type number}, {\"Caja\", type number}, {\"Emision\", type number}, {\"Afectos\", type number}, {\"CobranzaActual\", type number}, {\"CobranzaAnterior\", type number}, {\"OrdinariaActual\", type number}, {\"Coactiva\", type number}, {\"Saldo\", type number}, {\"TotalCobranza\", type number}, {\"DiferenciaFuentes\", type number}, {\"Ejecucion\", type number}, {\"CobroEmisionInicial\", type number}, {\"Carga\", type number}, {\"PesoPersonal\", type number}, {\"I01\", type number}, {\"I02\", type number}, {\"I03\", type number}, {\"I04\", type number}, {\"I05\", type number}, {\"I07\", type number}, {\"I08\", type number}, {\"I09\", type number}, {\"I10\", type number}, {\"Elegible01\", type logical}, {\"Elegible02\", type logical}, {\"Elegible03\", type logical}, {\"Elegible04\", type logical}, {\"Elegible05\", type logical}, {\"Elegible06\", type logical}, {\"Elegible07\", type logical}, {\"Elegible08\", type logical}, {\"Elegible09\", type logical}, {\"Elegible10\", type logical}, {\"Elegible11\", type logical}, {\"Elegible12\", type logical}, {\"Elegible13\", type logical}, {\"Elegible14\", type logical}, {\"Elegible15\", type logical}, {\"Elegible16\", type logical}, {\"RevisarCobroMayorEmision\", type logical}, {\"MotivoNoBasico\", type text}})",
+                "in Tipos"
+              ]
+            }
+          }
+        ],
+        "description": "Hecho municipal integrado del ejercicio 2022: Gold/FactPredialIntegrado2022. Una fila por UBIGEO; contiene importes, cocientes y elegibilidad por indicador.",
+        "measures": [
+          {
+            "name": "Mínimo por grupo",
+            "expression": "10",
+            "formatString": "0",
+            "displayFolder": "Reglas",
+            "lineageTag": "777f9e49-acd2-55d3-a1db-26a0694d5a94",
+            "description": "Umbral metodológico explícito; no es un conteo observado."
+          },
+          {
+            "name": "Universo municipal",
+            "expression": "CALCULATE(COUNTROWS(DimGestion2022), ALLEXCEPT(DimGestion2022, DimGestion2022[UBIGEO], DimGestion2022[Municipalidad], DimGestion2022[Departamento], DimGestion2022[Provincia], DimGestion2022[Distrito], DimGestion2022[Categoria], DimGestion2022[TipoMunicipal], DimGestion2022[TipoMunicipalNombre]))",
+            "formatString": "#,0",
+            "displayFolder": "Contexto",
+            "lineageTag": "1d91e9a9-a969-56e7-ae34-f459b764e144",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 01",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible01] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "feacc7af-01cc-541f-bf3d-23f1e43fbf8c",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 02",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible02] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "9591aa52-dfc0-5f79-97e9-417873b78ef7",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 03",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible03] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "1d9adadb-14f2-5b50-a7ff-f93ae6097b10",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 04",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible04] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "c9ac5bb5-0810-5b34-9762-df78fdf9f624",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 05",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible05] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "6c17e8b1-b152-59ab-84a2-82abec2d83ae",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 06",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible06] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "cd292b21-2ad5-56e6-b91e-901e8e3d0546",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 07",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible07] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "376dc59b-8074-5d61-9b4a-4c7d307defc4",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 08",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible08] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "6c615058-6ca7-547d-8b32-3637d218c163",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 09",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible09] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "e19c1568-045e-5f56-a249-5fda735d0b7e",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 10",
+            "expression": "VAR Lo = [Corte recaudación 10 inferior] VAR Hi = [Corte recaudación 10 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible10] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN COUNTROWS(B)",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "1ffe6a81-1813-5b6e-9c8e-254dc47e7cfe",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 11",
+            "expression": "VAR Lo = [Corte recaudación 11 inferior] VAR Hi = [Corte recaudación 11 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN COUNTROWS(B)",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "efd2de29-512d-562b-b32b-07cabe7db639",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 12",
+            "expression": "VAR Lo = [Corte recaudación 12 inferior] VAR Hi = [Corte recaudación 12 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible12] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN COUNTROWS(B)",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "cfe7acaa-2e4b-51d9-98e5-c484b5b2b21d",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 13",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible13] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "ba00166d-4fd8-54af-8630-686026d1ddfc",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 14",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible14] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "030648b4-d90e-5177-836b-64d05f01a938",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 15",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible15] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "67fa0eeb-3a34-51a0-9c66-fd652ee7dd9d",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n indicador 16",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible16] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "f22263e5-be8a-530f-80c6-205f952350ac",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n básico sin filtro de capacidad",
+            "expression": "CALCULATE([n indicador 14], ALLEXCEPT(DimGestion2022, DimGestion2022[UBIGEO], DimGestion2022[Municipalidad], DimGestion2022[Departamento], DimGestion2022[Provincia], DimGestion2022[Distrito], DimGestion2022[Categoria], DimGestion2022[TipoMunicipal], DimGestion2022[TipoMunicipalNombre]))",
+            "formatString": "#,0",
+            "displayFolder": "Cobertura",
+            "lineageTag": "2f5e34dc-4035-512f-85b7-35370d186463",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I14 Cobertura utilizable",
+            "expression": "100 * DIVIDE([n básico sin filtro de capacidad], [Universo municipal])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "14 Cobertura",
+            "lineageTag": "4f141d99-8dec-5d5d-a397-1e078b6dc28b",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I01 Brecha ejecución y cobro",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible01] = TRUE()), FactPredialIntegrado2022[I01])",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\"",
+            "displayFolder": "01 Indicador",
+            "lineageTag": "258545aa-84a2-525f-8d34-1875139fe3ae",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I02 PIM sobre emisión",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible02] = TRUE()), FactPredialIntegrado2022[I02])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "02 Indicador",
+            "lineageTag": "a4a3a04c-52d5-5afd-be61-51b5f897c8f6",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I03 Recaudado por afecto",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible03] = TRUE()), FactPredialIntegrado2022[I03])",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "03 Indicador",
+            "lineageTag": "7a1af7c8-a855-5414-9505-b076de1bda6b",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I04 PIM por afecto",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible04] = TRUE()), FactPredialIntegrado2022[I04])",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "04 Indicador",
+            "lineageTag": "1fcafa54-ce02-5640-bbed-9184ebb1a1e6",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I05 Diferencia relativa entre fuentes",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible05] = TRUE()), FactPredialIntegrado2022[I05])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "05 Indicador",
+            "lineageTag": "7be78268-67a5-5bc4-b5b7-5ede24978906",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I07 Ordinaria por caja",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible07] = TRUE()), FactPredialIntegrado2022[I07])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "07 Indicador",
+            "lineageTag": "c32c8c5d-286c-5d3c-af1c-a48f98012906",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I08 Saldo sobre caja",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible08] = TRUE()), FactPredialIntegrado2022[I08])",
+            "formatString": "0.00\" veces\"",
+            "displayFolder": "08 Indicador",
+            "lineageTag": "7eed5b97-8242-53bc-b52a-440a4957863e",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "I09 Recuperación anterior por caja",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible09] = TRUE()), FactPredialIntegrado2022[I09])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "09 Indicador",
+            "lineageTag": "8095e0ea-b5f2-5050-8617-43847d9e71ca",
+            "description": "Mediana de cocientes municipales elegibles. No equivale a una razón de totales."
+          },
+          {
+            "name": "Mediana ejecución PIM",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible01] = TRUE()), FactPredialIntegrado2022[Ejecucion])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "86332155-787b-5c5f-9681-50ec1660808d",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Mediana cobro emisión",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible01] = TRUE()), FactPredialIntegrado2022[CobroEmisionInicial])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "ea4c933e-f84b-5d18-94ea-b06e71cc2077",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Recaudado millones",
+            "expression": "DIVIDE(SUM(FactPredialIntegrado2022[Caja]), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "279c6984-f740-5a39-a113-561428271db9",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "PIM millones",
+            "expression": "DIVIDE(SUM(FactPredialIntegrado2022[PIM]), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "80a96bd3-3205-5561-b620-11ea686013dc",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Emisión millones",
+            "expression": "DIVIDE(SUM(FactPredialIntegrado2022[Emision]), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "6bab6a02-6dad-5ace-9f2c-a77e7a9e21a8",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Saldo millones",
+            "expression": "DIVIDE(SUM(FactPredialIntegrado2022[Saldo]), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "13e92b3c-1b72-59c6-8a89-48bb55a4f840",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobranza corriente millones",
+            "expression": "DIVIDE(SUM(FactPredialIntegrado2022[CobranzaActual]), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "92b6aeba-a65f-5c23-aa25-a68c879a15cc",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Recuperación anterior millones",
+            "expression": "DIVIDE(SUM(FactPredialIntegrado2022[CobranzaAnterior]), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "Contexto",
+            "lineageTag": "690ec0cc-2d6e-5cd7-ac73-433387d80be7",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Afectos reportados",
+            "expression": "SUM(FactPredialIntegrado2022[Afectos])",
+            "formatString": "#,0",
+            "displayFolder": "Contexto",
+            "lineageTag": "ae9ef2c9-18bd-5b0a-9eec-cbb6e6209a21",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Umbral cobro para web",
+            "expression": "CALCULATE(CALCULATE(MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible06] = TRUE()), FactPredialIntegrado2022[CobroEmisionInicial]), REMOVEFILTERS(DimGestion2022[GrupoWeb], DimGestion2022[PagoWeb])), ALLSELECTED(DimGestion2022))",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "06 Cumplimiento",
+            "lineageTag": "8b33f941-ebf6-5483-9b55-ea13a0e198cc",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n cumple referencias",
+            "expression": "VAR Corte = [Umbral cobro para web] RETURN COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible06] = TRUE() && FactPredialIntegrado2022[Ejecucion] >= 100 && FactPredialIntegrado2022[CobroEmisionInicial] >= Corte))",
+            "formatString": "#,0",
+            "displayFolder": "06 Cumplimiento",
+            "lineageTag": "6c6ba02d-e59e-5358-8447-ff56c6816513",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I06 Cumplimiento según web",
+            "expression": "100 * DIVIDE([n cumple referencias], [n indicador 06])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "06 Cumplimiento",
+            "lineageTag": "01cd5616-8e48-58ab-8d9e-fa36d00f6e9c",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Mediana peso coactivo",
+            "expression": "VAR Lo = [Corte recaudación 10 inferior] VAR Hi = [Corte recaudación 10 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible10] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN MEDIANX(B, FactPredialIntegrado2022[I10])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "10 Coactiva",
+            "lineageTag": "56a1b681-ce55-5db0-8b2f-1bb0050b0dde",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobranza por vía millones",
+            "expression": "VAR Lo = [Corte recaudación 10 inferior] VAR Hi = [Corte recaudación 10 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible10] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN DIVIDE(SWITCH(SELECTEDVALUE(ViaCobro[Via]), \"Coactiva\", SUMX(B, FactPredialIntegrado2022[Coactiva]), \"Ordinaria\", SUMX(B, FactPredialIntegrado2022[TotalCobranza] - FactPredialIntegrado2022[Coactiva])), 1000000)",
+            "formatString": "\"S/ \"#,0.0\" M\"",
+            "displayFolder": "10 Coactiva",
+            "lineageTag": "d37064a6-b804-5f73-b8f8-af54c55ffda0",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I10 Brecha por área",
+            "expression": "VAR Lo = [Corte recaudación 10 inferior] VAR Hi = [Corte recaudación 10 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible10] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE()))\nVAR Con = FILTER(B, RELATED(DimGestion2022[GrupoArea]) = \"Con área\")\nVAR Sin = FILTER(B, RELATED(DimGestion2022[GrupoArea]) = \"Sin área\")\nRETURN IF(COUNTROWS(Con) >= [Mínimo por grupo] && COUNTROWS(Sin) >= [Mínimo por grupo], MEDIANX(Con, FactPredialIntegrado2022[I10]) - MEDIANX(Sin, FactPredialIntegrado2022[I10]))",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\"",
+            "displayFolder": "10 Coactiva",
+            "lineageTag": "33897193-3287-5d2f-be59-c59382c47266",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte Carga",
+            "expression": "VAR Lo = [Corte recaudación 11 inferior] VAR Hi = [Corte recaudación 11 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN MEDIANX(B, FactPredialIntegrado2022[Carga])",
+            "formatString": "0.00",
+            "displayFolder": "11 Capacidad",
+            "lineageTag": "32767223-5b67-5298-b797-c6432bbde8a9",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobro por Carga",
+            "expression": "VAR Lo = [Corte recaudación 11 inferior] VAR Hi = [Corte recaudación 11 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE()))\nVAR Corte = [Corte Carga] VAR G = SELECTEDVALUE(GrupoCarga[Grupo])\nVAR S = FILTER(B, IF(G = \"Alta\", FactPredialIntegrado2022[Carga] > Corte, FactPredialIntegrado2022[Carga] <= Corte)) RETURN MEDIANX(S, FactPredialIntegrado2022[CobroEmisionInicial])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "11 Capacidad",
+            "lineageTag": "bb217d47-63ac-5283-95a2-e103265bdcce",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n por Carga",
+            "expression": "VAR Lo = [Corte recaudación 11 inferior] VAR Hi = [Corte recaudación 11 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE()))\nVAR Corte = [Corte Carga] VAR G = SELECTEDVALUE(GrupoCarga[Grupo])\nVAR S = FILTER(B, IF(G = \"Alta\", FactPredialIntegrado2022[Carga] > Corte, FactPredialIntegrado2022[Carga] <= Corte)) RETURN COUNTROWS(S)",
+            "formatString": "#,0",
+            "displayFolder": "11 Capacidad",
+            "lineageTag": "b8cf9f43-d92f-52d4-b057-d5b431c5b727",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I11 Brecha Carga",
+            "expression": "VAR A = CALCULATE([Cobro por Carga], GrupoCarga[Grupo] = \"Alta\")\nVAR B = CALCULATE([Cobro por Carga], GrupoCarga[Grupo] = \"Baja\")\nVAR NA = CALCULATE([n por Carga], GrupoCarga[Grupo] = \"Alta\")\nVAR NB = CALCULATE([n por Carga], GrupoCarga[Grupo] = \"Baja\")\nRETURN IF(NA >= [Mínimo por grupo] && NB >= [Mínimo por grupo] && NOT ISBLANK(A) && NOT ISBLANK(B), A-B)",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\"",
+            "displayFolder": "11 Capacidad",
+            "lineageTag": "4cf5605a-19c1-577b-bb0a-c4ea27e550c0",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte PesoPersonal",
+            "expression": "MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible16] = TRUE()), FactPredialIntegrado2022[PesoPersonal])",
+            "formatString": "0.00",
+            "displayFolder": "16 Capacidad",
+            "lineageTag": "e9960b9b-3a51-5aa8-b2ec-026f5e82fb02",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobro por PesoPersonal",
+            "expression": "VAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible16] = TRUE())\nVAR Corte = [Corte PesoPersonal] VAR G = SELECTEDVALUE(GrupoPeso[Grupo])\nVAR S = FILTER(B, IF(G = \"Alta\", FactPredialIntegrado2022[PesoPersonal] > Corte, FactPredialIntegrado2022[PesoPersonal] <= Corte)) RETURN MEDIANX(S, FactPredialIntegrado2022[CobroEmisionInicial])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "16 Capacidad",
+            "lineageTag": "72d8591c-618b-5cb2-b62f-909f00dba5f4",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n por PesoPersonal",
+            "expression": "VAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible16] = TRUE())\nVAR Corte = [Corte PesoPersonal] VAR G = SELECTEDVALUE(GrupoPeso[Grupo])\nVAR S = FILTER(B, IF(G = \"Alta\", FactPredialIntegrado2022[PesoPersonal] > Corte, FactPredialIntegrado2022[PesoPersonal] <= Corte)) RETURN COUNTROWS(S)",
+            "formatString": "#,0",
+            "displayFolder": "16 Capacidad",
+            "lineageTag": "11720d71-d8c4-5e19-b0ad-6e84b9c5f91f",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I16 Brecha PesoPersonal",
+            "expression": "VAR A = CALCULATE([Cobro por PesoPersonal], GrupoPeso[Grupo] = \"Alta\")\nVAR B = CALCULATE([Cobro por PesoPersonal], GrupoPeso[Grupo] = \"Baja\")\nVAR NA = CALCULATE([n por PesoPersonal], GrupoPeso[Grupo] = \"Alta\")\nVAR NB = CALCULATE([n por PesoPersonal], GrupoPeso[Grupo] = \"Baja\")\nRETURN IF(NA >= [Mínimo por grupo] && NB >= [Mínimo por grupo] && NOT ISBLANK(A) && NOT ISBLANK(B), A-B)",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\"",
+            "displayFolder": "16 Capacidad",
+            "lineageTag": "b6e53e26-5e92-5138-bd33-32a607f645cf",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobro por conectividad",
+            "expression": "VAR Lo = [Corte recaudación 12 inferior] VAR Hi = [Corte recaudación 12 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible12] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN MEDIANX(B, FactPredialIntegrado2022[CobroEmisionInicial])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "12 Conectividad",
+            "lineageTag": "e304cc77-4e8d-59a9-91ec-ec3e64a2cf75",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I12 Brecha conectividad",
+            "expression": "VAR A = CALCULATE([Cobro por conectividad], DimGestion2022[GrupoConectividad] = \"COMPLETA\")\nVAR B = CALCULATE([Cobro por conectividad], DimGestion2022[GrupoConectividad] = \"PARCIAL\")\nVAR NA = CALCULATE([n indicador 12], DimGestion2022[GrupoConectividad] = \"COMPLETA\")\nVAR NB = CALCULATE([n indicador 12], DimGestion2022[GrupoConectividad] = \"PARCIAL\")\nRETURN IF(NA >= [Mínimo por grupo] && NB >= [Mínimo por grupo] && NOT ISBLANK(A) && NOT ISBLANK(B), A-B)",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\"",
+            "displayFolder": "12 Conectividad",
+            "lineageTag": "c26f0719-cccc-5833-83cc-98aa7c7e4385",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n sistema por tramo",
+            "expression": "COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible13] = TRUE() && IF(SELECTEDVALUE(TramoEjecucion[Tramo], \"Por debajo del PIM\") = \"Por debajo del PIM\", FactPredialIntegrado2022[Ejecucion] < 100, FactPredialIntegrado2022[Ejecucion] >= 100)))",
+            "formatString": "#,0",
+            "displayFolder": "13 Sistema",
+            "lineageTag": "ce20ae14-2334-5d6f-922b-722640ec905c",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobro por sistema y tramo",
+            "expression": "VAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible13] = TRUE() && IF(SELECTEDVALUE(TramoEjecucion[Tramo], \"Por debajo del PIM\") = \"Por debajo del PIM\", FactPredialIntegrado2022[Ejecucion] < 100, FactPredialIntegrado2022[Ejecucion] >= 100)) RETURN MEDIANX(B, FactPredialIntegrado2022[CobroEmisionInicial])",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "13 Sistema",
+            "lineageTag": "9031b64f-7999-5e2b-a664-71d3ecec832a",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I13 Brecha sistema por tramo",
+            "expression": "VAR A = CALCULATE([Cobro por sistema y tramo], DimGestion2022[GrupoSistema] = \"Con sistema\")\nVAR B = CALCULATE([Cobro por sistema y tramo], DimGestion2022[GrupoSistema] = \"Sin sistema\")\nVAR NA = CALCULATE([n sistema por tramo], DimGestion2022[GrupoSistema] = \"Con sistema\")\nVAR NB = CALCULATE([n sistema por tramo], DimGestion2022[GrupoSistema] = \"Sin sistema\")\nRETURN IF(HASONEVALUE(DimGestion2022[Categoria]) && NA >= [Mínimo por grupo] && NB >= [Mínimo por grupo] && NOT ISBLANK(A) && NOT ISBLANK(B), A-B)",
+            "formatString": "+0.0\" pp\";-0.0\" pp\";0.0\" pp\"",
+            "displayFolder": "13 Sistema",
+            "lineageTag": "f885e9a3-0202-53f1-8618-84ef7f75046b",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Umbral revisión",
+            "expression": "CALCULATE(CALCULATE(MEDIANX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible15] = TRUE()), FactPredialIntegrado2022[CobroEmisionInicial]), REMOVEFILTERS(DimGestion2022[GrupoAsistencia], DimGestion2022[AsistenciaTributaria])), ALLSELECTED(DimGestion2022))",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "15 Priorización",
+            "lineageTag": "aaa48b6a-c4a7-5800-aa53-6b4aaa0de7b1",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n municipios a revisar",
+            "expression": "VAR C = [Umbral revisión] RETURN COUNTROWS(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible15] = TRUE() && FactPredialIntegrado2022[Ejecucion] < 100 && FactPredialIntegrado2022[CobroEmisionInicial] < C))",
+            "formatString": "#,0",
+            "displayFolder": "15 Priorización",
+            "lineageTag": "6c4cd210-0708-5f05-9261-4baf4d385cb8",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "n a revisar con solicitud",
+            "expression": "CALCULATE([n municipios a revisar], DimGestion2022[AsistenciaTributaria] = 1)",
+            "formatString": "#,0",
+            "displayFolder": "15 Priorización",
+            "lineageTag": "ceda2bcf-2714-51f7-b34a-201bf42fab9d",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "I15 Solicitan asistencia",
+            "expression": "VAR D = CALCULATE([n municipios a revisar], REMOVEFILTERS(DimGestion2022[GrupoAsistencia], DimGestion2022[AsistenciaTributaria])) RETURN 100 * DIVIDE([n a revisar con solicitud], D)",
+            "formatString": "0.0\" %\"",
+            "displayFolder": "15 Priorización",
+            "lineageTag": "6fb85941-472d-546b-b56f-8a50f1e7abe4",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Priorizar municipio",
+            "expression": "VAR C = [Umbral revisión] RETURN IF(HASONEVALUE(DimGestion2022[UBIGEO]) && SELECTEDVALUE(FactPredialIntegrado2022[Elegible15], FALSE()) = TRUE() && MAX(FactPredialIntegrado2022[Ejecucion]) < 100 && MAX(FactPredialIntegrado2022[CobroEmisionInicial]) < C && SELECTEDVALUE(DimGestion2022[AsistenciaTributaria]) = 1, 1)",
+            "formatString": "#,0",
+            "displayFolder": "15 Priorización",
+            "lineageTag": "7687ab79-c613-5e7a-b037-6549fdfc023e",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Señal de revisión",
+            "expression": "IF(HASONEVALUE(DimGestion2022[UBIGEO]), IF(SELECTEDVALUE(FactPredialIntegrado2022[RevisarCobroMayorEmision]), \"Revisar cobro/emisión\", IF(SELECTEDVALUE(DimGestion2022[ConflictoPersonal]), \"Revisar personal\", \"\")))",
+            "formatString": "@",
+            "displayFolder": "Detalle",
+            "lineageTag": "bc4215f6-3362-5626-85b2-1410767268a5",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto PIM",
+            "expression": "DIVIDE(MAXX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible01] = TRUE()), FactPredialIntegrado2022[PIM]), 1000000)",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "d0bd5d91-792d-55ab-a15d-e2b585a5afeb",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto emisión",
+            "expression": "DIVIDE(MAXX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible01] = TRUE()), FactPredialIntegrado2022[Emision]), 1000000)",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "c4fe4d56-4764-5c89-aa31-05c64ebe4f0f",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto afectos",
+            "expression": "DIVIDE(MAXX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible03] = TRUE()), FactPredialIntegrado2022[Afectos]), 1)",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "9f684cdb-2eb5-5b68-b65a-5068ef28e681",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto caja",
+            "expression": "DIVIDE(MAXX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible03] = TRUE()), FactPredialIntegrado2022[Caja]), 1000000)",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "316fe7f1-29aa-5d68-b3ce-673ff630b61e",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto ejecución",
+            "expression": "DIVIDE(MAXX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible06] = TRUE()), FactPredialIntegrado2022[Ejecucion]), 1)",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "fde20468-6ef6-5995-9077-6ffc8d055262",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto cobro",
+            "expression": "DIVIDE(MAXX(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible06] = TRUE()), FactPredialIntegrado2022[CobroEmisionInicial]), 1)",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "36274c7b-9d28-599c-898b-d7ed37e2e499",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto carga",
+            "expression": "VAR Lo = [Corte recaudación 11 inferior] VAR Hi = [Corte recaudación 11 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN MAXX(B, FactPredialIntegrado2022[Carga])",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "e85f6590-d4c0-5d36-a376-2c3af79196dc",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto cobro carga",
+            "expression": "VAR Lo = [Corte recaudación 11 inferior] VAR Hi = [Corte recaudación 11 superior]\nVAR Nivel = SELECTEDVALUE(TramoRecaudacion[Nivel], \"Todos\")\nVAR B = FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && SWITCH(Nivel, \"Baja\", FactPredialIntegrado2022[Caja] <= Lo, \"Media\", FactPredialIntegrado2022[Caja] > Lo && FactPredialIntegrado2022[Caja] <= Hi, \"Alta\", FactPredialIntegrado2022[Caja] > Hi, TRUE())) RETURN MAXX(B, FactPredialIntegrado2022[CobroEmisionInicial])",
+            "formatString": "#,0.00",
+            "displayFolder": "Puntos",
+            "lineageTag": "5fb870d6-bcd2-56f1-a07a-0a9376ff2a64",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Punto tamaño",
+            "expression": "IF([n indicador 06] > 0, 1)",
+            "formatString": "0",
+            "displayFolder": "Puntos",
+            "lineageTag": "59a978bf-1224-59c0-8b48-df27a1472df9",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Gauge mínimo",
+            "expression": "0",
+            "formatString": "0",
+            "displayFolder": "Diseño",
+            "lineageTag": "561a8fba-8219-5d43-ac10-eec25ce9b4e7",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Gauge máximo",
+            "expression": "100",
+            "formatString": "0",
+            "displayFolder": "Diseño",
+            "lineageTag": "e475001d-f461-5ca1-834c-740da994e72f",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Mensaje cobertura",
+            "expression": "FORMAT([n básico sin filtro de capacidad], \"#,0\") & \" de \" & FORMAT([Universo municipal], \"#,0\") & \" municipalidades con datos básicos\"",
+            "formatString": "@",
+            "displayFolder": "Diseño",
+            "lineageTag": "420e3a00-f4a5-5776-a084-e14d41e55734",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "N sin personal",
+            "expression": "COUNTROWS(FILTER(DimGestion2022, DimGestion2022[SinPersonal] = TRUE()))",
+            "formatString": "#,0",
+            "displayFolder": "Contexto",
+            "lineageTag": "24e0671c-659f-579c-8fb9-6d2c87c6781f",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Anillos comparativos SVG",
+            "expression": "VAR A = [Mediana ejecución PIM] VAR B = [Mediana cobro emisión]\nVAR CA = MIN(100, MAX(0, COALESCE(A, 0))) * 3.769911\nVAR CB = MIN(100, MAX(0, COALESCE(B, 0))) * 3.769911\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='420' height='220' viewBox='0 0 420 220'><rect width='420' height='220' rx='18' fill='white'/><g fill='none' stroke-width='13'><circle cx='110' cy='95' r='60' stroke='rgb(234,240,246)'/><circle cx='310' cy='95' r='60' stroke='rgb(234,240,246)'/><circle cx='110' cy='95' r='60' stroke='rgb(78,117,217)' stroke-linecap='round' transform='rotate(-90 110 95)' stroke-dasharray='\" & FORMAT(CA,\"0.000\",\"en-US\") & \" 377'/><circle cx='310' cy='95' r='60' stroke='rgb(0,167,157)' stroke-linecap='round' transform='rotate(-90 310 95)' stroke-dasharray='\" & FORMAT(CB,\"0.000\",\"en-US\") & \" 377'/></g><g font-family='Segoe UI' text-anchor='middle' fill='rgb(32,51,77)'><text x='110' y='103' font-size='26' font-weight='600'>\" & IF(ISBLANK(A),\"S/D\",FORMAT(A,\"0.0\")) & \"%</text><text x='310' y='103' font-size='26' font-weight='600'>\" & IF(ISBLANK(B),\"S/D\",FORMAT(B,\"0.0\")) & \"%</text><text x='110' y='180' font-size='14'>Ejecución del PIM</text><text x='310' y='180' font-size='14'>Cobro / emisión inicial</text><text x='210' y='199' font-size='9' fill='rgb(101,119,140)'>Arcos hasta 100 %; cifras sin recortar</text><text x='210' y='215' font-size='9' fill='rgb(101,119,140)'>I01 es la mediana de brechas por municipio</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\")",
+            "formatString": "@",
+            "displayFolder": "Figuras",
+            "lineageTag": "07e0e989-9fb8-585a-a921-a5e1bb6a6427",
+            "description": "Anillos de comparación de medianas. Los arcos se limitan a 100%; las cifras conservan su valor.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Mosaico cobertura SVG",
+            "expression": "VAR P = COALESCE([I14 Cobertura utilizable],0)\nVAR Tiles = CONCATENATEX(GENERATESERIES(0,99), VAR K=[Value] VAR X=16+MOD(K,10)*20 VAR Y=12+INT(K/10)*20 RETURN \"<rect x='\" & X & \"' y='\" & Y & \"' width='15' height='15' rx='4' fill='\" & IF(K<INT(P),\"rgb(0,167,157)\",\"rgb(231,237,244)\") & \"'/>\", \"\")\nVAR S=\"<svg xmlns='http://www.w3.org/2000/svg' width='240' height='252' viewBox='0 0 240 252'><rect width='240' height='252' fill='white'/>\" & Tiles & \"<text x='116' y='238' text-anchor='middle' font-family='Segoe UI' font-size='22' font-weight='600' fill='rgb(20,43,73)'>\" & IF(ISBLANK([I14 Cobertura utilizable]),\"S/D\",FORMAT([I14 Cobertura utilizable],\"0.0\") & \"%\") & \"</text></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\")",
+            "formatString": "@",
+            "displayFolder": "Figuras",
+            "lineageTag": "65a894bb-e939-52ae-9852-d250b8c885ac",
+            "description": "Cada cuadro completo representa aproximadamente un punto porcentual; la cifra inferior muestra la cobertura calculada.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Comparación web SVG",
+            "expression": "VAR A = CALCULATE([I06 Cumplimiento según web], DimGestion2022[GrupoWeb] = \"Sin pago web\")\nVAR B = CALCULATE([I06 Cumplimiento según web], DimGestion2022[GrupoWeb] = \"Con pago web\")\nVAR NA = COALESCE(CALCULATE([n indicador 06], DimGestion2022[GrupoWeb] = \"Sin pago web\"),0)\nVAR NB = COALESCE(CALCULATE([n indicador 06], DimGestion2022[GrupoWeb] = \"Con pago web\"),0)\nVAR Filas = CONCATENATEX(GENERATESERIES(0,1), VAR K=[Value] VAR V=IF(K=0,A,B) VAR N=IF(K=0,NA,NB) VAR Y=IF(K=0,72,172) VAR W=MIN(100,MAX(0,COALESCE(V,0)))*3.6 RETURN\n\"<text x='20' y='\" & (Y-16) & \"' font-size='16' font-weight='600'>\" & IF(K=0,\"Sin pago web\",\"Con pago web\") & \"</text><text x='380' y='\" & (Y-16) & \"' text-anchor='end' font-size='20' font-weight='700'>\" & IF(ISBLANK(V),\"S/D\",FORMAT(V,\"0.0\") & \"%\") & \"</text><rect x='20' y='\" & Y & \"' width='360' height='14' rx='7' fill='rgb(234,240,246)'/><rect x='20' y='\" & Y & \"' width='\" & FORMAT(W,\"0.00\",\"en-US\") & \"' height='14' rx='7' fill='\" & IF(K=0,\"rgb(78,117,217)\",\"rgb(0,167,157)\") & \"'/><text x='20' y='\" & (Y+40) & \"' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(N,\"#,0\") & \" municipalidades válidas</text>\",\"\")\nVAR S=\"<svg xmlns='http://www.w3.org/2000/svg' width='400' height='250' viewBox='0 0 400 250'><rect width='400' height='250' rx='16' fill='white'/><g font-family='Segoe UI' fill='rgb(32,51,77)'>\" & Filas & \"<text x='20' y='242' font-size='11' fill='rgb(101,119,140)'>Cumplen ejecución y referencia de cobro</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\")",
+            "formatString": "@",
+            "displayFolder": "Figuras",
+            "lineageTag": "fb5fbbad-e3ff-5e43-984f-98348aef718f",
+            "description": "Comparación del porcentaje que cumple ambas referencias, por disponibilidad de pago web. No implica causalidad.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Corte recaudación 10 inferior",
+            "expression": "CALCULATE(CALCULATE(PERCENTILEX.INC(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible10] = TRUE() && FactPredialIntegrado2022[Caja] > 0), FactPredialIntegrado2022[Caja], 1/3), REMOVEFILTERS(DimGestion2022[GrupoArea], DimGestion2022[AreaCoactiva])), ALLSELECTED(DimGestion2022))",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "Tramos",
+            "lineageTag": "1c31ce05-a908-539f-b889-a10e1d104375",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte recaudación 10 superior",
+            "expression": "CALCULATE(CALCULATE(PERCENTILEX.INC(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible10] = TRUE() && FactPredialIntegrado2022[Caja] > 0), FactPredialIntegrado2022[Caja], 2/3), REMOVEFILTERS(DimGestion2022[GrupoArea], DimGestion2022[AreaCoactiva])), ALLSELECTED(DimGestion2022))",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "Tramos",
+            "lineageTag": "db6d75c8-24c7-550d-b29d-ab93f6559ba9",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte recaudación 11 inferior",
+            "expression": "CALCULATE(PERCENTILEX.INC(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && FactPredialIntegrado2022[Caja] > 0), FactPredialIntegrado2022[Caja], 1/3), ALLSELECTED(DimGestion2022))",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "Tramos",
+            "lineageTag": "f2281980-9a1f-5048-97c1-5a6e5f6eb645",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte recaudación 11 superior",
+            "expression": "CALCULATE(PERCENTILEX.INC(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible11] = TRUE() && FactPredialIntegrado2022[Caja] > 0), FactPredialIntegrado2022[Caja], 2/3), ALLSELECTED(DimGestion2022))",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "Tramos",
+            "lineageTag": "2b66b6b6-d80e-5d9a-8001-7fb03485657a",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte recaudación 12 inferior",
+            "expression": "CALCULATE(CALCULATE(PERCENTILEX.INC(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible12] = TRUE() && FactPredialIntegrado2022[Caja] > 0), FactPredialIntegrado2022[Caja], 1/3), REMOVEFILTERS(DimGestion2022[GrupoConectividad])), ALLSELECTED(DimGestion2022))",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "Tramos",
+            "lineageTag": "6206ca81-67bd-5133-bed8-03f5ec2c8ab2",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Corte recaudación 12 superior",
+            "expression": "CALCULATE(CALCULATE(PERCENTILEX.INC(FILTER(FactPredialIntegrado2022, FactPredialIntegrado2022[Elegible12] = TRUE() && FactPredialIntegrado2022[Caja] > 0), FactPredialIntegrado2022[Caja], 2/3), REMOVEFILTERS(DimGestion2022[GrupoConectividad])), ALLSELECTED(DimGestion2022))",
+            "formatString": "\"S/ \"#,0.0",
+            "displayFolder": "Tramos",
+            "lineageTag": "faeb44c8-0ff6-53bc-b37a-84ee388dbe00",
+            "description": "Año 2022. Respeta filtros territoriales y de categoría; los faltantes no se imputan."
+          },
+          {
+            "name": "Carga comparada SVG",
+            "expression": "VAR A = CALCULATE([Cobro por Carga], GrupoCarga[Grupo] = \"Alta\")\nVAR B = CALCULATE([Cobro por Carga], GrupoCarga[Grupo] = \"Baja\")\nVAR NA = COALESCE(CALCULATE([n por Carga], GrupoCarga[Grupo] = \"Alta\"),0)\nVAR NB = COALESCE(CALCULATE([n por Carga], GrupoCarga[Grupo] = \"Baja\"),0)\nVAR D = [I11 Brecha Carga]\nVAR TA = IF(ISBLANK(A),\"S/D\",FORMAT(A,\"0.0\") & \"%\")\nVAR TB = IF(ISBLANK(B),\"S/D\",FORMAT(B,\"0.0\") & \"%\")\nVAR TD = IF(ISBLANK(D),\"Sin comparación suficiente\",FORMAT(D,\"+0.0;-0.0;0.0\") & \" pp\")\nVAR Estado = IF(ISBLANK(D),\"Se requieren al menos 10 municipios por grupo\",\"Diferencia de medianas; asociación, no causalidad\")\nVAR Lo = INT(MIN(0,MIN(A,B))/25)*25\nVAR Hi = MAX(100,CEILING(MAX(A,B),25))\nVAR XA = 40 + 360 * DIVIDE(A-Lo,Hi-Lo)\nVAR XB = 40 + 360 * DIVIDE(B-Lo,Hi-Lo)\nVAR Puntos = IF(NOT ISBLANK(A),\"<circle cx='\" & FORMAT(XA,\"0.00\",\"en-US\") & \"' cy='138' r='10' fill='rgb(237,120,107)' stroke='white' stroke-width='3'/>\",\"\") & IF(NOT ISBLANK(B),\"<circle cx='\" & FORMAT(XB,\"0.00\",\"en-US\") & \"' cy='138' r='10' fill='rgb(78,117,217)' stroke='white' stroke-width='3'/>\",\"\")\nVAR Forma = \"<rect x='20' y='112' width='400' height='52' rx='22' fill='rgb(243,246,250)'/><line x1='40' y1='138' x2='400' y2='138' stroke='rgb(220,229,239)' stroke-width='4'/>\" & IF(NOT ISBLANK(A) && NOT ISBLANK(B),\"<line x1='\" & FORMAT(XA,\"0.00\",\"en-US\") & \"' y1='138' x2='\" & FORMAT(XB,\"0.00\",\"en-US\") & \"' y2='138' stroke='rgb(135,154,179)' stroke-width='5'/>\",\"\") & Puntos & \"<text x='40' y='182' font-size='12' fill='rgb(101,119,140)'>\" & FORMAT(Lo,\"0\") & \"%</text><text x='400' y='182' text-anchor='end' font-size='12' fill='rgb(101,119,140)'>\" & FORMAT(Hi,\"0\") & \"%</text><text x='220' y='217' text-anchor='middle' font-size='22' font-weight='700'>\" & TD & \"</text>\"\n\nVAR Cabecera = \"<rect x='20' y='8' width='190' height='87' rx='12' fill='rgb(255,242,239)'/><rect x='230' y='8' width='190' height='87' rx='12' fill='rgb(239,243,255)'/><text x='35' y='30' font-size='14' fill='rgb(101,119,140)'>Carga alta</text><text x='245' y='30' font-size='14' fill='rgb(101,119,140)'>Carga baja</text><text x='35' y='57' font-size='23' font-weight='700'>\" & TA & \"</text><text x='245' y='57' font-size='23' font-weight='700'>\" & TB & \"</text><text x='35' y='80' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(NA,\"#,0\") & \"</text><text x='245' y='80' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(NB,\"#,0\") & \"</text>\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='440' height='270' viewBox='0 0 440 270'><rect width='440' height='270' rx='16' fill='white'/><g font-family='Segoe UI' fill='rgb(32,51,77)'>\" & Cabecera & Forma & \"<text x='220' y='240' text-anchor='middle' font-size='10' fill='rgb(101,119,140)'>\" & Estado & \"</text><text x='220' y='259' text-anchor='middle' font-size='10' fill='rgb(101,119,140)'>Cobro / emisión: mediana de cada grupo</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\")",
+            "formatString": "@",
+            "displayFolder": "Figuras",
+            "lineageTag": "e30ad54a-66c4-5def-8909-884e43603802",
+            "description": "Comparación dinámica de medianas de cobro/emisión; respeta los grupos y la elegibilidad del indicador. Los faltantes se muestran como S/D.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Conectividad comparada SVG",
+            "expression": "VAR A = CALCULATE([Cobro por conectividad], DimGestion2022[GrupoConectividad] = \"COMPLETA\")\nVAR B = CALCULATE([Cobro por conectividad], DimGestion2022[GrupoConectividad] = \"PARCIAL\")\nVAR NA = COALESCE(CALCULATE([n indicador 12], DimGestion2022[GrupoConectividad] = \"COMPLETA\"),0)\nVAR NB = COALESCE(CALCULATE([n indicador 12], DimGestion2022[GrupoConectividad] = \"PARCIAL\"),0)\nVAR D = [I12 Brecha conectividad]\nVAR TA = IF(ISBLANK(A),\"S/D\",FORMAT(A,\"0.0\") & \"%\")\nVAR TB = IF(ISBLANK(B),\"S/D\",FORMAT(B,\"0.0\") & \"%\")\nVAR TD = IF(ISBLANK(D),\"Sin comparación suficiente\",FORMAT(D,\"+0.0;-0.0;0.0\") & \" pp\")\nVAR Estado = IF(ISBLANK(D),\"Se requieren al menos 10 municipios por grupo\",\"Diferencia de medianas; asociación, no causalidad\")\nVAR CA = MIN(100,MAX(0,COALESCE(A,0))) * 2.953097\nVAR CB = MIN(100,MAX(0,COALESCE(B,0))) * 2.953097\nVAR Forma = \"<g fill='none' stroke-width='12'><circle cx='120' cy='133' r='47' stroke='rgb(234,240,246)'/><circle cx='320' cy='133' r='47' stroke='rgb(234,240,246)'/><circle cx='120' cy='133' r='47' stroke='rgb(0,167,157)' stroke-linecap='round' transform='rotate(-90 120 133)' stroke-dasharray='\" & FORMAT(CA,\"0.000\",\"en-US\") & \" 296'/><circle cx='320' cy='133' r='47' stroke='rgb(78,117,217)' stroke-linecap='round' transform='rotate(-90 320 133)' stroke-dasharray='\" & FORMAT(CB,\"0.000\",\"en-US\") & \" 296'/></g><text x='120' y='140' text-anchor='middle' font-size='22' font-weight='700'>\" & TA & \"</text><text x='320' y='140' text-anchor='middle' font-size='22' font-weight='700'>\" & TB & \"</text><text x='220' y='215' text-anchor='middle' font-size='20' font-weight='700'>\" & TD & \"</text>\"\n\nVAR Cabecera = \"<text x='120' y='23' text-anchor='middle' font-size='16' font-weight='600'>Completa</text><text x='320' y='23' text-anchor='middle' font-size='16' font-weight='600'>Parcial</text><text x='120' y='48' text-anchor='middle' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(NA,\"#,0\") & \"</text><text x='320' y='48' text-anchor='middle' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(NB,\"#,0\") & \"</text>\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='440' height='270' viewBox='0 0 440 270'><rect width='440' height='270' rx='16' fill='white'/><g font-family='Segoe UI' fill='rgb(32,51,77)'>\" & Cabecera & Forma & \"<text x='220' y='240' text-anchor='middle' font-size='10' fill='rgb(101,119,140)'>\" & Estado & \"</text><text x='220' y='259' text-anchor='middle' font-size='10' fill='rgb(101,119,140)'>Arcos hasta 100%; cifras sin recortar</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\")",
+            "formatString": "@",
+            "displayFolder": "Figuras",
+            "lineageTag": "024fc084-51f5-5d6b-b42d-c9920581c903",
+            "description": "Comparación dinámica de medianas de cobro/emisión; respeta los grupos y la elegibilidad del indicador. Los faltantes se muestran como S/D.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Peso personal comparado SVG",
+            "expression": "VAR A = CALCULATE([Cobro por PesoPersonal], GrupoPeso[Grupo] = \"Alta\")\nVAR B = CALCULATE([Cobro por PesoPersonal], GrupoPeso[Grupo] = \"Baja\")\nVAR NA = COALESCE(CALCULATE([n por PesoPersonal], GrupoPeso[Grupo] = \"Alta\"),0)\nVAR NB = COALESCE(CALCULATE([n por PesoPersonal], GrupoPeso[Grupo] = \"Baja\"),0)\nVAR D = [I16 Brecha PesoPersonal]\nVAR TA = IF(ISBLANK(A),\"S/D\",FORMAT(A,\"0.0\") & \"%\")\nVAR TB = IF(ISBLANK(B),\"S/D\",FORMAT(B,\"0.0\") & \"%\")\nVAR TD = IF(ISBLANK(D),\"Sin comparación suficiente\",FORMAT(D,\"+0.0;-0.0;0.0\") & \" pp\")\nVAR Estado = IF(ISBLANK(D),\"Se requieren al menos 10 municipios por grupo\",\"Diferencia de medianas; asociación, no causalidad\")\nVAR XD = 220 + MIN(100,MAX(-100,COALESCE(D,0))) * 1.8\nVAR ColorD = IF(D<0,\"rgb(237,120,107)\",\"rgb(0,167,157)\")\nVAR Forma = \"<rect x='40' y='123' width='180' height='24' rx='12' fill='rgb(252,235,232)'/><rect x='220' y='123' width='180' height='24' rx='12' fill='rgb(227,245,242)'/><line x1='220' y1='113' x2='220' y2='157' stroke='rgb(101,119,140)' stroke-width='2'/>\" & IF(NOT ISBLANK(D),\"<line x1='220' y1='135' x2='\" & FORMAT(XD,\"0.00\",\"en-US\") & \"' y2='135' stroke='\" & ColorD & \"' stroke-width='5'/><circle cx='\" & FORMAT(XD,\"0.00\",\"en-US\") & \"' cy='135' r='10' fill='\" & ColorD & \"' stroke='white' stroke-width='3'/>\",\"\") & \"<text x='40' y='178' font-size='12' fill='rgb(101,119,140)'>-100 pp</text><text x='220' y='178' text-anchor='middle' font-size='12' fill='rgb(101,119,140)'>0</text><text x='400' y='178' text-anchor='end' font-size='12' fill='rgb(101,119,140)'>+100 pp</text><text x='220' y='214' text-anchor='middle' font-size='24' font-weight='700' fill='\" & ColorD & \"'>\" & TD & \"</text>\"\n\nVAR Cabecera = \"<rect x='20' y='8' width='190' height='87' rx='12' fill='rgb(255,242,239)'/><rect x='230' y='8' width='190' height='87' rx='12' fill='rgb(239,243,255)'/><text x='35' y='30' font-size='14' fill='rgb(101,119,140)'>Peso alto</text><text x='245' y='30' font-size='14' fill='rgb(101,119,140)'>Peso bajo</text><text x='35' y='57' font-size='23' font-weight='700'>\" & TA & \"</text><text x='245' y='57' font-size='23' font-weight='700'>\" & TB & \"</text><text x='35' y='80' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(NA,\"#,0\") & \"</text><text x='245' y='80' font-size='12' fill='rgb(101,119,140)'>n = \" & FORMAT(NB,\"#,0\") & \"</text>\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='440' height='270' viewBox='0 0 440 270'><rect width='440' height='270' rx='16' fill='white'/><g font-family='Segoe UI' fill='rgb(32,51,77)'>\" & Cabecera & Forma & \"<text x='220' y='240' text-anchor='middle' font-size='10' fill='rgb(101,119,140)'>\" & Estado & \"</text><text x='220' y='259' text-anchor='middle' font-size='10' fill='rgb(101,119,140)'>Brecha = peso alto menos peso bajo; escala ±100 pp</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\")",
+            "formatString": "@",
+            "displayFolder": "Figuras",
+            "lineageTag": "26f87077-c80d-5f67-938f-8f7fa85579a6",
+            "description": "Comparación dinámica de medianas de cobro/emisión; respeta los grupos y la elegibilidad del indicador. Los faltantes se muestran como S/D.",
+            "dataCategory": "ImageUrl"
+          }
+        ]
+      },
+      {
+        "name": "GrupoCarga",
+        "isHidden": true,
+        "lineageTag": "80657903-9339-5135-99e4-85fc28eb8b6f",
+        "columns": [
+          {
+            "name": "Grupo",
+            "dataType": "string",
+            "sourceColumn": "Grupo",
+            "summarizeBy": "none",
+            "lineageTag": "26d2ac7f-938d-55d1-931a-c439fdb3f8fd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "GrupoCarga",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Datos = #table(type table [Grupo = text], {{\"Baja\"}, {\"Alta\"}}) in Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "GrupoPeso",
+        "isHidden": true,
+        "lineageTag": "6b6c0381-7e7b-52d3-ba91-7fee5da70464",
+        "columns": [
+          {
+            "name": "Grupo",
+            "dataType": "string",
+            "sourceColumn": "Grupo",
+            "summarizeBy": "none",
+            "lineageTag": "3b556fb2-5a72-55bb-81da-316e24e790be"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "GrupoPeso",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Datos = #table(type table [Grupo = text], {{\"Baja\"}, {\"Alta\"}}) in Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TramoEjecucion",
+        "isHidden": true,
+        "lineageTag": "a01ce2ad-ef15-5ad4-92a0-380038ed0fee",
+        "columns": [
+          {
+            "name": "Tramo",
+            "dataType": "string",
+            "sourceColumn": "Tramo",
+            "summarizeBy": "none",
+            "lineageTag": "408c94ad-ad8e-5aca-ae12-895d8108437e"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "TramoEjecucion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Datos = #table(type table [Tramo = text], {{\"Por debajo del PIM\"}, {\"Alcanza el PIM\"}}) in Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "ViaCobro",
+        "isHidden": true,
+        "lineageTag": "5bbbb6ee-1ab9-5009-8b04-843de9b4ef1a",
+        "columns": [
+          {
+            "name": "Via",
+            "dataType": "string",
+            "sourceColumn": "Via",
+            "summarizeBy": "none",
+            "lineageTag": "e6b9e0e3-9554-5273-966b-1ffa8fe59ae0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ViaCobro",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Datos = #table(type table [Via = text], {{\"Ordinaria\"}, {\"Coactiva\"}}) in Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "TramoRecaudacion",
+        "isHidden": true,
+        "lineageTag": "d8eba700-a7d6-54d4-ac4f-616fcd0537da",
+        "columns": [
+          {
+            "name": "Nivel",
+            "dataType": "string",
+            "sourceColumn": "Nivel",
+            "summarizeBy": "none",
+            "lineageTag": "ba017acc-ed55-5044-b91a-eb92abf3b194"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "TramoRecaudacion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Datos = #table(type table [Nivel = text], {{\"Todos\"}, {\"Baja\"}, {\"Media\"}, {\"Alta\"}}) in Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimAno",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "1ea9beb4-b3f0-5b1d-9661-77482e45c462",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesCorteSIAF",
+            "dataType": "int64",
+            "lineageTag": "4e9430fc-81a3-5a00-be95-45661c9e8569",
+            "sourceColumn": "MesCorteSIAF",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesComparacion",
+            "dataType": "int64",
+            "lineageTag": "25ce74b0-7ac2-580f-b90f-3260a3557178",
+            "sourceColumn": "MesComparacion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstadoSIAF",
+            "dataType": "string",
+            "lineageTag": "a0d6b074-809f-5342-9168-9f5a10a1efbf",
+            "sourceColumn": "EstadoSIAF",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "ef444a62-29d8-46a2-9b52-4b6302ebfb13",
+        "partitions": [
+          {
+            "name": "DimAno",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimAno\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"MesCorteSIAF\", Int64.Type}, {\"MesComparacion\", Int64.Type}, {\"EstadoSIAF\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/DimAno."
+      },
+      {
+        "name": "DimFecha",
+        "columns": [
+          {
+            "name": "Fecha",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataCategory": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd/MM/yyyy",
+            "lineageTag": "bc0e5dcb-7a52-5d2c-987d-aed974f011be",
+            "sourceColumn": "Fecha",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "507e10ce-9a12-5447-96a0-7b9e3fc989c3",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mes",
+            "dataType": "int64",
+            "lineageTag": "8b65c698-075f-51c7-a9b2-732db6544861",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesNombre",
+            "dataType": "string",
+            "lineageTag": "bfc9ef59-6d70-5f1f-bb28-48f92aa2c4f7",
+            "sortByColumn": "Mes",
+            "sourceColumn": "MesNombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoMes",
+            "dataType": "string",
+            "lineageTag": "fb64c120-d772-5171-98db-853a2b945350",
+            "sourceColumn": "AnoMes",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "a8a296f0-05f3-40b2-8447-787e3dc7b26a",
+        "partitions": [
+          {
+            "name": "DimFecha",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimFecha\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Fecha\", type date}, {\"Ano\", Int64.Type}, {\"Mes\", Int64.Type}, {\"MesNombre\", type text}, {\"AnoMes\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/DimFecha."
+      },
+      {
+        "name": "DimFuente",
+        "columns": [
+          {
+            "name": "Fuente",
+            "dataType": "string",
+            "lineageTag": "5652ee46-79ef-5d47-9917-83c6b2594337",
+            "sourceColumn": "Fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Nombre",
+            "dataType": "string",
+            "lineageTag": "aeca3a0e-9bfb-5dfd-ae8a-904f8e572a6f",
+            "sourceColumn": "Nombre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9b1dc356-04b7-48ad-8239-7f0c28542ac9",
+        "partitions": [
+          {
+            "name": "DimFuente",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimFuente\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Fuente\", type text}, {\"Nombre\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/DimFuente."
+      },
+      {
+        "name": "DimGenerica",
+        "columns": [
+          {
+            "name": "Generica",
+            "dataType": "string",
+            "lineageTag": "7ff2bf87-da7a-56b5-a218-e78ea57fabc1",
+            "sourceColumn": "Generica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Nombre",
+            "dataType": "string",
+            "lineageTag": "873d1280-662d-50bc-8196-5f8ee7c7d5b3",
+            "sourceColumn": "Nombre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c3ed6a5d-e79a-4f01-9702-e11a7d4fcf1c",
+        "partitions": [
+          {
+            "name": "DimGenerica",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimGenerica\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Generica\", type text}, {\"Nombre\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/DimGenerica."
+      },
+      {
+        "name": "DimMunicipalidad",
+        "columns": [
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "e153e141-a1d9-5979-a401-215855bf0846",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "lineageTag": "0e581106-e15b-5e30-af54-97bfbf35aff8",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Municipalidad",
+            "dataType": "string",
+            "lineageTag": "94db4452-9cdd-5e56-95cc-034c85042a6f",
+            "sourceColumn": "Municipalidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Departamento",
+            "dataType": "string",
+            "lineageTag": "6cbdb60c-922b-5695-aa8f-64295010ae86",
+            "sourceColumn": "Departamento",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Provincia",
+            "dataType": "string",
+            "lineageTag": "94b35ac8-567e-5c97-990e-128ffa82db82",
+            "sourceColumn": "Provincia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Distrito",
+            "dataType": "string",
+            "lineageTag": "3f7b85e4-b817-5724-a183-c966fed6470d",
+            "sourceColumn": "Distrito",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoReferencia",
+            "dataType": "int64",
+            "lineageTag": "4f071849-79b3-5eef-a457-8edaf4e08b8b",
+            "sourceColumn": "AnoReferencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Categoria",
+            "dataType": "string",
+            "lineageTag": "6b26c34f-9eb9-587c-9f89-49ca1980a5af",
+            "sourceColumn": "Categoria",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstadoCategoria",
+            "dataType": "string",
+            "lineageTag": "2a8e96d7-ffab-51fd-b129-5e3f5f6187c1",
+            "sourceColumn": "EstadoCategoria",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PresenteRENAMU2022",
+            "dataType": "string",
+            "lineageTag": "0e1cac65-505f-5878-b26b-f16fce2bce86",
+            "sourceColumn": "PresenteRENAMU2022",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "df241816-8f85-4d3a-ac4b-c993fd951465",
+        "partitions": [
+          {
+            "name": "DimMunicipalidad",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimMunicipalidad\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"SEC_EJEC\", type text}, {\"UBIGEO\", type text}, {\"Municipalidad\", type text}, {\"Departamento\", type text}, {\"Provincia\", type text}, {\"Distrito\", type text}, {\"AnoReferencia\", Int64.Type}, {\"Categoria\", type text}, {\"EstadoCategoria\", type text}, {\"PresenteRENAMU2022\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/DimMunicipalidad."
+      },
+      {
+        "name": "DimRubro",
+        "columns": [
+          {
+            "name": "Rubro",
+            "dataType": "string",
+            "lineageTag": "7219c0fc-6fd5-5d67-b88e-77d08190c885",
+            "sourceColumn": "Rubro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Nombre",
+            "dataType": "string",
+            "lineageTag": "7bd51a02-9721-58ba-b27c-e6df79fffaef",
+            "sourceColumn": "Nombre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "23163763-6108-4670-ab1d-0316637381a1",
+        "partitions": [
+          {
+            "name": "DimRubro",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimRubro\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Rubro\", type text}, {\"Nombre\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/DimRubro."
+      },
+      {
+        "name": "FactPredialAnual",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "265b70c7-faa7-5b42-af12-d787fb74a4b5",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "5486de42-bd53-5ab6-9a30-949603f52e19",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoAplicacion",
+            "dataType": "int64",
+            "lineageTag": "f14ce3bd-a064-5a7a-902d-d186f910a866",
+            "sourceColumn": "AnoAplicacion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Periodo",
+            "dataType": "string",
+            "lineageTag": "2c734f4d-bca6-5ba5-aedd-76ccd2b67f98",
+            "sourceColumn": "Periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Corte",
+            "dataType": "string",
+            "lineageTag": "89035738-90f1-5bd2-8f4e-1abf74afe12b",
+            "sourceColumn": "Corte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Formulario",
+            "dataType": "string",
+            "lineageTag": "ee7fc0a0-2d9b-57ef-b849-9bbcea69211f",
+            "sourceColumn": "Formulario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesesReportados",
+            "dataType": "int64",
+            "lineageTag": "b3a28cc5-7ba7-5cf6-b78e-32ecd6c3a6a7",
+            "sourceColumn": "MesesReportados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesCorte",
+            "dataType": "int64",
+            "lineageTag": "5bcd24b7-f82f-5f9d-93ff-81677754cdef",
+            "sourceColumn": "MesCorte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Definicion",
+            "dataType": "string",
+            "lineageTag": "afc63313-70ab-546b-a651-373a9efef186",
+            "sourceColumn": "Definicion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ActualOrdinaria",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "559553e6-c2be-5689-a33c-492b6fa3b3e1",
+            "sourceColumn": "ActualOrdinaria",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ActualCoactiva",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "5fd023f5-58c9-57f2-89a8-f86c1f6d27a1",
+            "sourceColumn": "ActualCoactiva",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AnteriorOrdinaria",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "75424f51-6dec-5600-a490-e529c0ee4f72",
+            "sourceColumn": "AnteriorOrdinaria",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AnteriorCoactiva",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "6653ee69-f287-5dbf-90e0-2f147d32088f",
+            "sourceColumn": "AnteriorCoactiva",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "lineageTag": "32b6e144-491f-54bb-9641-0a28b41331af",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b94039b4-4c38-4426-9ca3-82e48785dca4",
+        "partitions": [
+          {
+            "name": "FactPredialAnual",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactPredialAnual\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"AnoAplicacion\", Int64.Type}, {\"Periodo\", type text}, {\"Corte\", type text}, {\"Formulario\", type text}, {\"MesesReportados\", Int64.Type}, {\"MesCorte\", Int64.Type}, {\"Definicion\", type text}, {\"ActualOrdinaria\", Currency.Type}, {\"ActualCoactiva\", Currency.Type}, {\"AnteriorOrdinaria\", Currency.Type}, {\"AnteriorCoactiva\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/FactPredialAnual."
+      },
+      {
+        "name": "FactPresupuesto",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "a0be1258-6f12-58fe-993b-2c2a999d3135",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "911e5d29-7226-51ae-b20c-2e1fdf16d67f",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fuente",
+            "dataType": "string",
+            "lineageTag": "f4f39db7-d1f2-5b8f-9447-1ef3bae7bb62",
+            "sourceColumn": "Fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rubro",
+            "dataType": "string",
+            "lineageTag": "15145347-1063-51c0-8ab6-756a36b1b1df",
+            "sourceColumn": "Rubro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Generica",
+            "dataType": "string",
+            "lineageTag": "9b033323-2e25-57d9-bf44-0eb013db47cf",
+            "sourceColumn": "Generica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PIA",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "6a5928ea-04aa-5587-96b0-da7f1b2fd48a",
+            "sourceColumn": "PIA",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PIM",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "b83a5c08-4ecc-50f2-9c92-6116ec149f4f",
+            "sourceColumn": "PIM",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "lineageTag": "2cef367c-2c09-52b0-8758-729575acc723",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "febf6e19-d49a-4692-b5f3-b0afeed1be6a",
+        "partitions": [
+          {
+            "name": "FactPresupuesto",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactPresupuesto\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"Fuente\", type text}, {\"Rubro\", type text}, {\"Generica\", type text}, {\"PIA\", Currency.Type}, {\"PIM\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/FactPresupuesto."
+      },
+      {
+        "name": "FactRecaudacion",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "dabccf44-2754-5da0-8091-6669f870ed1d",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mes",
+            "dataType": "int64",
+            "lineageTag": "54147e98-9623-5e00-bde1-b3297cd53212",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "382feb85-fb2e-595f-bd62-e6b641faf442",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fuente",
+            "dataType": "string",
+            "lineageTag": "2a3ee3b6-3202-581d-b893-d842fa577ad7",
+            "sourceColumn": "Fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rubro",
+            "dataType": "string",
+            "lineageTag": "1b607e95-ea63-5036-803b-6e259a6bfedc",
+            "sourceColumn": "Rubro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Generica",
+            "dataType": "string",
+            "lineageTag": "98c71b52-f8e7-539e-a972-3fe39600d225",
+            "sourceColumn": "Generica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fecha",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataCategory": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd/MM/yyyy",
+            "lineageTag": "d99a83ca-c821-59a2-bcf1-3e07514591ab",
+            "sourceColumn": "Fecha",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recaudado",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "37ec2281-fb5c-5f34-93be-c2f94a72a3d7",
+            "sourceColumn": "Recaudado",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "lineageTag": "ba9880fc-c477-5bbf-8458-49dc33efe119",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "d1514a3e-98bb-4c3e-b6af-0c522a4a9f5c",
+        "partitions": [
+          {
+            "name": "FactRecaudacion",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactRecaudacion\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"Mes\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"Fuente\", type text}, {\"Rubro\", type text}, {\"Generica\", type text}, {\"Fecha\", type date}, {\"Recaudado\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/FactRecaudacion."
+      },
+      {
+        "name": "FactSaldosPredial",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "0523c060-c971-5ae7-916f-af4c1254db11",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "a801c69c-7cb2-5e73-9f43-258b7ed1d938",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoAplicacion",
+            "dataType": "int64",
+            "lineageTag": "3edf4ae3-4f70-5607-b59f-afcd46d61c81",
+            "sourceColumn": "AnoAplicacion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Periodo",
+            "dataType": "string",
+            "lineageTag": "de313d6c-f79d-5810-9cdb-0555b4607c83",
+            "sourceColumn": "Periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Corte",
+            "dataType": "string",
+            "lineageTag": "3c003dc4-cb30-5ce9-b9e2-8c33fe46049a",
+            "sourceColumn": "Corte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Formulario",
+            "dataType": "string",
+            "lineageTag": "7bf02867-a8a3-5e4c-a9e4-4d97a6810ba7",
+            "sourceColumn": "Formulario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesesReportados",
+            "dataType": "int64",
+            "lineageTag": "5b27ce98-b59e-5329-9262-ab1c17cc2b24",
+            "sourceColumn": "MesesReportados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesCorte",
+            "dataType": "int64",
+            "lineageTag": "3fd5f48c-3539-55d8-8769-352ca06e9b16",
+            "sourceColumn": "MesCorte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Definicion",
+            "dataType": "string",
+            "lineageTag": "5ac41ca7-2ea8-5191-a9aa-bdcd40ddf075",
+            "sourceColumn": "Definicion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SaldoOrdinario",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "c42cc5f5-f050-5ef8-9da2-925365ee62eb",
+            "sourceColumn": "SaldoOrdinario",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SaldoCoactivo",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "9b4342f1-fd20-5763-8f96-408fdd99ff81",
+            "sourceColumn": "SaldoCoactivo",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "lineageTag": "0cdeff64-8844-5058-afc3-23d4a078b3ca",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "8881bc22-4dc6-4511-aade-46df8512ee9c",
+        "partitions": [
+          {
+            "name": "FactSaldosPredial",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactSaldosPredial\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"AnoAplicacion\", Int64.Type}, {\"Periodo\", type text}, {\"Corte\", type text}, {\"Formulario\", type text}, {\"MesesReportados\", Int64.Type}, {\"MesCorte\", Int64.Type}, {\"Definicion\", type text}, {\"SaldoOrdinario\", Currency.Type}, {\"SaldoCoactivo\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ],
+        "isHidden": false,
+        "description": "Tabla histórica importada directamente de Gold/FactSaldosPredial."
+      },
+      {
+        "name": "FactSiafPredial2022",
+        "isHidden": false,
+        "lineageTag": "c7adc20d-a954-5358-b937-d409f0fb2ccd",
+        "columns": [
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none",
+            "lineageTag": "1e016f7c-8e3b-5dbd-8446-68f0afa423b5"
+          },
+          {
+            "name": "PIM",
+            "dataType": "double",
+            "sourceColumn": "PIM",
+            "summarizeBy": "none",
+            "lineageTag": "0c6d0793-6079-5240-884f-29a9aa20edec"
+          },
+          {
+            "name": "Caja",
+            "dataType": "double",
+            "sourceColumn": "Caja",
+            "summarizeBy": "none",
+            "lineageTag": "3a2c2c04-0fba-5114-95a0-da5927d87468"
+          },
+          {
+            "name": "FilasOrigen",
+            "dataType": "int64",
+            "sourceColumn": "FilasOrigen",
+            "summarizeBy": "none",
+            "lineageTag": "cffbb45d-795d-573d-9cfc-e4afe86f1105"
+          },
+          {
+            "name": "Ejecutoras",
+            "dataType": "string",
+            "sourceColumn": "Ejecutoras",
+            "summarizeBy": "none",
+            "lineageTag": "ed9c6e46-9f2c-5c38-aeae-615b735b5324"
+          },
+          {
+            "name": "DetallesPredial",
+            "dataType": "string",
+            "sourceColumn": "DetallesPredial",
+            "summarizeBy": "none",
+            "lineageTag": "0ba30db0-5d0c-58ec-a8c9-147c2e4033d6"
+          },
+          {
+            "name": "_source_file",
+            "dataType": "string",
+            "sourceColumn": "_source_file",
+            "summarizeBy": "none",
+            "lineageTag": "5dadd390-cd8c-5edc-9ecf-d0e3155706d1"
+          },
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none",
+            "lineageTag": "c6b3f790-2686-5ce6-b945-b91df2ea2b14"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactSiafPredial2022",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Base = LeerGold(\"FactSiafPredial2022\"),",
+                "  Listas = Table.TransformColumns(Base, {{\"Ejecutoras\", each if _ = null then null else Text.Combine(List.Transform(_, Text.From), \"; \"), type text}, {\"DetallesPredial\", each if _ = null then null else Text.Combine(List.Transform(_, Text.From), \"; \"), type text}}),",
+                "  Tipos = Table.TransformColumnTypes(Listas, {{\"UBIGEO\", type text}, {\"PIM\", type number}, {\"Caja\", type number}, {\"FilasOrigen\", Int64.Type}, {\"Ejecutoras\", type text}, {\"DetallesPredial\", type text}, {\"_source_file\", type text}, {\"Ano\", Int64.Type}})",
+                "in Tipos"
+              ]
+            }
+          }
+        ],
+        "description": "Gold/FactSiafPredial2022. Hecho fuente del ejercicio 2022, relacionado por UBIGEO y año."
+      },
+      {
+        "name": "FactSismeprePredial2022",
+        "isHidden": false,
+        "lineageTag": "3c3d1d04-3def-5964-9793-6babbb98256f",
+        "columns": [
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none",
+            "lineageTag": "30bd6ee4-dd9f-59a0-a54e-22f93f9aa7aa"
+          },
+          {
+            "name": "ActualOrdinaria",
+            "dataType": "double",
+            "sourceColumn": "ActualOrdinaria",
+            "summarizeBy": "none",
+            "lineageTag": "10b2ca6a-3d66-5860-97da-76cb36ecbe59"
+          },
+          {
+            "name": "ActualCoactiva",
+            "dataType": "double",
+            "sourceColumn": "ActualCoactiva",
+            "summarizeBy": "none",
+            "lineageTag": "d95a1f26-e858-5ce1-b562-a1b7a18430d5"
+          },
+          {
+            "name": "AnteriorOrdinaria",
+            "dataType": "double",
+            "sourceColumn": "AnteriorOrdinaria",
+            "summarizeBy": "none",
+            "lineageTag": "83fee276-8e84-5878-9786-63ea20bfe5c5"
+          },
+          {
+            "name": "AnteriorCoactiva",
+            "dataType": "double",
+            "sourceColumn": "AnteriorCoactiva",
+            "summarizeBy": "none",
+            "lineageTag": "138a1620-0aa4-54b1-9c94-b2cc60e9e4ba"
+          },
+          {
+            "name": "Emision",
+            "dataType": "double",
+            "sourceColumn": "Emision",
+            "summarizeBy": "none",
+            "lineageTag": "fd73c0d6-2123-53c1-a274-f440e6b91cc8"
+          },
+          {
+            "name": "Afectos",
+            "dataType": "double",
+            "sourceColumn": "Afectos",
+            "summarizeBy": "none",
+            "lineageTag": "0d8ec6bd-5b9a-51bd-9c49-9862cb864264"
+          },
+          {
+            "name": "SaldoOrdinario",
+            "dataType": "double",
+            "sourceColumn": "SaldoOrdinario",
+            "summarizeBy": "none",
+            "lineageTag": "39a76cd3-6827-56ef-ac5f-ce931b075e6f"
+          },
+          {
+            "name": "SaldoCoactivo",
+            "dataType": "double",
+            "sourceColumn": "SaldoCoactivo",
+            "summarizeBy": "none",
+            "lineageTag": "69d581cd-6ee9-57fb-90b4-025d202588b7"
+          },
+          {
+            "name": "AplicacionRECAUDACION",
+            "dataType": "int64",
+            "sourceColumn": "AplicacionRECAUDACION",
+            "summarizeBy": "none",
+            "lineageTag": "3b7c5f1e-1e21-54b4-a5a4-c1172b20a1e6"
+          },
+          {
+            "name": "PeriodoRECAUDACION",
+            "dataType": "int64",
+            "sourceColumn": "PeriodoRECAUDACION",
+            "summarizeBy": "none",
+            "lineageTag": "03f25a76-44b2-58b1-8637-12e27ad18de1"
+          },
+          {
+            "name": "AplicacionEMISION",
+            "dataType": "int64",
+            "sourceColumn": "AplicacionEMISION",
+            "summarizeBy": "none",
+            "lineageTag": "dbb8c599-ec91-5be0-9188-b62d6472e047"
+          },
+          {
+            "name": "PeriodoEMISION",
+            "dataType": "int64",
+            "sourceColumn": "PeriodoEMISION",
+            "summarizeBy": "none",
+            "lineageTag": "58972393-9d9f-53d1-bcb4-fb94065aa21a"
+          },
+          {
+            "name": "AplicacionSALDOS",
+            "dataType": "int64",
+            "sourceColumn": "AplicacionSALDOS",
+            "summarizeBy": "none",
+            "lineageTag": "76adca90-8940-524a-97dd-832a379ab229"
+          },
+          {
+            "name": "PeriodoSALDOS",
+            "dataType": "int64",
+            "sourceColumn": "PeriodoSALDOS",
+            "summarizeBy": "none",
+            "lineageTag": "1e25782e-d2d2-5b71-99c8-7f21f5fdbfe6"
+          },
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none",
+            "lineageTag": "c9991846-e9dc-585a-8193-fce9ecdb1930"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactSismeprePredial2022",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Base = LeerGold(\"FactSismeprePredial2022\"),",
+                "  Tipos = Table.TransformColumnTypes(Base, {{\"UBIGEO\", type text}, {\"ActualOrdinaria\", type number}, {\"ActualCoactiva\", type number}, {\"AnteriorOrdinaria\", type number}, {\"AnteriorCoactiva\", type number}, {\"Emision\", type number}, {\"Afectos\", type number}, {\"SaldoOrdinario\", type number}, {\"SaldoCoactivo\", type number}, {\"AplicacionRECAUDACION\", Int64.Type}, {\"PeriodoRECAUDACION\", Int64.Type}, {\"AplicacionEMISION\", Int64.Type}, {\"PeriodoEMISION\", Int64.Type}, {\"AplicacionSALDOS\", Int64.Type}, {\"PeriodoSALDOS\", Int64.Type}, {\"Ano\", Int64.Type}})",
+                "in Tipos"
+              ]
+            }
+          }
+        ],
+        "description": "Gold/FactSismeprePredial2022. Hecho fuente del ejercicio 2022, relacionado por UBIGEO y año."
+      },
+      {
+        "name": "ingreso_categoria_anio",
+        "isHidden": false,
+        "lineageTag": "dfff74ae-3294-50f2-909d-1ff4582fb398",
+        "columns": [
+          {
+            "name": "categoria",
+            "dataType": "string",
+            "sourceColumn": "categoria",
+            "summarizeBy": "none",
+            "lineageTag": "50adf444-6c79-5c5d-95c8-fb08044665f0"
+          },
+          {
+            "name": "recaudado",
+            "dataType": "double",
+            "sourceColumn": "recaudado",
+            "summarizeBy": "none",
+            "lineageTag": "30d1bd65-d5fc-5fcf-9adc-f6d1a51baa4b"
+          },
+          {
+            "name": "pia",
+            "dataType": "double",
+            "sourceColumn": "pia",
+            "summarizeBy": "none",
+            "lineageTag": "2ed7a3f7-a061-5882-b2d8-8fb899ded1f9"
+          },
+          {
+            "name": "pim",
+            "dataType": "double",
+            "sourceColumn": "pim",
+            "summarizeBy": "none",
+            "lineageTag": "6c203f15-199b-5e10-9b46-f41f00830bdf"
+          },
+          {
+            "name": "anio",
+            "dataType": "int64",
+            "sourceColumn": "anio",
+            "summarizeBy": "none",
+            "lineageTag": "966f7574-8b50-591a-9a25-e068b8173b6f"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "ingreso_categoria_anio",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Base = LeerGold(\"ingreso_categoria_anio\"),",
+                "  Tipos = Table.TransformColumnTypes(Base, {{\"categoria\", type text}, {\"recaudado\", type number}, {\"pia\", type number}, {\"pim\", type number}, {\"anio\", Int64.Type}})",
+                "in Tipos"
+              ]
+            }
+          }
+        ],
+        "description": "Gold/ingreso_categoria_anio. Resumen por categoría y año; no tiene granularidad municipal."
+      }
+    ],
+    "relationships": [
+      {
+        "name": "0d5c375e-6bd7-58b9-8e2c-dd3dd728bc4f",
+        "fromTable": "FactPredialIntegrado2022",
+        "fromColumn": "UBIGEO",
+        "toTable": "DimGestion2022",
+        "toColumn": "UBIGEO",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "f74391af-53ec-4171-a5a1-9e236ff2110f",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "3b8b62d9-1619-4ed4-8ba1-20bb9217db17",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "179cc8fc-614b-4215-b8af-558622ef9a92",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactPredialAnual",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "323c26b2-c4ad-408a-af15-d7ec9e6e94c4",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactSaldosPredial",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "78b8cddc-62fa-4bc9-a668-b39d27d0f5fd",
+        "fromColumn": "Ano",
+        "fromTable": "DimFecha",
+        "toColumn": "Ano",
+        "toTable": "DimAno",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "e86ec4b3-fec1-42ec-ab59-81f4b6ae5d88",
+        "fromColumn": "Ano",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Ano",
+        "toTable": "DimAno",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "8e1cfbaa-7b1c-40b5-83eb-33be5bcb8a88",
+        "fromColumn": "Ano",
+        "fromTable": "FactPredialAnual",
+        "toColumn": "Ano",
+        "toTable": "DimAno",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "10ffaf63-632f-42fb-8247-dcedfc146844",
+        "fromColumn": "Ano",
+        "fromTable": "FactSaldosPredial",
+        "toColumn": "Ano",
+        "toTable": "DimAno",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "4f29801f-edc9-4b7c-a1ab-0e47e0bea6b0",
+        "fromColumn": "Fecha",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Fecha",
+        "toTable": "DimFecha",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "afdc6c31-f6b3-44e8-9e73-5abd73d9d18d",
+        "fromColumn": "Fuente",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Fuente",
+        "toTable": "DimFuente",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "d77adcb6-fe2f-42b3-833a-f2afd486ea94",
+        "fromColumn": "Fuente",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Fuente",
+        "toTable": "DimFuente",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "0436b6dd-b339-4065-9654-75b27d1690af",
+        "fromColumn": "Rubro",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Rubro",
+        "toTable": "DimRubro",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "0271cf73-ff7b-4d68-a66b-acb61f19fd32",
+        "fromColumn": "Rubro",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Rubro",
+        "toTable": "DimRubro",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "2141afcc-d7c5-4667-9898-adb9b362c408",
+        "fromColumn": "Generica",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Generica",
+        "toTable": "DimGenerica",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "98dd3780-623a-47ae-b345-a1c031eb5f81",
+        "fromColumn": "Generica",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Generica",
+        "toTable": "DimGenerica",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "5ceb38db-1a0d-5711-b7b4-2f42435c3789",
+        "fromTable": "DimGestion2022",
+        "fromColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "toColumn": "UBIGEO",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "6c439fda-4205-5bed-8d0b-122bb793ef78",
+        "fromTable": "FactPredialIntegrado2022",
+        "fromColumn": "Ano",
+        "toTable": "DimAno",
+        "toColumn": "Ano",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "bc719a99-0c50-5136-a3eb-551a49879092",
+        "fromTable": "FactSiafPredial2022",
+        "fromColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "toColumn": "UBIGEO",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "68738c0c-9954-5406-83d6-e1dffb34c648",
+        "fromTable": "FactSiafPredial2022",
+        "fromColumn": "Ano",
+        "toTable": "DimAno",
+        "toColumn": "Ano",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "2a9b877c-7e24-529e-8f51-8f32fd5ac2fa",
+        "fromTable": "FactSismeprePredial2022",
+        "fromColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad",
+        "toColumn": "UBIGEO",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "1a3c5ab1-5b6f-581b-a1cc-caa561a583b1",
+        "fromTable": "FactSismeprePredial2022",
+        "fromColumn": "Ano",
+        "toTable": "DimAno",
+        "toColumn": "Ano",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "82474674-f64f-52a7-90e2-c8a5ae74904c",
+        "fromTable": "ingreso_categoria_anio",
+        "fromColumn": "anio",
+        "toTable": "DimAno",
+        "toColumn": "Ano",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DimGestion2022\", \"FactPredialIntegrado2022\", \"GrupoCarga\", \"GrupoPeso\", \"TramoEjecucion\", \"ViaCobro\", \"TramoRecaudacion\", \"DimAno\", \"DimFecha\", \"DimFuente\", \"DimGenerica\", \"DimMunicipalidad\", \"DimRubro\", \"FactPredialAnual\", \"FactPresupuesto\", \"FactRecaudacion\", \"FactSaldosPredial\", \"FactSiafPredial2022\", \"FactSismeprePredial2022\", \"ingreso_categoria_anio\"]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "estado": "CORRECTO",
+  "celdas_explicativas_reescritas": 27,
+  "celdas_codigo": 22,
+  "cambios_calculos": false,
+  "cambios_rotulos": {
+    "Corrida publicada:": "Identificador de datos:",
+    "Ejecución de la extensión:": "Identificador del análisis predial:"
+  },
+  "criterio": "Explicación sencilla y fiel a cada celda; se conservan ejemplos, alcances, faltantes y controles."
+}

@@ -1,0 +1,17 @@
+{
+  "run": "2026-11-30",
+  "estado": "PUBLICADO_LOCAL",
+  "tipo": "EXTENSION_PREDIAL_2022",
+  "silver": [
+    "gestion_renamu_2022",
+    "predial_siaf_2022",
+    "predial_sismepre_2022"
+  ],
+  "gold": [
+    "DimGestion2022",
+    "FactSiafPredial2022",
+    "FactSismeprePredial2022",
+    "FactPredialIntegrado2022"
+  ],
+  "nota": "No sustituye ultima_ejecucion hist\u00f3rica ni sus tablas. Power BI pendiente de conexi\u00f3n."
+}

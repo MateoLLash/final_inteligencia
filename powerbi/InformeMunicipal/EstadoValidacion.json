@@ -1,0 +1,20 @@
+{
+  "estado": "PARQUET_CONFIGURADO_PENDIENTE_ACTUALIZACION_DESKTOP",
+  "run": "2026-11-17_migracion_spark",
+  "tablasAdaptadas": [
+    "DimAno",
+    "DimFecha",
+    "DimFuente",
+    "DimGenerica",
+    "DimMunicipalidad",
+    "DimRubro",
+    "FactPredialAnual",
+    "FactPresupuesto",
+    "FactRecaudacion",
+    "FactSaldosPredial"
+  ],
+  "llaveMunicipal": "UBIGEO",
+  "paginasConservadas": 6,
+  "publicadoEnServicio": false,
+  "respaldoAnteriorRetiradoPorDepuracion": true
+}

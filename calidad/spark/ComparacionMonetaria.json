@@ -1,0 +1,380 @@
+[
+  {
+    "anio": 2015,
+    "campo": "PIA",
+    "anterior": "15230682622.00",
+    "spark": "15230682622.00",
+    "coincide": true
+  },
+  {
+    "anio": 2015,
+    "campo": "PIM",
+    "anterior": "23981697082.00",
+    "spark": "23981697082.00",
+    "coincide": true
+  },
+  {
+    "anio": 2015,
+    "campo": "Recaudado",
+    "anterior": "23379799371.92",
+    "spark": "23379799371.92",
+    "coincide": true
+  },
+  {
+    "anio": 2019,
+    "campo": "PIA",
+    "anterior": "17176954509.00",
+    "spark": "17176954509.00",
+    "coincide": true
+  },
+  {
+    "anio": 2019,
+    "campo": "PIM",
+    "anterior": "30611969755.00",
+    "spark": "30611969755.00",
+    "coincide": true
+  },
+  {
+    "anio": 2019,
+    "campo": "Recaudado",
+    "anterior": "29207075904.64",
+    "spark": "29207075904.64",
+    "coincide": true
+  },
+  {
+    "anio": 2010,
+    "campo": "PIA",
+    "anterior": "9138750404.00",
+    "spark": "9138750404.00",
+    "coincide": true
+  },
+  {
+    "anio": 2010,
+    "campo": "PIM",
+    "anterior": "20936495766.00",
+    "spark": "20936495766.00",
+    "coincide": true
+  },
+  {
+    "anio": 2010,
+    "campo": "Recaudado",
+    "anterior": "20161720469.81",
+    "spark": "20161720469.81",
+    "coincide": true
+  },
+  {
+    "anio": 2016,
+    "campo": "PIA",
+    "anterior": "14269909830.00",
+    "spark": "14269909830.00",
+    "coincide": true
+  },
+  {
+    "anio": 2016,
+    "campo": "PIM",
+    "anterior": "26444948923.00",
+    "spark": "26444948923.00",
+    "coincide": true
+  },
+  {
+    "anio": 2016,
+    "campo": "Recaudado",
+    "anterior": "25955945617.82",
+    "spark": "25955945617.82",
+    "coincide": true
+  },
+  {
+    "anio": 2017,
+    "campo": "PIA",
+    "anterior": "14553447220.00",
+    "spark": "14553447220.00",
+    "coincide": true
+  },
+  {
+    "anio": 2017,
+    "campo": "PIM",
+    "anterior": "29055111952.00",
+    "spark": "29055111952.00",
+    "coincide": true
+  },
+  {
+    "anio": 2017,
+    "campo": "Recaudado",
+    "anterior": "28792315811.73",
+    "spark": "28792315811.73",
+    "coincide": true
+  },
+  {
+    "anio": 2025,
+    "campo": "PIA",
+    "anterior": "28435132264.00",
+    "spark": "28435132264.00",
+    "coincide": true
+  },
+  {
+    "anio": 2025,
+    "campo": "PIM",
+    "anterior": "43220975328.00",
+    "spark": "43220975328.00",
+    "coincide": true
+  },
+  {
+    "anio": 2025,
+    "campo": "Recaudado",
+    "anterior": "46161337422.01",
+    "spark": "46161337422.01",
+    "coincide": true
+  },
+  {
+    "anio": 2022,
+    "campo": "PIA",
+    "anterior": "19281181547.00",
+    "spark": "19281181547.00",
+    "coincide": true
+  },
+  {
+    "anio": 2022,
+    "campo": "PIM",
+    "anterior": "46206114337.00",
+    "spark": "46206114337.00",
+    "coincide": true
+  },
+  {
+    "anio": 2022,
+    "campo": "Recaudado",
+    "anterior": "45705723223.25",
+    "spark": "45705723223.25",
+    "coincide": true
+  },
+  {
+    "anio": 2023,
+    "campo": "PIA",
+    "anterior": "25117221373.00",
+    "spark": "25117221373.00",
+    "coincide": true
+  },
+  {
+    "anio": 2023,
+    "campo": "PIM",
+    "anterior": "40007054554.00",
+    "spark": "40007054554.00",
+    "coincide": true
+  },
+  {
+    "anio": 2023,
+    "campo": "Recaudado",
+    "anterior": "42540041644.62",
+    "spark": "42540041644.62",
+    "coincide": true
+  },
+  {
+    "anio": 2009,
+    "campo": "PIA",
+    "anterior": "11999770343.00",
+    "spark": "11999770343.00",
+    "coincide": true
+  },
+  {
+    "anio": 2009,
+    "campo": "PIM",
+    "anterior": "20695880588.00",
+    "spark": "20695880588.00",
+    "coincide": true
+  },
+  {
+    "anio": 2009,
+    "campo": "Recaudado",
+    "anterior": "18496566589.82",
+    "spark": "18496566589.82",
+    "coincide": true
+  },
+  {
+    "anio": 2011,
+    "campo": "PIA",
+    "anterior": "10793489970.00",
+    "spark": "10793489970.00",
+    "coincide": true
+  },
+  {
+    "anio": 2011,
+    "campo": "PIM",
+    "anterior": "21313954962.00",
+    "spark": "21313954962.00",
+    "coincide": true
+  },
+  {
+    "anio": 2011,
+    "campo": "Recaudado",
+    "anterior": "20858379545.35",
+    "spark": "20858379545.35",
+    "coincide": true
+  },
+  {
+    "anio": 2021,
+    "campo": "PIA",
+    "anterior": "19612831122.00",
+    "spark": "19612831122.00",
+    "coincide": true
+  },
+  {
+    "anio": 2021,
+    "campo": "PIM",
+    "anterior": "41972679368.00",
+    "spark": "41972679368.00",
+    "coincide": true
+  },
+  {
+    "anio": 2021,
+    "campo": "Recaudado",
+    "anterior": "41019387657.48",
+    "spark": "41019387657.48",
+    "coincide": true
+  },
+  {
+    "anio": 2012,
+    "campo": "PIA",
+    "anterior": "14826201287.00",
+    "spark": "14826201287.00",
+    "coincide": true
+  },
+  {
+    "anio": 2012,
+    "campo": "PIM",
+    "anterior": "27204557897.00",
+    "spark": "27204557897.00",
+    "coincide": true
+  },
+  {
+    "anio": 2012,
+    "campo": "Recaudado",
+    "anterior": "26275624987.76",
+    "spark": "26275624987.76",
+    "coincide": true
+  },
+  {
+    "anio": 2014,
+    "campo": "PIA",
+    "anterior": "16352951558.00",
+    "spark": "16352951558.00",
+    "coincide": true
+  },
+  {
+    "anio": 2014,
+    "campo": "PIM",
+    "anterior": "27065641744.00",
+    "spark": "27065641744.00",
+    "coincide": true
+  },
+  {
+    "anio": 2014,
+    "campo": "Recaudado",
+    "anterior": "25854964812.36",
+    "spark": "25854964812.36",
+    "coincide": true
+  },
+  {
+    "anio": 2020,
+    "campo": "PIA",
+    "anterior": "17975452116.00",
+    "spark": "17975452116.00",
+    "coincide": true
+  },
+  {
+    "anio": 2020,
+    "campo": "PIM",
+    "anterior": "34936268874.00",
+    "spark": "34936268874.00",
+    "coincide": true
+  },
+  {
+    "anio": 2020,
+    "campo": "Recaudado",
+    "anterior": "33460037363.39",
+    "spark": "33460037363.39",
+    "coincide": true
+  },
+  {
+    "anio": 2024,
+    "campo": "PIA",
+    "anterior": "29706504568.00",
+    "spark": "29706504568.00",
+    "coincide": true
+  },
+  {
+    "anio": 2024,
+    "campo": "PIM",
+    "anterior": "42037734415.00",
+    "spark": "42037734415.00",
+    "coincide": true
+  },
+  {
+    "anio": 2024,
+    "campo": "Recaudado",
+    "anterior": "44935373340.16",
+    "spark": "44935373340.16",
+    "coincide": true
+  },
+  {
+    "anio": 2026,
+    "campo": "PIA",
+    "anterior": "30394734607.00",
+    "spark": "30394734607.00",
+    "coincide": true
+  },
+  {
+    "anio": 2026,
+    "campo": "PIM",
+    "anterior": "51834031425.00",
+    "spark": "51834031425.00",
+    "coincide": true
+  },
+  {
+    "anio": 2026,
+    "campo": "Recaudado",
+    "anterior": "46694584368.16",
+    "spark": "46694584368.16",
+    "coincide": true
+  },
+  {
+    "anio": 2013,
+    "campo": "PIA",
+    "anterior": "17559535020.00",
+    "spark": "17559535020.00",
+    "coincide": true
+  },
+  {
+    "anio": 2013,
+    "campo": "PIM",
+    "anterior": "28949550688.00",
+    "spark": "28949550688.00",
+    "coincide": true
+  },
+  {
+    "anio": 2013,
+    "campo": "Recaudado",
+    "anterior": "26565006182.23",
+    "spark": "26565006182.23",
+    "coincide": true
+  },
+  {
+    "anio": 2018,
+    "campo": "PIA",
+    "anterior": "15386258259.00",
+    "spark": "15386258259.00",
+    "coincide": true
+  },
+  {
+    "anio": 2018,
+    "campo": "PIM",
+    "anterior": "33760388338.00",
+    "spark": "33760388338.00",
+    "coincide": true
+  },
+  {
+    "anio": 2018,
+    "campo": "Recaudado",
+    "anterior": "32385766518.53",
+    "spark": "32385766518.53",
+    "coincide": true
+  }
+]

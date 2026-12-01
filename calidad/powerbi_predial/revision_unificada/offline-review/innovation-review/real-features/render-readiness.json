@@ -1,0 +1,23 @@
+﻿{
+    "schema":  "codex.powerbi.reportRenderReadiness.v1",
+    "generated":  "2026-11-30T17:14:59",
+    "checkCount":  3,
+    "checks":  [
+                   {
+                       "name":  "PBIP visual JSON parses",
+                       "status":  "Fail"
+                   },
+                   {
+                       "name":  "Manual Desktop render validation",
+                       "status":  "Required"
+                   },
+                   {
+                       "name":  "Screenshot inspection",
+                       "status":  "Required",
+                       "path":  ""
+                   }
+               ],
+    "evidenceMaturity":  "Blocked",
+    "readyForAutomatedPublish":  false,
+    "readinessNote":  "Automated publish is intentionally disabled; use this as render evidence plus manual Desktop validation."
+}

@@ -1,0 +1,14 @@
+{
+  "estado": "NOTEBOOK_EJECUTADO_SIN_ERRORES",
+  "notebook": "notebooks/01_Recorrido_medallion.ipynb",
+  "celdas": 37,
+  "celdasCodigoEjecutadas": 19,
+  "errores": [],
+  "interfacesHTTP": {
+    "Jupyter": 200,
+    "SparkUI": 200
+  },
+  "parquetConservaTamanoYFecha": true,
+  "modo": "Consultas y demostracion en memoria; sin escrituras a Bronze/Silver/Gold",
+  "pruebasOperacion": 6
+}

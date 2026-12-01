@@ -1,0 +1,77 @@
+{
+  "fuente": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2022/Diccionario.pdf",
+  "campos": {
+    "P16_5": {
+      "significado": "SRTM declarado",
+      "informante": "VFI_P16",
+      "si": "5",
+      "no": "0",
+      "paginaPDF": 5,
+      "referencia": "2022"
+    },
+    "P17_7": {
+      "significado": "Sistema de rentas y administracion tributaria",
+      "informante": "VFI_P17",
+      "si": "7",
+      "no": "0",
+      "paginaPDF": 5,
+      "referencia": "2022"
+    },
+    "P17_8": {
+      "significado": "Sistema de catastro",
+      "informante": "VFI_P17",
+      "si": "8",
+      "no": "0",
+      "paginaPDF": 5,
+      "referencia": "2022"
+    },
+    "P31_3": {
+      "significado": "pago en línea a través de la página web de la municipalidad",
+      "informante": "VFI_P31",
+      "si": "3",
+      "no": "0",
+      "paginaPDF": 21,
+      "referencia": "2022"
+    },
+    "P31_1": {
+      "significado": "pago en efectivo en la ventanilla municipal",
+      "informante": "VFI_P31",
+      "si": "1",
+      "no": "0",
+      "paginaPDF": 21,
+      "referencia": "2022"
+    },
+    "P31_2": {
+      "significado": "pago con tarjeta de crédito o débito en la ventanilla municipal",
+      "informante": "VFI_P31",
+      "si": "2",
+      "no": "0",
+      "paginaPDF": 21,
+      "referencia": "2022"
+    },
+    "P31_4": {
+      "significado": "pago mediante bancos, agentes, cajas municipales u otras instituciones financieras",
+      "informante": "VFI_P31",
+      "si": "4",
+      "no": "0",
+      "paginaPDF": 21,
+      "referencia": "2022"
+    }
+  },
+  "personal": {
+    "P32_1_T": "31-12-2021",
+    "P32_2_T": "31-03-2022",
+    "informante": "VFI_P32=1",
+    "tiene": "P32=1",
+    "noTiene": "P32=2"
+  },
+  "coactiva": {
+    "campo": "P33A",
+    "informante": "VFI_P33=1",
+    "codigos": {
+      "1": "Tiene y depende de ATM",
+      "2": "Tiene y no depende de ATM",
+      "3": "No tiene"
+    }
+  }
+}

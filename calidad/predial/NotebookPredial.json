@@ -1,0 +1,6 @@
+{
+  "estado": "CORRECTO",
+  "celdas_ejecutadas": 22,
+  "errores": 0,
+  "conservacion_parquet": "tamanos_y_fechas_iguales"
+}

@@ -1,0 +1,1164 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DimAno\",\"DimFecha\",\"DimFuente\",\"DimGenerica\",\"DimMunicipalidad\",\"DimRubro\",\"FactPredialAnual\",\"FactPresupuesto\",\"FactRecaudacion\",\"FactSaldosPredial\",\"Indicadores\",\"FolderGold\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "es-PE",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "FolderGold",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ],
+        "expression": "\"C:\\Users\\MATEO\\Desktop\\final_inteligencia\\medallion\\gold\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "kind": "m",
+        "lineageTag": "21ac852b-f66a-44f6-96ea-83d3291a383c"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "f74391af-53ec-4171-a5a1-9e236ff2110f",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad"
+      },
+      {
+        "name": "3b8b62d9-1619-4ed4-8ba1-20bb9217db17",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad"
+      },
+      {
+        "name": "179cc8fc-614b-4215-b8af-558622ef9a92",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactPredialAnual",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad"
+      },
+      {
+        "name": "323c26b2-c4ad-408a-af15-d7ec9e6e94c4",
+        "fromColumn": "UBIGEO",
+        "fromTable": "FactSaldosPredial",
+        "toColumn": "UBIGEO",
+        "toTable": "DimMunicipalidad"
+      },
+      {
+        "name": "78b8cddc-62fa-4bc9-a668-b39d27d0f5fd",
+        "fromColumn": "Ano",
+        "fromTable": "DimFecha",
+        "toColumn": "Ano",
+        "toTable": "DimAno"
+      },
+      {
+        "name": "e86ec4b3-fec1-42ec-ab59-81f4b6ae5d88",
+        "fromColumn": "Ano",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Ano",
+        "toTable": "DimAno"
+      },
+      {
+        "name": "8e1cfbaa-7b1c-40b5-83eb-33be5bcb8a88",
+        "fromColumn": "Ano",
+        "fromTable": "FactPredialAnual",
+        "toColumn": "Ano",
+        "toTable": "DimAno"
+      },
+      {
+        "name": "10ffaf63-632f-42fb-8247-dcedfc146844",
+        "fromColumn": "Ano",
+        "fromTable": "FactSaldosPredial",
+        "toColumn": "Ano",
+        "toTable": "DimAno"
+      },
+      {
+        "name": "4f29801f-edc9-4b7c-a1ab-0e47e0bea6b0",
+        "fromColumn": "Fecha",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Fecha",
+        "toTable": "DimFecha"
+      },
+      {
+        "name": "afdc6c31-f6b3-44e8-9e73-5abd73d9d18d",
+        "fromColumn": "Fuente",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Fuente",
+        "toTable": "DimFuente"
+      },
+      {
+        "name": "d77adcb6-fe2f-42b3-833a-f2afd486ea94",
+        "fromColumn": "Fuente",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Fuente",
+        "toTable": "DimFuente"
+      },
+      {
+        "name": "0436b6dd-b339-4065-9654-75b27d1690af",
+        "fromColumn": "Rubro",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Rubro",
+        "toTable": "DimRubro"
+      },
+      {
+        "name": "0271cf73-ff7b-4d68-a66b-acb61f19fd32",
+        "fromColumn": "Rubro",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Rubro",
+        "toTable": "DimRubro"
+      },
+      {
+        "name": "2141afcc-d7c5-4667-9898-adb9b362c408",
+        "fromColumn": "Generica",
+        "fromTable": "FactRecaudacion",
+        "toColumn": "Generica",
+        "toTable": "DimGenerica"
+      },
+      {
+        "name": "98dd3780-623a-47ae-b345-a1c031eb5f81",
+        "fromColumn": "Generica",
+        "fromTable": "FactPresupuesto",
+        "toColumn": "Generica",
+        "toTable": "DimGenerica"
+      }
+    ],
+    "sourceQueryCulture": "es-PE",
+    "tables": [
+      {
+        "name": "DimAno",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "2649a96c-6f30-43a3-81d0-594468e68e82",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesCorteSIAF",
+            "dataType": "int64",
+            "lineageTag": "eff26df0-bb3f-4ab3-b945-049f84fcaadd",
+            "sourceColumn": "MesCorteSIAF",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesComparacion",
+            "dataType": "int64",
+            "lineageTag": "aefe12e9-f652-4006-af42-200a252bf27e",
+            "sourceColumn": "MesComparacion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstadoSIAF",
+            "dataType": "string",
+            "lineageTag": "b9996b8d-6b27-42bd-9dff-492da2cb844f",
+            "sourceColumn": "EstadoSIAF",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "ef444a62-29d8-46a2-9b52-4b6302ebfb13",
+        "partitions": [
+          {
+            "name": "DimAno",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimAno\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"MesCorteSIAF\", Int64.Type}, {\"MesComparacion\", Int64.Type}, {\"EstadoSIAF\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimFecha",
+        "columns": [
+          {
+            "name": "Fecha",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataCategory": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd/MM/yyyy",
+            "lineageTag": "9b764b0c-68ff-48ce-97ec-5aec0176b0e3",
+            "sourceColumn": "Fecha",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "08da6bad-fbd0-460f-85c3-4cd8e2742342",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mes",
+            "dataType": "int64",
+            "lineageTag": "e9ac649a-6f17-4b69-8480-81bbece3ba99",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesNombre",
+            "dataType": "string",
+            "lineageTag": "98da7ef7-e3a3-4185-bed4-cee41ae84802",
+            "sortByColumn": "Mes",
+            "sourceColumn": "MesNombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoMes",
+            "dataType": "string",
+            "lineageTag": "f17ddde6-081a-48b0-8bed-e66180ec5544",
+            "sourceColumn": "AnoMes",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "a8a296f0-05f3-40b2-8447-787e3dc7b26a",
+        "partitions": [
+          {
+            "name": "DimFecha",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimFecha\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Fecha\", type date}, {\"Ano\", Int64.Type}, {\"Mes\", Int64.Type}, {\"MesNombre\", type text}, {\"AnoMes\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimFuente",
+        "columns": [
+          {
+            "name": "Fuente",
+            "dataType": "string",
+            "lineageTag": "00090def-6234-417e-a661-cd336bac9b53",
+            "sourceColumn": "Fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Nombre",
+            "dataType": "string",
+            "lineageTag": "b8d61e24-0818-40e5-afa1-51ed2fc2c2a6",
+            "sourceColumn": "Nombre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9b1dc356-04b7-48ad-8239-7f0c28542ac9",
+        "partitions": [
+          {
+            "name": "DimFuente",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimFuente\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Fuente\", type text}, {\"Nombre\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimGenerica",
+        "columns": [
+          {
+            "name": "Generica",
+            "dataType": "string",
+            "lineageTag": "e6c1a980-fd43-4188-a185-82f9bb696456",
+            "sourceColumn": "Generica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Nombre",
+            "dataType": "string",
+            "lineageTag": "ef0a85b0-976f-4804-8613-c1ce8290d15c",
+            "sourceColumn": "Nombre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "c3ed6a5d-e79a-4f01-9702-e11a7d4fcf1c",
+        "partitions": [
+          {
+            "name": "DimGenerica",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimGenerica\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Generica\", type text}, {\"Nombre\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimMunicipalidad",
+        "columns": [
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "ab02b02d-77e3-45ce-a2c1-2af295807c35",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "lineageTag": "39801496-e5b5-413c-82ee-e7c7cbc65a63",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Municipalidad",
+            "dataType": "string",
+            "lineageTag": "77e32bcd-21c3-4bdf-897e-c8a0bdfc5d56",
+            "sourceColumn": "Municipalidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Departamento",
+            "dataType": "string",
+            "lineageTag": "1ff99a8a-745a-4f55-af97-66c31126a62c",
+            "sourceColumn": "Departamento",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Provincia",
+            "dataType": "string",
+            "lineageTag": "32e5160d-9e60-4eb1-b4c5-9ff284e960d0",
+            "sourceColumn": "Provincia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Distrito",
+            "dataType": "string",
+            "lineageTag": "a3b6973b-b0d0-4d92-99b6-97a747380bc7",
+            "sourceColumn": "Distrito",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoReferencia",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "b4fcd186-6eb2-4b5d-8c1b-86b53aacf6a3",
+            "sourceColumn": "AnoReferencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Categoria",
+            "dataType": "string",
+            "lineageTag": "d3f0bf61-8a6f-4fbc-88f7-43f95ab74d1e",
+            "sourceColumn": "Categoria",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstadoCategoria",
+            "dataType": "string",
+            "lineageTag": "6f1d4819-7194-481d-8505-4e76a3c7b71d",
+            "sourceColumn": "EstadoCategoria",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PresenteRENAMU2022",
+            "dataType": "string",
+            "lineageTag": "7d88549e-e81e-4f3f-ab12-4eb89dad7518",
+            "sourceColumn": "PresenteRENAMU2022",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "df241816-8f85-4d3a-ac4b-c993fd951465",
+        "partitions": [
+          {
+            "name": "DimMunicipalidad",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimMunicipalidad\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"SEC_EJEC\", type text}, {\"UBIGEO\", type text}, {\"Municipalidad\", type text}, {\"Departamento\", type text}, {\"Provincia\", type text}, {\"Distrito\", type text}, {\"AnoReferencia\", Int64.Type}, {\"Categoria\", type text}, {\"EstadoCategoria\", type text}, {\"PresenteRENAMU2022\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimRubro",
+        "columns": [
+          {
+            "name": "Rubro",
+            "dataType": "string",
+            "lineageTag": "fc095990-7bed-44a8-bbb6-baea9c44f696",
+            "sourceColumn": "Rubro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Nombre",
+            "dataType": "string",
+            "lineageTag": "d5a9faf6-5103-4201-a9e3-94c23b3b657e",
+            "sourceColumn": "Nombre",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "23163763-6108-4670-ab1d-0316637381a1",
+        "partitions": [
+          {
+            "name": "DimRubro",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\DimRubro\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Rubro\", type text}, {\"Nombre\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactPredialAnual",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "b9965353-4a19-4f07-8215-5dbcc975ece9",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "a29e4662-5804-4837-8cac-02ecd64ad166",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoAplicacion",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "8ad74503-87dc-4842-b5ac-b8507c1d22b0",
+            "sourceColumn": "AnoAplicacion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Periodo",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "509cf57b-ab55-41fa-89c8-819cff8bc406",
+            "sourceColumn": "Periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Corte",
+            "dataType": "string",
+            "lineageTag": "9c78e525-8d09-47eb-a972-c8b050955847",
+            "sourceColumn": "Corte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Formulario",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "d15329b6-a904-461c-b263-db043c01a52e",
+            "sourceColumn": "Formulario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesesReportados",
+            "dataType": "int64",
+            "lineageTag": "d0143535-1e01-444e-84e3-6aad536da9f8",
+            "sourceColumn": "MesesReportados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesCorte",
+            "dataType": "int64",
+            "lineageTag": "8928ef18-c15e-4d6a-ba94-f4eeed27831e",
+            "sourceColumn": "MesCorte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Definicion",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "0c18584c-637f-4eb8-9d0d-51b8c6c3e347",
+            "sourceColumn": "Definicion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ActualOrdinaria",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "df27f5bc-ecc4-4920-9b4a-a7c8674ca8b3",
+            "sourceColumn": "ActualOrdinaria",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "ActualCoactiva",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "2e44dd7d-47a1-4e57-8318-0b2a16fa8fa3",
+            "sourceColumn": "ActualCoactiva",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AnteriorOrdinaria",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "d703f821-b800-4fd6-9109-6b15f1efc426",
+            "sourceColumn": "AnteriorOrdinaria",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AnteriorCoactiva",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "f377a78e-7759-4982-a6c4-03e7eb9184b9",
+            "sourceColumn": "AnteriorCoactiva",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "193ad787-2138-4b71-8fcf-2a47cfd79495",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b94039b4-4c38-4426-9ca3-82e48785dca4",
+        "partitions": [
+          {
+            "name": "FactPredialAnual",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactPredialAnual\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"AnoAplicacion\", Int64.Type}, {\"Periodo\", type text}, {\"Corte\", type text}, {\"Formulario\", type text}, {\"MesesReportados\", Int64.Type}, {\"MesCorte\", Int64.Type}, {\"Definicion\", type text}, {\"ActualOrdinaria\", Currency.Type}, {\"ActualCoactiva\", Currency.Type}, {\"AnteriorOrdinaria\", Currency.Type}, {\"AnteriorCoactiva\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactPresupuesto",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "63f2f7f1-54f7-4333-8add-20ade24558c6",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "8964c8bf-0abd-4b45-bff2-b7a27d50292e",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fuente",
+            "dataType": "string",
+            "lineageTag": "6e3a437e-1a1f-48c2-be07-b6cac4bd440d",
+            "sourceColumn": "Fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rubro",
+            "dataType": "string",
+            "lineageTag": "f3d04a67-e775-4407-b08b-fac41dff8813",
+            "sourceColumn": "Rubro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Generica",
+            "dataType": "string",
+            "lineageTag": "192d403e-a830-41f9-b981-0cd41ea49279",
+            "sourceColumn": "Generica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PIA",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "d97f2cd5-c9b3-46f7-bb09-cf6ba7961015",
+            "sourceColumn": "PIA",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PIM",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "0f020886-c54c-4781-b9c3-702a150f93d9",
+            "sourceColumn": "PIM",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "8cde5fea-01f8-4146-832e-5c5a65d767a6",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "febf6e19-d49a-4692-b5f3-b0afeed1be6a",
+        "partitions": [
+          {
+            "name": "FactPresupuesto",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactPresupuesto\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"Fuente\", type text}, {\"Rubro\", type text}, {\"Generica\", type text}, {\"PIA\", Currency.Type}, {\"PIM\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactRecaudacion",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "a833f23c-93cc-4c96-9772-48eb2a5be466",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Mes",
+            "dataType": "int64",
+            "lineageTag": "8b13e788-6018-4663-8d78-b0e7e99e48b2",
+            "sourceColumn": "Mes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "6a95521b-c586-49b2-964f-ca8392c9f94a",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fuente",
+            "dataType": "string",
+            "lineageTag": "3ef54eff-07e4-44d8-a1cd-9b6a679e6a14",
+            "sourceColumn": "Fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rubro",
+            "dataType": "string",
+            "lineageTag": "ce9d4fed-037d-4769-92c0-72c05838eec1",
+            "sourceColumn": "Rubro",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Generica",
+            "dataType": "string",
+            "lineageTag": "eef23468-6fef-4c2c-a3d0-c1986108a61c",
+            "sourceColumn": "Generica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Fecha",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataCategory": "Date",
+            "dataType": "dateTime",
+            "formatString": "dd/MM/yyyy",
+            "lineageTag": "129e5ca5-edab-49db-b825-b1b43b2bd085",
+            "sourceColumn": "Fecha",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Recaudado",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "2c94bada-41d1-4a99-b742-b8005e1729d0",
+            "sourceColumn": "Recaudado",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "bd63723b-904d-465f-972a-c52d187554cb",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "d1514a3e-98bb-4c3e-b6af-0c522a4a9f5c",
+        "partitions": [
+          {
+            "name": "FactRecaudacion",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactRecaudacion\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"Mes\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"Fuente\", type text}, {\"Rubro\", type text}, {\"Generica\", type text}, {\"Fecha\", type date}, {\"Recaudado\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactSaldosPredial",
+        "columns": [
+          {
+            "name": "Ano",
+            "dataType": "int64",
+            "lineageTag": "ae3678ff-e8d8-4cd0-b5df-603842bfa31f",
+            "sourceColumn": "Ano",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SEC_EJEC",
+            "dataType": "string",
+            "lineageTag": "653bb11b-bfe5-47d5-ac86-2610a3368195",
+            "sourceColumn": "SEC_EJEC",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AnoAplicacion",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "1748dbf1-23d0-4cb8-b1dc-1e7735b9fd9d",
+            "sourceColumn": "AnoAplicacion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Periodo",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "8221f37e-2ad0-47f9-98ef-6a9c151fd71a",
+            "sourceColumn": "Periodo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Corte",
+            "dataType": "string",
+            "lineageTag": "85676597-3326-4ebb-9572-532d9376d2db",
+            "sourceColumn": "Corte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Formulario",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "d9b025db-0f26-4928-8f06-ae6150acac57",
+            "sourceColumn": "Formulario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesesReportados",
+            "dataType": "int64",
+            "lineageTag": "6fee10d6-d2fb-4986-a991-2e9aae20131f",
+            "sourceColumn": "MesesReportados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MesCorte",
+            "dataType": "int64",
+            "lineageTag": "2c5a32fc-1591-46e1-bcf4-54000bb92981",
+            "sourceColumn": "MesCorte",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Definicion",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "7393b420-b339-48a6-b400-767a8f9b7a93",
+            "sourceColumn": "Definicion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SaldoOrdinario",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "44029dc2-7327-4ce2-b5d4-234005a788b7",
+            "sourceColumn": "SaldoOrdinario",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SaldoCoactivo",
+            "dataType": "decimal",
+            "formatString": "\"S/ \"#,0.00",
+            "lineageTag": "8234e5e9-b696-4500-a299-0989b65dbda5",
+            "sourceColumn": "SaldoCoactivo",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "UBIGEO",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "cc37264b-cc88-4ddc-b758-ff3e169d0bee",
+            "sourceColumn": "UBIGEO",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "8881bc22-4dc6-4511-aade-46df8512ee9c",
+        "partitions": [
+          {
+            "name": "FactSaldosPredial",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "  Archivos = Table.SelectRows(Folder.Files(FolderGold & \"\\FactSaldosPredial\"), each [Extension] = \".parquet\"),",
+                "  Datos = Table.Combine(List.Transform(Table.ToRecords(Archivos), each Parquet.Document(File.Contents(Record.Field(_, \"Folder Path\") & Record.Field(_, \"Name\"))))),",
+                "  Tipos = Table.TransformColumnTypes(Datos, {{\"Ano\", Int64.Type}, {\"SEC_EJEC\", type text}, {\"AnoAplicacion\", Int64.Type}, {\"Periodo\", type text}, {\"Corte\", type text}, {\"Formulario\", type text}, {\"MesesReportados\", Int64.Type}, {\"MesCorte\", Int64.Type}, {\"Definicion\", type text}, {\"SaldoOrdinario\", Currency.Type}, {\"SaldoCoactivo\", Currency.Type}, {\"UBIGEO\", type text}}, \"en-US\")",
+                "in",
+                "  Tipos"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Indicadores",
+        "columns": [
+          {
+            "name": "Control",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "b5317c26-8acd-430d-8644-430837ff6b17",
+            "sourceColumn": "Control"
+          }
+        ],
+        "lineageTag": "9fd307f9-b9dd-4a8e-8421-eac4297b6370",
+        "measures": [
+          {
+            "name": "PIA",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "IF(HASONEVALUE(DimAno[Ano]), SUM(FactPresupuesto[PIA]))",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "45a1ecf7-f4d8-4db3-ba32-8add0612eeb4"
+          },
+          {
+            "name": "PIM",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "IF(HASONEVALUE(DimAno[Ano]), SUM(FactPresupuesto[PIM]))",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "cadaad0e-7245-41e7-b527-75bb3dfcdd61"
+          },
+          {
+            "name": "Ingresos recaudados",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "SUM(FactRecaudacion[Recaudado])",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "f48e7d57-1cfc-4a99-abaf-759ff9e4f3c5"
+          },
+          {
+            "name": "Avance de recaudacion",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DIVIDE([Ingresos recaudados], [PIM])",
+            "formatString": "0.0%",
+            "lineageTag": "fc87da64-7952-4394-a117-300321021f01"
+          },
+          {
+            "name": "Recaudacion mensual",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Ingresos recaudados]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "6284357b-e6be-4828-8029-74570bccac0b"
+          },
+          {
+            "name": "Recaudacion acumulada",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": [
+              "VAR AnoElegido = SELECTEDVALUE(DimAno[Ano])",
+              "VAR FechaLimite = MAX(DimFecha[Fecha])",
+              "RETURN",
+              "IF(NOT ISBLANK(AnoElegido),",
+              "    CALCULATE([Ingresos recaudados],",
+              "        FILTER(ALL(DimFecha), DimFecha[Ano] = AnoElegido && DimFecha[Fecha] <= FechaLimite)))"
+            ],
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "cd112240-9963-49a6-b19e-a2bb782fb5e3"
+          },
+          {
+            "name": "Variacion interanual",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": [
+              "VAR AnoElegido = SELECTEDVALUE(DimAno[Ano])",
+              "VAR MesCorte = SELECTEDVALUE(DimAno[MesComparacion], 12)",
+              "VAR MesesElegidos = FILTER(VALUES(DimFecha[Mes]), DimFecha[Mes] <= MesCorte)",
+              "VAR EntidadesActuales =",
+              "    CALCULATETABLE(VALUES(FactRecaudacion[UBIGEO]), REMOVEFILTERS(DimFecha))",
+              "VAR EntidadesAnteriores =",
+              "    CALCULATETABLE(VALUES(FactRecaudacion[UBIGEO]),",
+              "        REMOVEFILTERS(DimAno), REMOVEFILTERS(DimFecha),",
+              "        TREATAS({AnoElegido - 1}, DimAno[Ano]))",
+              "VAR EntidadesComunes = INTERSECT(EntidadesActuales, EntidadesAnteriores)",
+              "VAR ActualComparable =",
+              "    CALCULATE([Ingresos recaudados], TREATAS(EntidadesComunes, FactRecaudacion[UBIGEO]), KEEPFILTERS(TREATAS(MesesElegidos, DimFecha[Mes])))",
+              "VAR AnteriorComparable =",
+              "    CALCULATE([Ingresos recaudados], REMOVEFILTERS(DimAno), REMOVEFILTERS(DimFecha),",
+              "        TREATAS({AnoElegido - 1}, DimAno[Ano]),",
+              "        TREATAS(MesesElegidos, DimFecha[Mes]),",
+              "        TREATAS(EntidadesComunes, FactRecaudacion[UBIGEO]))",
+              "RETURN IF(NOT ISBLANK(AnoElegido), DIVIDE(ActualComparable - AnteriorComparable, AnteriorComparable))"
+            ],
+            "formatString": "0.0%",
+            "lineageTag": "38dcb7ab-8e72-4a37-8aa2-a181c7789d52"
+          },
+          {
+            "name": "Participacion del mes",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DIVIDE([Ingresos recaudados], CALCULATE([Ingresos recaudados], ALLSELECTED(DimFecha)))",
+            "formatString": "0.0%",
+            "lineageTag": "74b036bd-4635-4015-8d8c-32e39468ac58"
+          },
+          {
+            "name": "Recaudacion por fuente",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Ingresos recaudados]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "ecae0930-b6c4-4b3d-a2c9-14ac00ca9441"
+          },
+          {
+            "name": "Recaudacion por rubro",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Ingresos recaudados]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "8aab727a-7e07-456c-9f8d-acc441ba6b56"
+          },
+          {
+            "name": "Participacion del rubro",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DIVIDE([Ingresos recaudados], CALCULATE([Ingresos recaudados], ALLSELECTED(DimRubro)))",
+            "formatString": "0.0%",
+            "lineageTag": "6395854a-2a12-4957-9a8f-609db08c70c7"
+          },
+          {
+            "name": "Participacion de impuestos",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": [
+              "VAR Impuestos = CALCULATE([Ingresos recaudados], FILTER(ALL(DimGenerica), DimGenerica[Generica] = \"1\"))",
+              "VAR TotalIngresos = CALCULATE([Ingresos recaudados], REMOVEFILTERS(DimGenerica))",
+              "RETURN DIVIDE(Impuestos, TotalIngresos)"
+            ],
+            "formatString": "0.0%",
+            "lineageTag": "e52f0a87-562c-424a-8165-5c5f2811cf5c"
+          },
+          {
+            "name": "Recaudacion por municipalidad",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Ingresos recaudados]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "e00b200a-88a0-4cd2-8ecd-21adbabb1cce"
+          },
+          {
+            "name": "Avance por municipalidad",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Avance de recaudacion]",
+            "formatString": "0.0%",
+            "lineageTag": "d52e50fa-5258-4880-a0b9-5707a63f7fab"
+          },
+          {
+            "name": "Brecha frente al PIM",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[PIM] - [Ingresos recaudados]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "c7804490-9e49-4f23-b458-686b978929b0"
+          },
+          {
+            "name": "Municipalidades con recaudacion",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "COUNTROWS(FILTER(VALUES(DimMunicipalidad[UBIGEO]), CALCULATE([Ingresos recaudados]) > 0))",
+            "formatString": "#,0",
+            "lineageTag": "6eb83174-7fc5-4116-b0ee-d852cb123de8"
+          },
+          {
+            "name": "Predial del ejercicio actual",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "IF(HASONEVALUE(DimAno[Ano]), SUM(FactPredialAnual[ActualOrdinaria]) + SUM(FactPredialAnual[ActualCoactiva]))",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "662b1017-1e5c-4260-a918-e4f7bd3c3099"
+          },
+          {
+            "name": "Predial de ejercicios anteriores",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "IF(HASONEVALUE(DimAno[Ano]), SUM(FactPredialAnual[AnteriorOrdinaria]) + SUM(FactPredialAnual[AnteriorCoactiva]))",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "a296a181-6946-4d0f-880f-c3ed22e7b6d5"
+          },
+          {
+            "name": "Predial total reportado",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Predial del ejercicio actual] + [Predial de ejercicios anteriores]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "380f4c7f-186e-4250-afb5-2be02cfc94e8"
+          },
+          {
+            "name": "Participacion recuperacion anterior",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DIVIDE([Predial de ejercicios anteriores], [Predial total reportado])",
+            "formatString": "0.0%",
+            "lineageTag": "ee35d97c-cdb8-4fb4-b264-5d36b768ece6"
+          },
+          {
+            "name": "Saldo ordinario",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "IF(HASONEVALUE(DimAno[Ano]), SUM(FactSaldosPredial[SaldoOrdinario]))",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "8b5c628e-cf7e-4643-86c7-5fe1807189be"
+          },
+          {
+            "name": "Saldo coactivo",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "IF(HASONEVALUE(DimAno[Ano]), SUM(FactSaldosPredial[SaldoCoactivo]))",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "c68d97aa-e40e-4c75-9ec9-64dd9607fcea"
+          },
+          {
+            "name": "Saldo predial total",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "[Saldo ordinario] + [Saldo coactivo]",
+            "formatString": "\"S/ \"#,0.00;(\"S/ \"#,0.00);\"S/ \"0.00",
+            "lineageTag": "88fdd250-04df-4504-9211-c710a7a2433b"
+          },
+          {
+            "name": "Participacion saldo coactivo",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DIVIDE([Saldo coactivo], [Saldo predial total])",
+            "formatString": "0.0%",
+            "lineageTag": "389bbeb0-3ac1-4ed7-8dc2-d448d5e61d8f"
+          },
+          {
+            "name": "Municipalidades con reporte predial",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DISTINCTCOUNT(FactPredialAnual[UBIGEO])",
+            "formatString": "#,0",
+            "lineageTag": "9ba818e8-4cfa-4488-bbea-cff8aeb43376"
+          },
+          {
+            "name": "Municipalidades con reporte de saldos",
+            "description": "Indicador calculado con datos Gold. Ver documentación de definiciones y cortes.",
+            "displayFolder": "Indicadores principales",
+            "expression": "DISTINCTCOUNT(FactSaldosPredial[UBIGEO])",
+            "formatString": "#,0",
+            "lineageTag": "495f0a82-b934-4e95-bbb4-771082ee1af9"
+          },
+          {
+            "name": "Cobertura predial parcial",
+            "displayFolder": "Cobertura",
+            "expression": "COUNTROWS(FILTER(FactPredialAnual, FactPredialAnual[MesesReportados] < 12))",
+            "formatString": "#,0",
+            "lineageTag": "e26aed52-1a88-4d34-a9ea-ec9f162eb344"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Indicadores",
+            "mode": "import",
+            "source": {
+              "expression": "#table(type table [Control=Int64.Type], {{1}})",
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

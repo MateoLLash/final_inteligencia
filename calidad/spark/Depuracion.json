@@ -1,0 +1,488 @@
+﻿{
+    "estado":  "ELIMINADO_Y_VERIFICADO",
+    "fuentesConservadas":  [
+                               {
+                                   "fuente":  "RENAMU/Base_RENAMU_2022_f.csv",
+                                   "conservado":  "medallion/bronze/RENAMU/025e01cd9561a00e/Base_RENAMU_2022_f.csv",
+                                   "sha256":  "025e01cd9561a00efd9a0fc4e7df58fd093d6fb6edeb1779fee33f3bf2e72842",
+                                   "bytes":  6477538
+                               },
+                               {
+                                   "fuente":  "SIAF/2009-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/73e4fbd18a5328de/2009-Ingreso.csv",
+                                   "sha256":  "73e4fbd18a5328de4d364785e4ccb098f8ba64908c6c215327eae99a17c98dd0",
+                                   "bytes":  578912608
+                               },
+                               {
+                                   "fuente":  "SIAF/2010-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/47e663098b726f6b/2010-Ingreso.csv",
+                                   "sha256":  "47e663098b726f6b9ddb6577d7ac079ce4f5e17d3aa82bfe618d06bc7c53d1c0",
+                                   "bytes":  622435890
+                               },
+                               {
+                                   "fuente":  "SIAF/2011-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/100b25e04d0264ab/2011-Ingreso.csv",
+                                   "sha256":  "100b25e04d0264ab79513eb21d74804e70a34ca406ad6524ca93318177df7435",
+                                   "bytes":  637240960
+                               },
+                               {
+                                   "fuente":  "SIAF/2012-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/6cc52042ccabc1ca/2012-Ingreso.csv",
+                                   "sha256":  "6cc52042ccabc1ca462841df2f783ff1b0ea7ca6fbc2dff4553c6727caabfd39",
+                                   "bytes":  366973396
+                               },
+                               {
+                                   "fuente":  "SIAF/2013-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/8b895e6548fd6064/2013-Ingreso.csv",
+                                   "sha256":  "8b895e6548fd606439408a41cad155142e166cde2edd7355964e5d9c7c59b946",
+                                   "bytes":  348611152
+                               },
+                               {
+                                   "fuente":  "SIAF/2014-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/38349f9f5b5131e4/2014-Ingreso.csv",
+                                   "sha256":  "38349f9f5b5131e44d1da46b188c5502bd9a5e466c22f27efdaa24f5dfa9d49c",
+                                   "bytes":  364813710
+                               },
+                               {
+                                   "fuente":  "SIAF/2015-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/d74bef16d2830057/2015-Ingreso.csv",
+                                   "sha256":  "d74bef16d28300577cb7afd7eda83d069b7b0a161432accd2e15229940e60bb2",
+                                   "bytes":  380709850
+                               },
+                               {
+                                   "fuente":  "SIAF/2016-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/96eea53a3e2dcd11/2016-Ingreso.csv",
+                                   "sha256":  "96eea53a3e2dcd11da0f4ab1ef89f01e09b1c5f81ddf7dbf3d99acef820245d4",
+                                   "bytes":  372292757
+                               },
+                               {
+                                   "fuente":  "SIAF/2017-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/b0ec7fa75cf0dc7b/2017-Ingreso.csv",
+                                   "sha256":  "b0ec7fa75cf0dc7b7d6ddfbdaf1355b8ad866a7b1f749f1a1685efea02beafd8",
+                                   "bytes":  332747248
+                               },
+                               {
+                                   "fuente":  "SIAF/2018-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/b427a21b3ab51fa2/2018-Ingreso.csv",
+                                   "sha256":  "b427a21b3ab51fa2f7fad0e15f2973f10206045fabe05b36c3711ba58085e3e5",
+                                   "bytes":  319062399
+                               },
+                               {
+                                   "fuente":  "SIAF/2019-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/f947b690e2f8361d/2019-Ingreso.csv",
+                                   "sha256":  "f947b690e2f8361d43205637774feb0d967e531d0f1d7c02dde437f5650ea663",
+                                   "bytes":  343639652
+                               },
+                               {
+                                   "fuente":  "SIAF/2020-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/556ba86adef67c96/2020-Ingreso.csv",
+                                   "sha256":  "556ba86adef67c9610acfd8b24adcb7055caa26d1b7c38b1bf68b063af0eb8c7",
+                                   "bytes":  338241106
+                               },
+                               {
+                                   "fuente":  "SIAF/2021-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/479a343dc32a5f3a/2021-Ingreso.csv",
+                                   "sha256":  "479a343dc32a5f3ab0b1deef396681992bcaa25870396842ed94e1d772ea693e",
+                                   "bytes":  403417098
+                               },
+                               {
+                                   "fuente":  "SIAF/2022-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/8481bbcd4da03a4f/2022-Ingreso.csv",
+                                   "sha256":  "8481bbcd4da03a4fa7821c446c00c7fd0856e6f0d4491a0c0b99fe034c0b27a7",
+                                   "bytes":  377233156
+                               },
+                               {
+                                   "fuente":  "SIAF/2023-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/4d2229eba6c2f384/2023-Ingreso.csv",
+                                   "sha256":  "4d2229eba6c2f384991b4d1eb2a7dffde1cc947e1ee391d76e3295580dad99e3",
+                                   "bytes":  362058435
+                               },
+                               {
+                                   "fuente":  "SIAF/2024-Ingreso.csv",
+                                   "conservado":  "medallion/bronze/SIAF/3febe514ca0def27/2024-Ingreso.csv",
+                                   "sha256":  "3febe514ca0def27dca921c991988952e14a5c4469893a6d0fbb42b904037dc8",
+                                   "bytes":  369942256
+                               },
+                               {
+                                   "fuente":  "SIAF/2025-Ingreso-Diario.csv",
+                                   "conservado":  "medallion/bronze/SIAF/6fb9697e87552ef3/2025-Ingreso-Diario.csv",
+                                   "sha256":  "6fb9697e87552ef386d9699ed410adb700f36161f983e03d1aeb41023c1ce64b",
+                                   "bytes":  429297280
+                               },
+                               {
+                                   "fuente":  "SIAF/2025-Ingreso-Mensual.csv",
+                                   "conservado":  "medallion/bronze/SIAF/dbd93d6aea6973eb/2025-Ingreso-Mensual.csv",
+                                   "sha256":  "dbd93d6aea6973ebcb5688dd11fa383019580715658022f79f77c591acdd421e",
+                                   "bytes":  429297280
+                               },
+                               {
+                                   "fuente":  "SIAF/2026-Ingreso-Diario.csv",
+                                   "conservado":  "medallion/bronze/SIAF/c7ed9f1dc128f328/2026-Ingreso-Diario.csv",
+                                   "sha256":  "c7ed9f1dc128f3284cb11d93b217d2ed6638eb1afd65b7e0ef462410adfe0b6d",
+                                   "bytes":  375857553
+                               },
+                               {
+                                   "fuente":  "SIAF/2026-Ingreso-Mensual.csv",
+                                   "conservado":  "medallion/bronze/SIAF/0b06c7d0e953e49d/2026-Ingreso-Mensual.csv",
+                                   "sha256":  "0b06c7d0e953e49d55d2ad79eb5d6ba7d6c7005b89ce9a654f1663cdab0fa96d",
+                                   "bytes":  319913064
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_ano_aplicacion.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/9f9a9b02c66e170a/rentas_ano_aplicacion.csv",
+                                   "sha256":  "9f9a9b02c66e170ac1958384112c592412aa2e3fcbeb7683c8cff7ba7e1eeb38",
+                                   "bytes":  2913
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_entidad_estado.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/c5be5dd61af8d55a/rentas_entidad_estado.csv",
+                                   "sha256":  "c5be5dd61af8d55a36478b8ba47dfca1c3b9c53ee766d875ced29410b54984cf",
+                                   "bytes":  1648057
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_esat_estadistica_atm.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/2cc58d181d60aea8/rentas_esat_estadistica_atm.csv",
+                                   "sha256":  "2cc58d181d60aea85ce5a4cbd61ea65af4982cbe76769ca93e8d3b30fdae7856",
+                                   "bytes":  38225598
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_estadistica.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/afeb1de99c802ad1/rentas_estadistica.csv",
+                                   "sha256":  "afeb1de99c802ad19f6cc231b625f474845b5e00f529c11131568d3b800d4a76",
+                                   "bytes":  9281
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_formulario.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/6ff5f9ba7c0b57ac/rentas_formulario.csv",
+                                   "sha256":  "6ff5f9ba7c0b57ac1dfe1cf9e78b323e6ec9fc72f870d3804bb15ff0942cbf44",
+                                   "bytes":  11933
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_preguntas.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/fcbb3091305dbfb9/rentas_preguntas.csv",
+                                   "sha256":  "fcbb3091305dbfb978fcaa8a31c455f0cf2e92082498f963250c46fdc5d2d8d7",
+                                   "bytes":  201938
+                               },
+                               {
+                                   "fuente":  "SISMEPRE/rentas_respuestas.csv",
+                                   "conservado":  "medallion/bronze/SISMEPRE/46009aa5628dffc3/rentas_respuestas.csv",
+                                   "sha256":  "46009aa5628dffc35e89a8301dd786042e763743794d7c3a956a3d80169a833c",
+                                   "bytes":  18909431
+                               },
+                               {
+                                   "fuente":  "municipalidades/CategoriasMunicipalidades.csv",
+                                   "conservado":  "medallion/bronze/municipalidades/125ad97358789ca0/CategoriasMunicipalidades.csv",
+                                   "sha256":  "125ad97358789ca0117638b3d637942dd8bcf5d962f48366b8fafeb4f4c7b3f5",
+                                   "bytes":  42326
+                               }
+                           ],
+    "copiasSilverGoldIdenticas":  true,
+    "eliminaciones":  [
+                          {
+                              "ruta":  "requirements.txt",
+                              "archivos":  1,
+                              "bytes":  33
+                          },
+                          {
+                              "ruta":  "RENAMU",
+                              "archivos":  1,
+                              "bytes":  6477538
+                          },
+                          {
+                              "ruta":  "SISMEPRE",
+                              "archivos":  7,
+                              "bytes":  59009151
+                          },
+                          {
+                              "ruta":  "SIAF",
+                              "archivos":  20,
+                              "bytes":  8072696850
+                          },
+                          {
+                              "ruta":  ".venv",
+                              "archivos":  1180,
+                              "bytes":  53293842
+                          },
+                          {
+                              "ruta":  "loy.ipynb",
+                              "archivos":  1,
+                              "bytes":  0
+                          },
+                          {
+                              "ruta":  "municipalidades",
+                              "archivos":  8,
+                              "bytes":  641069
+                          },
+                          {
+                              "ruta":  "documentacion/actualizar_version_spark.py",
+                              "archivos":  1,
+                              "bytes":  12869
+                          },
+                          {
+                              "ruta":  "powerbi/__pycache__",
+                              "archivos":  3,
+                              "bytes":  37878
+                          },
+                          {
+                              "ruta":  "pipelines/medallion.py",
+                              "archivos":  1,
+                              "bytes":  25369
+                          },
+                          {
+                              "ruta":  "pipelines/verificar.py",
+                              "archivos":  1,
+                              "bytes":  4188
+                          },
+                          {
+                              "ruta":  "powerbi/esquemas",
+                              "archivos":  23,
+                              "bytes":  352576
+                          },
+                          {
+                              "ruta":  "pipelines/antecedentes_node",
+                              "archivos":  6,
+                              "bytes":  36406
+                          },
+                          {
+                              "ruta":  "powerbi/antecedentes",
+                              "archivos":  222,
+                              "bytes":  35066575
+                          },
+                          {
+                              "ruta":  "documentacion/__pycache__",
+                              "archivos":  1,
+                              "bytes":  18854
+                          },
+                          {
+                              "ruta":  "calidad/revision_powerbi",
+                              "archivos":  137,
+                              "bytes":  172683
+                          },
+                          {
+                              "ruta":  "documentacion/crear_documentacion_final.py",
+                              "archivos":  1,
+                              "bytes":  17050
+                          },
+                          {
+                              "ruta":  "pipelines/__pycache__",
+                              "archivos":  6,
+                              "bytes":  68909
+                          },
+                          {
+                              "ruta":  "powerbi/corregir_barras.py",
+                              "archivos":  1,
+                              "bytes":  1844
+                          },
+                          {
+                              "ruta":  "pipelines/antecedentes_duckdb",
+                              "archivos":  1,
+                              "bytes":  1702
+                          },
+                          {
+                              "ruta":  "documentacion/actualizar_guias.py",
+                              "archivos":  1,
+                              "bytes":  17918
+                          },
+                          {
+                              "ruta":  "calidad/historico",
+                              "archivos":  11,
+                              "bytes":  191653
+                          },
+                          {
+                              "ruta":  "powerbi/crear_informe.py",
+                              "archivos":  1,
+                              "bytes":  18691
+                          },
+                          {
+                              "ruta":  "pipelines/perfil_historico.py",
+                              "archivos":  1,
+                              "bytes":  2485
+                          },
+                          {
+                              "ruta":  "pipelines/analizar_cortes.py",
+                              "archivos":  1,
+                              "bytes":  2145
+                          },
+                          {
+                              "ruta":  "calidad/piloto",
+                              "archivos":  10,
+                              "bytes":  321143
+                          },
+                          {
+                              "ruta":  "medallion/reubicaciones_historicas.json",
+                              "archivos":  1,
+                              "bytes":  1019
+                          },
+                          {
+                              "ruta":  "powerbi/validar_esquemas.py",
+                              "archivos":  1,
+                              "bytes":  2358
+                          },
+                          {
+                              "ruta":  "pipelines/config_historico.json",
+                              "archivos":  1,
+                              "bytes":  1242
+                          },
+                          {
+                              "ruta":  "pipelines/auxiliares",
+                              "archivos":  5,
+                              "bytes":  16494
+                          },
+                          {
+                              "ruta":  "powerbi/migrar_parquet.py",
+                              "archivos":  1,
+                              "bytes":  4052
+                          },
+                          {
+                              "ruta":  "documentacion/antecedentes",
+                              "archivos":  27,
+                              "bytes":  1661695
+                          },
+                          {
+                              "ruta":  "documentacion/Movimientos_de_archivos.json",
+                              "archivos":  1,
+                              "bytes":  3709
+                          },
+                          {
+                              "ruta":  "documentacion/indicadores",
+                              "archivos":  2,
+                              "bytes":  20370
+                          },
+                          {
+                              "ruta":  "powerbi/descargar_esquemas.py",
+                              "archivos":  1,
+                              "bytes":  1231
+                          },
+                          {
+                              "ruta":  "medallion/antecedentes_antes_spark",
+                              "archivos":  31,
+                              "bytes":  303560015
+                          },
+                          {
+                              "ruta":  "pipelines/ordenar_proyecto.py",
+                              "archivos":  1,
+                              "bytes":  7432
+                          },
+                          {
+                              "ruta":  "documentacion/herramientas/crear_documento_word.ps1",
+                              "archivos":  1,
+                              "bytes":  9564
+                          },
+                          {
+                              "ruta":  "calidad/spark/log_verificacion.txt",
+                              "archivos":  1,
+                              "bytes":  14092
+                          },
+                          {
+                              "ruta":  "calidad/spark/log_auditoria.txt",
+                              "archivos":  1,
+                              "bytes":  8768
+                          },
+                          {
+                              "ruta":  "calidad/spark/revision_word",
+                              "archivos":  6,
+                              "bytes":  591851
+                          },
+                          {
+                              "ruta":  "pipelines/spark/__pycache__",
+                              "archivos":  13,
+                              "bytes":  57284
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-10T11-20-24Z_python",
+                              "archivos":  40,
+                              "bytes":  374167233
+                          },
+                          {
+                              "ruta":  "powerbi/InformeMunicipal/CorreccionBarras.json",
+                              "archivos":  1,
+                              "bytes":  799
+                          },
+                          {
+                              "ruta":  "powerbi/InformeMunicipal/ValidacionEsquemas.json",
+                              "archivos":  1,
+                              "bytes":  28970
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-10T04-53-51-831Z",
+                              "archivos":  22,
+                              "bytes":  185133309
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-10T04-59-36-724Z",
+                              "archivos":  22,
+                              "bytes":  185135613
+                          },
+                          {
+                              "ruta":  "calidad/spark/revision_powerbi",
+                              "archivos":  137,
+                              "bytes":  181483
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-10T10-47-56-377Z",
+                              "archivos":  22,
+                              "bytes":  185135613
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-17_migracion_spark/silver",
+                              "archivos":  208,
+                              "bytes":  328117891
+                          },
+                          {
+                              "ruta":  "medallion/bronze/manifiestos/2026-11-10T10-47-56-377Z.json",
+                              "archivos":  1,
+                              "bytes":  5083
+                          },
+                          {
+                              "ruta":  "medallion/bronze/manifiestos/2026-11-10T04-59-36-724Z.json",
+                              "archivos":  1,
+                              "bytes":  5083
+                          },
+                          {
+                              "ruta":  "medallion/bronze/manifiestos/2026-11-10T11-20-24Z_python.json",
+                              "archivos":  1,
+                              "bytes":  9703
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-17_migracion_spark/intentos_previos",
+                              "archivos":  1,
+                              "bytes":  66
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-17_migracion_spark/calidad",
+                              "archivos":  6,
+                              "bytes":  38715
+                          },
+                          {
+                              "ruta":  "medallion/bronze/manifiestos/2026-11-10T04-53-51-831Z.json",
+                              "archivos":  1,
+                              "bytes":  5083
+                          },
+                          {
+                              "ruta":  "medallion/ejecuciones/2026-11-17_migracion_spark/gold",
+                              "archivos":  86,
+                              "bytes":  36708313
+                          },
+                          {
+                              "ruta":  "pipelines/spark/reubicar_derivados.py",
+                              "archivos":  1,
+                              "bytes":  1238
+                          },
+                          {
+                              "ruta":  "calidad/spark/logs",
+                              "archivos":  2,
+                              "bytes":  31196
+                          }
+                      ],
+    "archivos":  2294,
+    "bytes":  9829155988,
+    "borradoEjecutado":  false,
+    "motivoBloqueo":  "blocked by policy; la herramienta no facilito un motivo mas especifico",
+    "pruebasPrevias":  {
+                           "SparkParquet":  76,
+                           "ReferenciasPowerBI":  322,
+                           "ConservacionYPublicacion":  6
+                       },
+    "guiaDocker":  "documentacion/Guia_Docker.md",
+    "scriptManual":  "Depurar_proyecto.ps1"
+}

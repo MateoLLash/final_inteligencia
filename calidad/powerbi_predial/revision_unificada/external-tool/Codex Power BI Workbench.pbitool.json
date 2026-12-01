@@ -1,0 +1,8 @@
+﻿{
+    "version":  "1.0",
+    "name":  "Codex Power BI Workbench",
+    "description":  "Runs the Codex Power BI unified local review package for the current report or PBIP project.",
+    "path":  "powershell.exe",
+    "arguments":  "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\MATEO\\.codex\\plugins\\cache\\openai-curated-remote\\powerbi-desktop\\3.0.0+codex.20260829143201\\scripts\\Invoke-PowerBIUnifiedReview.ps1\" -Path \"%PBIX%\" -OutputDirectory \"%TEMP%\\CodexPowerBIUnifiedReview\"",
+    "iconData":  ""
+}

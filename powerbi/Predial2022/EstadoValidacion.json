@@ -1,0 +1,51 @@
+{
+  "estado": "CALCULOS_Y_FIGURAS_VALIDADOS_RENDER_DESKTOP_PENDIENTE",
+  "modelo": "Predial2022",
+  "fuente": "Gold Parquet local",
+  "tablas": 20,
+  "medidas": 87,
+  "paginas": 6,
+  "visuales": 140,
+  "nativos": [
+    "card",
+    "clusteredBarChart",
+    "clusteredColumnChart",
+    "donutChart",
+    "scatterChart",
+    "slicer",
+    "tableEx",
+    "textbox"
+  ],
+  "reglas": [
+    "Medianas municipales; razones almacenadas en puntos porcentuales, formato sin multiplicación adicional.",
+    "n mínimo por grupo=10; faltantes permanecen BLANK.",
+    "Cobertura ignora filtros de capacidad y conserva filtros territoriales/categoría.",
+    "Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo."
+  ],
+  "gold_visible": 15,
+  "auxiliares_ocultas": 5,
+  "calculo_nativo": {
+    "medidas": 87,
+    "errores": 0,
+    "estado": "CORRECTO"
+  },
+  "contraste_independiente": {
+    "comparaciones": 60,
+    "estado": "CORRECTO"
+  },
+  "revision_estatica": {
+    "pruebas": 969,
+    "estado": "CORRECTO"
+  },
+  "pruebas_figuras": {
+    "escenarios": [
+      "Nacional",
+      "Lima",
+      "UnMunicipio"
+    ],
+    "casos": 9,
+    "estado": "CORRECTO"
+  },
+  "figuras_svg": 6,
+  "revision_visual_desktop": "PENDIENTE_CONFIRMAR_AL_REABRIR"
+}

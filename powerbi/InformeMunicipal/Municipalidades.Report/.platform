@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Municipalidades"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1fd9bb2f-1772-41e2-b398-5a0d402e761c"
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "archivo": "2009-Ingreso.csv",
+    "lineasSinCabecera": 1235428,
+    "registrosCSVPrevios": 1235428,
+    "coincide": true
+  },
+  {
+    "archivo": "2010-Ingreso.csv",
+    "lineasSinCabecera": 1320104,
+    "registrosCSVPrevios": 1320104,
+    "coincide": true
+  },
+  {
+    "archivo": "2011-Ingreso.csv",
+    "lineasSinCabecera": 1348362,
+    "registrosCSVPrevios": 1348362,
+    "coincide": true
+  },
+  {
+    "archivo": "2012-Ingreso.csv",
+    "lineasSinCabecera": 759578,
+    "registrosCSVPrevios": 759578,
+    "coincide": true
+  },
+  {
+    "archivo": "2013-Ingreso.csv",
+    "lineasSinCabecera": 721663,
+    "registrosCSVPrevios": 721663,
+    "coincide": true
+  },
+  {
+    "archivo": "2014-Ingreso.csv",
+    "lineasSinCabecera": 753998,
+    "registrosCSVPrevios": 753998,
+    "coincide": true
+  },
+  {
+    "archivo": "2015-Ingreso.csv",
+    "lineasSinCabecera": 781007,
+    "registrosCSVPrevios": 781007,
+    "coincide": true
+  },
+  {
+    "archivo": "2016-Ingreso.csv",
+    "lineasSinCabecera": 764731,
+    "registrosCSVPrevios": 764731,
+    "coincide": true
+  },
+  {
+    "archivo": "2017-Ingreso.csv",
+    "lineasSinCabecera": 683816,
+    "registrosCSVPrevios": 683816,
+    "coincide": true
+  },
+  {
+    "archivo": "2018-Ingreso.csv",
+    "lineasSinCabecera": 656859,
+    "registrosCSVPrevios": 656859,
+    "coincide": true
+  },
+  {
+    "archivo": "2019-Ingreso.csv",
+    "lineasSinCabecera": 706695,
+    "registrosCSVPrevios": 706695,
+    "coincide": true
+  },
+  {
+    "archivo": "2020-Ingreso.csv",
+    "lineasSinCabecera": 692729,
+    "registrosCSVPrevios": 692729,
+    "coincide": true
+  },
+  {
+    "archivo": "2021-Ingreso.csv",
+    "lineasSinCabecera": 828317,
+    "registrosCSVPrevios": 828317,
+    "coincide": true
+  },
+  {
+    "archivo": "2022-Ingreso.csv",
+    "lineasSinCabecera": 774954,
+    "registrosCSVPrevios": 774954,
+    "coincide": true
+  },
+  {
+    "archivo": "2023-Ingreso.csv",
+    "lineasSinCabecera": 743452,
+    "registrosCSVPrevios": 743452,
+    "coincide": true
+  },
+  {
+    "archivo": "2024-Ingreso.csv",
+    "lineasSinCabecera": 758116,
+    "registrosCSVPrevios": 758116,
+    "coincide": true
+  },
+  {
+    "archivo": "2025-Ingreso-Mensual.csv",
+    "lineasSinCabecera": 878731,
+    "registrosCSVPrevios": 878731,
+    "coincide": true
+  },
+  {
+    "archivo": "2026-Ingreso-Diario.csv",
+    "lineasSinCabecera": 769564,
+    "registrosCSVPrevios": 769564,
+    "coincide": true
+  }
+]

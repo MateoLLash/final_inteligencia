@@ -1,0 +1,27 @@
+# Datos originales: se distribuyen en el paquete descargable de Bronze.
+/medallion/bronze/**/*.csv
+/distribucion/
+
+# Estado local, dependencias y archivos temporales.
+**/.pbi/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.tmp
+*.log
+*.crc
+Thumbs.db
+Desktop.ini
+
+# Copias de seguridad y diagnósticos locales de herramientas.
+/calidad/powerbi_predial/respaldo_*/
+/calidad/powerbi_predial/MCP_*
+/powerbi-ai-change-journal.json
+
+# Un PBIX es una entrega binaria, no el código editable.
+*.pbix
+*.pbit

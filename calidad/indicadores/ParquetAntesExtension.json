@@ -1,0 +1,502 @@
+{
+  "medallion\\silver\\auditoria\\part-00000-237ed25d-8efd-4583-a32c-b094f12a68e2-c000.snappy.parquet": [
+    9458,
+    1794944343542318900
+  ],
+  "medallion\\silver\\candidatos_pendientes\\part-00000-6715ec2c-f9bf-4d8f-8973-fcb77ebb73ac-c000.snappy.parquet": [
+    11347,
+    1794939211000000000
+  ],
+  "medallion\\silver\\cortes_sismepre\\part-00000-5ce96415-b82c-4e97-a62c-1f89b5ba84ae-c000.snappy.parquet": [
+    2397,
+    1794939254000000000
+  ],
+  "medallion\\silver\\cortes_sismepre\\part-00001-5ce96415-b82c-4e97-a62c-1f89b5ba84ae-c000.snappy.parquet": [
+    2350,
+    1794939254000000000
+  ],
+  "medallion\\silver\\dim_anio\\part-00000-218e13e1-5179-4fda-9b68-99a8621c6088-c000.snappy.parquet": [
+    818,
+    1794939478000000000
+  ],
+  "medallion\\silver\\dim_municipalidad\\part-00000-3daf46db-04d5-4b4b-b7ad-357bd1601f9e-c000.snappy.parquet": [
+    67467,
+    1794939199000000000
+  ],
+  "medallion\\silver\\municipalidades_sin_categoria\\part-00000-bd8729ca-e91f-43d1-a75a-edc3b0ae3dc8-c000.snappy.parquet": [
+    12833,
+    1794939234000000000
+  ],
+  "medallion\\silver\\renamu_identificacion_2022\\part-00000-446efba1-ad89-4314-8825-723ac47e8566-c000.snappy.parquet": [
+    27342,
+    1794939147000000000
+  ],
+  "medallion\\silver\\trazabilidad_categorias\\part-00000-5be441f4-0c35-4199-968d-49099d85e214-c000.snappy.parquet": [
+    66910,
+    1794939165000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2009\\part-00000-b8c4da27-87c2-4cfd-ab80-6290c0896fd2.c000.snappy.parquet": [
+    13254824,
+    1794937867000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2009\\part-00001-b8c4da27-87c2-4cfd-ab80-6290c0896fd2.c000.snappy.parquet": [
+    13258377,
+    1794937867000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2010\\part-00000-44f2b9de-4dc4-4b3a-b35c-597d0fe48b1a.c000.snappy.parquet": [
+    13905505,
+    1794938123000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2010\\part-00001-44f2b9de-4dc4-4b3a-b35c-597d0fe48b1a.c000.snappy.parquet": [
+    13898360,
+    1794938124000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2011\\part-00000-3f681c2d-5315-4975-b61c-30cbe01fe5f2.c000.snappy.parquet": [
+    14307557,
+    1794938240000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2011\\part-00001-3f681c2d-5315-4975-b61c-30cbe01fe5f2.c000.snappy.parquet": [
+    14302091,
+    1794938240000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2012\\part-00000-d4d73458-0f41-4cbc-b60c-e6e43b0d61a1.c000.snappy.parquet": [
+    8100795,
+    1794938301000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2012\\part-00001-d4d73458-0f41-4cbc-b60c-e6e43b0d61a1.c000.snappy.parquet": [
+    8095068,
+    1794938301000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2013\\part-00000-449036a8-5943-4e94-9ecc-d7c005388234.c000.snappy.parquet": [
+    7518725,
+    1794938357000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2013\\part-00001-449036a8-5943-4e94-9ecc-d7c005388234.c000.snappy.parquet": [
+    7519347,
+    1794938357000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2014\\part-00000-84b70227-dba3-42aa-841f-3cedc91b5e54.c000.snappy.parquet": [
+    7810767,
+    1794938412000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2014\\part-00001-84b70227-dba3-42aa-841f-3cedc91b5e54.c000.snappy.parquet": [
+    7809719,
+    1794938412000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2015\\part-00000-18de2434-4cc6-40bb-b8d4-576936d12e2d.c000.snappy.parquet": [
+    8074384,
+    1794938467000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2015\\part-00001-18de2434-4cc6-40bb-b8d4-576936d12e2d.c000.snappy.parquet": [
+    8081586,
+    1794938467000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2016\\part-00000-a7446445-5187-4947-a5db-2b04e286c8da.c000.snappy.parquet": [
+    7861230,
+    1794938520000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2016\\part-00001-a7446445-5187-4947-a5db-2b04e286c8da.c000.snappy.parquet": [
+    7863722,
+    1794938520000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2017\\part-00000-080b50df-0d4b-4e2b-8f2b-b439c9eebb6b.c000.snappy.parquet": [
+    7238542,
+    1794938573000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2017\\part-00001-080b50df-0d4b-4e2b-8f2b-b439c9eebb6b.c000.snappy.parquet": [
+    7234277,
+    1794938573000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2018\\part-00000-1d5b241c-cd41-4242-b1c6-fee33fadfb07.c000.snappy.parquet": [
+    7013386,
+    1794938623000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2018\\part-00001-1d5b241c-cd41-4242-b1c6-fee33fadfb07.c000.snappy.parquet": [
+    6963692,
+    1794938623000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2019\\part-00000-80660bfb-009c-4f26-9aba-c214189230fa.c000.snappy.parquet": [
+    7513152,
+    1794938674000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2019\\part-00001-80660bfb-009c-4f26-9aba-c214189230fa.c000.snappy.parquet": [
+    7518194,
+    1794938673000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2020\\part-00000-c7dcfd07-6aea-4c75-ab9f-5eacfd0b07da.c000.snappy.parquet": [
+    7404722,
+    1794938740000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2020\\part-00001-c7dcfd07-6aea-4c75-ab9f-5eacfd0b07da.c000.snappy.parquet": [
+    7398832,
+    1794938740000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2021\\part-00000-39a9e435-1c32-4d2b-8682-a0aea5a21365.c000.snappy.parquet": [
+    8898627,
+    1794938807000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2021\\part-00001-39a9e435-1c32-4d2b-8682-a0aea5a21365.c000.snappy.parquet": [
+    8900484,
+    1794938807000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2022\\part-00000-ef233a38-942a-4f06-8420-c8262853aed8.c000.snappy.parquet": [
+    8379324,
+    1794938875000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2022\\part-00001-ef233a38-942a-4f06-8420-c8262853aed8.c000.snappy.parquet": [
+    8377650,
+    1794938875000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2023\\part-00000-b6ec5a69-001a-4e72-860c-57b8b885bc38.c000.snappy.parquet": [
+    8272323,
+    1794938931000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2023\\part-00001-b6ec5a69-001a-4e72-860c-57b8b885bc38.c000.snappy.parquet": [
+    8265512,
+    1794938931000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2024\\part-00000-0bf6f3ae-d303-4eb6-bd97-59648f5fe471.c000.snappy.parquet": [
+    8447575,
+    1794939000000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2024\\part-00001-0bf6f3ae-d303-4eb6-bd97-59648f5fe471.c000.snappy.parquet": [
+    8448281,
+    1794939000000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2025\\part-00000-265ebdf4-514f-44a5-9e20-44b6aa48a47b.c000.snappy.parquet": [
+    9503171,
+    1794939065000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2025\\part-00001-265ebdf4-514f-44a5-9e20-44b6aa48a47b.c000.snappy.parquet": [
+    9501942,
+    1794939065000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2026\\part-00000-8121a156-8e82-4fef-a542-c1b0cdd0a067.c000.snappy.parquet": [
+    8414257,
+    1794939111000000000
+  ],
+  "medallion\\silver\\fact_siaf\\anio=2026\\part-00001-8121a156-8e82-4fef-a542-c1b0cdd0a067.c000.snappy.parquet": [
+    8409520,
+    1794939111000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2011\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    13774,
+    1794939321000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2012\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    13772,
+    1794939321000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2013\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    20601,
+    1794939322000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2014\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    26137,
+    1794939322000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2015\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    26259,
+    1794939323000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2016\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    22108,
+    1794939323000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2017\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    34838,
+    1794939324000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2018\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    38114,
+    1794939325000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2019\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    35686,
+    1794939325000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2020\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    36622,
+    1794939326000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2021\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    44299,
+    1794939326000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2022\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    43461,
+    1794939327000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2023\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    50313,
+    1794939327000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2024\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    54736,
+    1794939328000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2025\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    52633,
+    1794939329000000000
+  ],
+  "medallion\\silver\\fact_sismepre\\anio=2026\\part-00000-a002b479-d3e1-4383-9bd4-9ed5756f05d9.c000.snappy.parquet": [
+    33118,
+    1794939329000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2011\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    10269,
+    1794939273000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2011\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    9758,
+    1794939273000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2012\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    10243,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2012\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    9758,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2013\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    13788,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2013\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    13110,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2014\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    16976,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2014\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    16456,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2015\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    16931,
+    1794939274000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2015\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    16729,
+    1794939275000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2016\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    14722,
+    1794939275000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2016\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    14481,
+    1794939275000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2017\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    22481,
+    1794939275000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2017\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    21747,
+    1794939275000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2018\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    24514,
+    1794939276000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2018\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    22871,
+    1794939276000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2019\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    22827,
+    1794939276000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2019\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    21864,
+    1794939276000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2020\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    23301,
+    1794939277000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2020\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    23750,
+    1794939277000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2021\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    27510,
+    1794939277000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2021\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    27726,
+    1794939277000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2022\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    26500,
+    1794939278000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2022\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    27357,
+    1794939278000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2023\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    31530,
+    1794939278000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2023\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    30542,
+    1794939278000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2024\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    105848,
+    1794939278000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2024\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    108464,
+    1794939278000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2025\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    108003,
+    1794939279000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2025\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    107907,
+    1794939279000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2026\\part-00000-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    52415,
+    1794939279000000000
+  ],
+  "medallion\\silver\\sismepre_detalle\\anio=2026\\part-00001-3bc6f559-132a-4020-9787-b5b2aacbd916.c000.snappy.parquet": [
+    50439,
+    1794939279000000000
+  ],
+  "medallion\\gold\\DimAno\\part-00000-903c4f07-374e-402f-859b-1a82ea11a9b4-c000.snappy.parquet": [
+    1454,
+    1794939471000000000
+  ],
+  "medallion\\gold\\DimFecha\\part-00000-3cc70cd0-cc5c-48d1-b02b-42d1e25f0296-c000.snappy.parquet": [
+    29493,
+    1794939481000000000
+  ],
+  "medallion\\gold\\DimFuente\\part-00000-69db98f8-2b41-4658-9cdd-1ac38f3ed0fb-c000.snappy.parquet": [
+    937,
+    1794939430000000000
+  ],
+  "medallion\\gold\\DimGenerica\\part-00000-31decec2-92ef-4bf4-9109-bb0ba3ee3f3a-c000.snappy.parquet": [
+    1088,
+    1794939465000000000
+  ],
+  "medallion\\gold\\DimMunicipalidad\\part-00000-2ee22454-f4a2-4a7c-b615-24879627de85-c000.snappy.parquet": [
+    60269,
+    1794939344000000000
+  ],
+  "medallion\\gold\\DimRubro\\part-00000-ddbac92f-cc38-4b2f-96bd-d1a66258c174-c000.snappy.parquet": [
+    1123,
+    1794939447000000000
+  ],
+  "medallion\\gold\\FactPredialAnual\\part-00000-0ab3754a-16ab-4280-be11-338d8ba80483-c000.snappy.parquet": [
+    109189,
+    1794939489000000000
+  ],
+  "medallion\\gold\\FactPredialAnual\\part-00001-0ab3754a-16ab-4280-be11-338d8ba80483-c000.snappy.parquet": [
+    42752,
+    1794939488000000000
+  ],
+  "medallion\\gold\\FactPresupuesto\\part-00000-c4e0bc47-f8b6-465a-a2cd-ed5333f8e05b-c000.snappy.parquet": [
+    2391306,
+    1794939410000000000
+  ],
+  "medallion\\gold\\FactPresupuesto\\part-00001-c4e0bc47-f8b6-465a-a2cd-ed5333f8e05b-c000.snappy.parquet": [
+    2398600,
+    1794939410000000000
+  ],
+  "medallion\\gold\\FactRecaudacion\\part-00000-37c4290a-6733-4afe-bc36-2072cd4e2107-c000.snappy.parquet": [
+    15642737,
+    1794939384000000000
+  ],
+  "medallion\\gold\\FactRecaudacion\\part-00001-37c4290a-6733-4afe-bc36-2072cd4e2107-c000.snappy.parquet": [
+    15620947,
+    1794939384000000000
+  ],
+  "medallion\\gold\\FactSaldosPredial\\part-00000-46fa7f60-4dbb-46c9-8792-ab8022597820-c000.snappy.parquet": [
+    62904,
+    1794939493000000000
+  ],
+  "medallion\\gold\\FactSaldosPredial\\part-00001-46fa7f60-4dbb-46c9-8792-ab8022597820-c000.snappy.parquet": [
+    32140,
+    1794939493000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2009\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1577,
+    1794939516000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2010\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1577,
+    1794939516000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2011\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1577,
+    1794939517000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2012\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1576,
+    1794939517000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2013\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1575,
+    1794939517000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2014\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1577,
+    1794939518000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2015\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1576,
+    1794939518000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2016\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1580,
+    1794939519000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2017\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1576,
+    1794939519000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2018\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1575,
+    1794939520000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2019\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1573,
+    1794939520000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2020\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1574,
+    1794939521000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2021\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1574,
+    1794939521000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2022\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1573,
+    1794939521000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2023\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1580,
+    1794939522000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2024\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1576,
+    1794939522000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2025\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1585,
+    1794939523000000000
+  ],
+  "medallion\\gold\\ingreso_categoria_anio\\anio=2026\\part-00000-6876470a-d10a-43b8-83b2-26aac93b74da.c000.snappy.parquet": [
+    1581,
+    1794939523000000000
+  ]
+}

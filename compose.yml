@@ -1,0 +1,33 @@
+services:
+  spark:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: municipalidades-spark:3.5.7
+    user: "0:0"
+    working_dir: /workspace
+    entrypoint: []
+    command:
+      - jupyter
+      - lab
+      - --ip=0.0.0.0
+      - --port=8888
+      - --no-browser
+      - --allow-root
+      - --ServerApp.root_dir=/workspace
+      - --IdentityProvider.token=municipalidades
+    ports:
+      - "127.0.0.1:8000:8888"
+      - "127.0.0.1:4040:4040"
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYSPARK_PYTHON: python3
+      SPARK_LOCAL_HOSTNAME: localhost
+      PYTHONPATH: /opt/spark/python:/opt/spark/python/lib/py4j-0.10.9.7-src.zip
+      PYSPARK_SUBMIT_ARGS: --master local[2] --driver-memory 1536m --conf spark.ui.showConsoleProgress=false pyspark-shell
+    volumes:
+      # Incluye Bronze, Silver, Gold, código y evidencia. Down no borra los datos.
+      - .:/workspace
+    mem_limit: 4g
+    cpus: 2
+    shm_size: 512m

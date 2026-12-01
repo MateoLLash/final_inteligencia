@@ -1,0 +1,34 @@
+erDiagram
+    dim_municipalidad ||--o{ fact_siaf : ubigeo
+    dim_municipalidad ||--o{ fact_sismepre : ubigeo
+    dim_anio ||--o{ fact_siaf : anio
+    dim_anio ||--o{ fact_sismepre : anio
+    dim_municipalidad {
+        string ubigeo PK
+        string municipalidad
+        string departamento
+        string provincia
+        string distrito
+        string categoria
+        string estado_categoria
+    }
+    dim_anio {
+        int anio PK
+        int mes_corte
+    }
+    fact_siaf {
+        string ubigeo FK
+        int anio FK
+        int mes
+        string sec_ejec
+        decimal monto_pia
+        decimal monto_pim
+        decimal monto_recaudado
+    }
+    fact_sismepre {
+        string ubigeo FK
+        int anio FK
+        string rol
+        int meses_reportados
+        int mes_corte
+    }

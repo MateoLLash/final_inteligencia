@@ -1,0 +1,475 @@
+﻿{
+    "estado":  "CORRECTO_NATIVO",
+    "medidas":  {
+                    "Mínimo por grupo":  10,
+                    "Universo municipal":  1874,
+                    "n indicador 01":  469,
+                    "n indicador 02":  470,
+                    "n indicador 03":  470,
+                    "n indicador 04":  470,
+                    "n indicador 05":  573,
+                    "n indicador 06":  469,
+                    "n indicador 07":  573,
+                    "n indicador 08":  739,
+                    "n indicador 09":  573,
+                    "n indicador 10":  557,
+                    "n indicador 11":  423,
+                    "n indicador 12":  470,
+                    "n indicador 13":  469,
+                    "n indicador 14":  469,
+                    "n indicador 15":  469,
+                    "n indicador 16":  419,
+                    "n básico sin filtro de capacidad":  469,
+                    "I14 Cobertura utilizable":  25.026680896478119,
+                    "I01 Brecha ejecución y cobro":  45.707903607993885,
+                    "I02 PIM sobre emisión":  80.2831858110279,
+                    "I03 Recaudado por afecto":  159.74997335611147,
+                    "I04 PIM por afecto":  165.50967786231445,
+                    "I05 Diferencia relativa entre fuentes":  0,
+                    "I07 Ordinaria por caja":  62.4032924112428,
+                    "I08 Saldo sobre caja":  1.0179387243924825,
+                    "I09 Recuperación anterior por caja":  34.0910430064713,
+                    "Mediana ejecución PIM":  99.295957267950968,
+                    "Mediana cobro emisión":  47.1488973670971,
+                    "Recaudado millones":  2387.9346532799964,
+                    "PIM millones":  2436.341564,
+                    "Emisión millones":  2629.5849216900019,
+                    "Saldo millones":  7788.1593172500015,
+                    "Cobranza corriente millones":  1696.2013708299983,
+                    "Recuperación anterior millones":  569.80705582999883,
+                    "Afectos reportados":  5838056,
+                    "Umbral cobro para web":  47.1488973670971,
+                    "n cumple referencias":  111,
+                    "I06 Cumplimiento según web":  23.667377398720681,
+                    "Mediana peso coactivo":  0,
+                    "Cobranza por vía millones":  null,
+                    "I10 Brecha por área":  1.2113744200286707,
+                    "Corte Carga":  659.0454545454545,
+                    "Cobro por Carga":  48.982286337102295,
+                    "n por Carga":  212,
+                    "I11 Brecha Carga":  -7.0358360222915408,
+                    "Corte PesoPersonal":  6.4516129032258061,
+                    "Cobro por PesoPersonal":  46.461616806666967,
+                    "n por PesoPersonal":  210,
+                    "I16 Brecha PesoPersonal":  -0.31992771020870236,
+                    "Cobro por conectividad":  47.190546755790912,
+                    "I12 Brecha conectividad":  5.2067783901323423,
+                    "n sistema por tramo":  256,
+                    "Cobro por sistema y tramo":  44.16830541564731,
+                    "I13 Brecha sistema por tramo":  null,
+                    "Umbral revisión":  47.1488973670971,
+                    "n municipios a revisar":  132,
+                    "n a revisar con solicitud":  67,
+                    "I15 Solicitan asistencia":  50.757575757575758,
+                    "Priorizar municipio":  null,
+                    "Señal de revisión":  null,
+                    "Punto PIM":  115.410724,
+                    "Punto emisión":  122.62289384,
+                    "Punto afectos":  209823,
+                    "Punto caja":  123.71793708,
+                    "Punto ejecución":  2553.506581818182,
+                    "Punto cobro":  17730.566801619436,
+                    "Punto carga":  53370,
+                    "Punto cobro carga":  4061.3670278758646,
+                    "Punto tamaño":  1,
+                    "Gauge mínimo":  0,
+                    "Gauge máximo":  100,
+                    "Mensaje cobertura":  "469 de 1,874 municipalidades con datos básicos",
+                    "N sin personal":  690,
+                    "Anillos comparativos SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027420\u0027%20height=\u0027220\u0027%20viewBox=\u00270%200%20420%20220\u0027%3E%3Crect%20width=\u0027420\u0027%20height=\u0027220\u0027%20rx=\u002718\u0027%20fill=\u0027white\u0027/%3E%3Cg%20fill=\u0027none\u0027%20stroke-width=\u002713\u0027%3E%3Ccircle%20cx=\u0027110\u0027%20cy=\u002795\u0027%20r=\u002760\u0027%20stroke=\u0027rgb(234,240,246)\u0027/%3E%3Ccircle%20cx=\u0027310\u0027%20cy=\u002795\u0027%20r=\u002760\u0027%20stroke=\u0027rgb(234,240,246)\u0027/%3E%3Ccircle%20cx=\u0027110\u0027%20cy=\u002795\u0027%20r=\u002760\u0027%20stroke=\u0027rgb(78,117,217)\u0027%20stroke-linecap=\u0027round\u0027%20transform=\u0027rotate(-90%20110%2095)\u0027%20stroke-dasharray=\u0027374.337%20377\u0027/%3E%3Ccircle%20cx=\u0027310\u0027%20cy=\u002795\u0027%20r=\u002760\u0027%20stroke=\u0027rgb(0,167,157)\u0027%20stroke-linecap=\u0027round\u0027%20transform=\u0027rotate(-90%20310%2095)\u0027%20stroke-dasharray=\u0027177.747%20377\u0027/%3E%3C/g%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20text-anchor=\u0027middle\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u0027110\u0027%20y=\u0027103\u0027%20font-size=\u002726\u0027%20font-weight=\u0027600\u0027%3E99.3%25%3C/text%3E%3Ctext%20x=\u0027310\u0027%20y=\u0027103\u0027%20font-size=\u002726\u0027%20font-weight=\u0027600\u0027%3E47.1%25%3C/text%3E%3Ctext%20x=\u0027110\u0027%20y=\u0027180\u0027%20font-size=\u002714\u0027%3EEjecución%20del%20PIM%3C/text%3E%3Ctext%20x=\u0027310\u0027%20y=\u0027180\u0027%20font-size=\u002714\u0027%3ECobro%20/%20emisión%20inicial%3C/text%3E%3Ctext%20x=\u0027210\u0027%20y=\u0027199\u0027%20font-size=\u00279\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EArcos%20hasta%20100%20%25;%20cifras%20sin%20recortar%3C/text%3E%3Ctext%20x=\u0027210\u0027%20y=\u0027215\u0027%20font-size=\u00279\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EI01%20es%20la%20mediana%20de%20brechas%20por%20municipio%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Mosaico cobertura SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027240\u0027%20height=\u0027252\u0027%20viewBox=\u00270%200%20240%20252\u0027%3E%3Crect%20width=\u0027240\u0027%20height=\u0027252\u0027%20fill=\u0027white\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u002712\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u002732\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u002752\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u002772\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u002792\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u0027112\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u0027132\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u0027152\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u0027172\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002716\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002736\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002756\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002776\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u002796\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027116\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027136\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027156\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027176\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Crect%20x=\u0027196\u0027%20y=\u0027192\u0027%20width=\u002715\u0027%20height=\u002715\u0027%20rx=\u00274\u0027%20fill=\u0027rgb(231,237,244)\u0027/%3E%3Ctext%20x=\u0027116\u0027%20y=\u0027238\u0027%20text-anchor=\u0027middle\u0027%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002722\u0027%20font-weight=\u0027600\u0027%20fill=\u0027rgb(20,43,73)\u0027%3E25.0%25%3C/text%3E%3C/svg%3E",
+                    "Comparación web SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027400\u0027%20height=\u0027250\u0027%20viewBox=\u00270%200%20400%20250\u0027%3E%3Crect%20width=\u0027400\u0027%20height=\u0027250\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002720\u0027%20y=\u002756\u0027%20font-size=\u002716\u0027%20font-weight=\u0027600\u0027%3ESin%20pago%20web%3C/text%3E%3Ctext%20x=\u0027380\u0027%20y=\u002756\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002720\u0027%20font-weight=\u0027700\u0027%3E21.2%25%3C/text%3E%3Crect%20x=\u002720\u0027%20y=\u002772\u0027%20width=\u0027360\u0027%20height=\u002714\u0027%20rx=\u00277\u0027%20fill=\u0027rgb(234,240,246)\u0027/%3E%3Crect%20x=\u002720\u0027%20y=\u002772\u0027%20width=\u002776.29\u0027%20height=\u002714\u0027%20rx=\u00277\u0027%20fill=\u0027rgb(78,117,217)\u0027/%3E%3Ctext%20x=\u002720\u0027%20y=\u0027112\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20420%20municipalidades%20válidas%3C/text%3E%3Ctext%20x=\u002720\u0027%20y=\u0027156\u0027%20font-size=\u002716\u0027%20font-weight=\u0027600\u0027%3ECon%20pago%20web%3C/text%3E%3Ctext%20x=\u0027380\u0027%20y=\u0027156\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002720\u0027%20font-weight=\u0027700\u0027%3E44.9%25%3C/text%3E%3Crect%20x=\u002720\u0027%20y=\u0027172\u0027%20width=\u0027360\u0027%20height=\u002714\u0027%20rx=\u00277\u0027%20fill=\u0027rgb(234,240,246)\u0027/%3E%3Crect%20x=\u002720\u0027%20y=\u0027172\u0027%20width=\u0027161.63\u0027%20height=\u002714\u0027%20rx=\u00277\u0027%20fill=\u0027rgb(0,167,157)\u0027/%3E%3Ctext%20x=\u002720\u0027%20y=\u0027212\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%2049%20municipalidades%20válidas%3C/text%3E%3Ctext%20x=\u002720\u0027%20y=\u0027242\u0027%20font-size=\u002711\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECumplen%20ejecución%20y%20referencia%20de%20cobro%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Corte recaudación 10 inferior":  158520.0799999999,
+                    "Corte recaudación 10 superior":  1402604.7333333332,
+                    "Corte recaudación 11 inferior":  350518.66333333316,
+                    "Corte recaudación 11 superior":  2342941.233333332,
+                    "Corte recaudación 12 inferior":  224262.11999999997,
+                    "Corte recaudación 12 superior":  1889272.5299999998,
+                    "Carga comparada SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Crect%20x=\u002720\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(255,242,239)\u0027/%3E%3Crect%20x=\u0027230\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(239,243,255)\u0027/%3E%3Ctext%20x=\u002735\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECarga%20alta%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECarga%20baja%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E41.9%25%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E49.0%25%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20211%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20212%3C/text%3E%3Crect%20x=\u002720\u0027%20y=\u0027112\u0027%20width=\u0027400\u0027%20height=\u002752\u0027%20rx=\u002722\u0027%20fill=\u0027rgb(243,246,250)\u0027/%3E%3Cline%20x1=\u002740\u0027%20y1=\u0027138\u0027%20x2=\u0027400\u0027%20y2=\u0027138\u0027%20stroke=\u0027rgb(220,229,239)\u0027%20stroke-width=\u00274\u0027/%3E%3Cline%20x1=\u0027191.01\u0027%20y1=\u0027138\u0027%20x2=\u0027216.34\u0027%20y2=\u0027138\u0027%20stroke=\u0027rgb(135,154,179)\u0027%20stroke-width=\u00275\u0027/%3E%3Ccircle%20cx=\u0027191.01\u0027%20cy=\u0027138\u0027%20r=\u002710\u0027%20fill=\u0027rgb(237,120,107)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ccircle%20cx=\u0027216.34\u0027%20cy=\u0027138\u0027%20r=\u002710\u0027%20fill=\u0027rgb(78,117,217)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ctext%20x=\u002740\u0027%20y=\u0027182\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E0%25%3C/text%3E%3Ctext%20x=\u0027400\u0027%20y=\u0027182\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E100%25%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027217\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002722\u0027%20font-weight=\u0027700\u0027%3E-7.0%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECobro%20/%20emisión:%20mediana%20de%20cada%20grupo%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Conectividad comparada SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u0027120\u0027%20y=\u002723\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002716\u0027%20font-weight=\u0027600\u0027%3ECompleta%3C/text%3E%3Ctext%20x=\u0027320\u0027%20y=\u002723\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002716\u0027%20font-weight=\u0027600\u0027%3EParcial%3C/text%3E%3Ctext%20x=\u0027120\u0027%20y=\u002748\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20311%3C/text%3E%3Ctext%20x=\u0027320\u0027%20y=\u002748\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20159%3C/text%3E%3Cg%20fill=\u0027none\u0027%20stroke-width=\u002712\u0027%3E%3Ccircle%20cx=\u0027120\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(234,240,246)\u0027/%3E%3Ccircle%20cx=\u0027320\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(234,240,246)\u0027/%3E%3Ccircle%20cx=\u0027120\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(0,167,157)\u0027%20stroke-linecap=\u0027round\u0027%20transform=\u0027rotate(-90%20120%20133)\u0027%20stroke-dasharray=\u0027142.298%20296\u0027/%3E%3Ccircle%20cx=\u0027320\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(78,117,217)\u0027%20stroke-linecap=\u0027round\u0027%20transform=\u0027rotate(-90%20320%20133)\u0027%20stroke-dasharray=\u0027126.922%20296\u0027/%3E%3C/g%3E%3Ctext%20x=\u0027120\u0027%20y=\u0027140\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002722\u0027%20font-weight=\u0027700\u0027%3E48.2%25%3C/text%3E%3Ctext%20x=\u0027320\u0027%20y=\u0027140\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002722\u0027%20font-weight=\u0027700\u0027%3E43.0%25%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027215\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002720\u0027%20font-weight=\u0027700\u0027%3E+5.2%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EArcos%20hasta%20100%25;%20cifras%20sin%20recortar%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Peso personal comparado SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Crect%20x=\u002720\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(255,242,239)\u0027/%3E%3Crect%20x=\u0027230\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(239,243,255)\u0027/%3E%3Ctext%20x=\u002735\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EPeso%20alto%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EPeso%20bajo%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E46.1%25%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E46.5%25%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20209%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20210%3C/text%3E%3Crect%20x=\u002740\u0027%20y=\u0027123\u0027%20width=\u0027180\u0027%20height=\u002724\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(252,235,232)\u0027/%3E%3Crect%20x=\u0027220\u0027%20y=\u0027123\u0027%20width=\u0027180\u0027%20height=\u002724\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(227,245,242)\u0027/%3E%3Cline%20x1=\u0027220\u0027%20y1=\u0027113\u0027%20x2=\u0027220\u0027%20y2=\u0027157\u0027%20stroke=\u0027rgb(101,119,140)\u0027%20stroke-width=\u00272\u0027/%3E%3Cline%20x1=\u0027220\u0027%20y1=\u0027135\u0027%20x2=\u0027219.42\u0027%20y2=\u0027135\u0027%20stroke=\u0027rgb(237,120,107)\u0027%20stroke-width=\u00275\u0027/%3E%3Ccircle%20cx=\u0027219.42\u0027%20cy=\u0027135\u0027%20r=\u002710\u0027%20fill=\u0027rgb(237,120,107)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ctext%20x=\u002740\u0027%20y=\u0027178\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E-100%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027178\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E0%3C/text%3E%3Ctext%20x=\u0027400\u0027%20y=\u0027178\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E+100%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027214\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002724\u0027%20font-weight=\u0027700\u0027%20fill=\u0027rgb(237,120,107)\u0027%3E-0.3%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EBrecha%20=%20peso%20alto%20menos%20peso%20bajo;%20escala%20±100%20pp%3C/text%3E%3C/g%3E%3C/svg%3E"
+                },
+    "errores":  [
+
+                ],
+    "tramos":  {
+                   "Todos":  {
+                                 "[n10]":  557,
+                                 "[n11]":  423,
+                                 "[n12]":  470,
+                                 "[I10]":  1.2113744200286707,
+                                 "[I11]":  -7.0358360222915408,
+                                 "[I12]":  5.2067783901323423
+                             },
+                   "Baja":  {
+                                "[n10]":  186,
+                                "[n11]":  141,
+                                "[n12]":  157,
+                                "[I10]":  0,
+                                "[I11]":  -11.376538970753977,
+                                "[I12]":  5.5324394226169531
+                            },
+                   "Media":  {
+                                 "[n10]":  185,
+                                 "[n11]":  141,
+                                 "[n12]":  156,
+                                 "[I10]":  0,
+                                 "[I11]":  -9.080724854578861,
+                                 "[I12]":  -0.95340772317803868
+                             },
+                   "Alta":  {
+                                "[n10]":  186,
+                                "[n11]":  141,
+                                "[n12]":  157,
+                                "[I10]":  6.774630749923241,
+                                "[I11]":  -6.2975761311653429,
+                                "[I12]":  10.907238085128597
+                            }
+               },
+    "coberturaConFiltroWeb":  {
+                                  "[Universo]":  1874,
+                                  "[Elegibles]":  469,
+                                  "[Cobertura]":  25.026680896478119
+                              },
+    "gruposWeb":  [
+                      {
+                          "DimGestion2022[GrupoWeb]":  "Sin pago web",
+                          "[n]":  420,
+                          "[cumplen]":  89,
+                          "[I06]":  21.19047619047619
+                      },
+                      {
+                          "DimGestion2022[GrupoWeb]":  "Con pago web",
+                          "[n]":  49,
+                          "[cumplen]":  22,
+                          "[I06]":  44.897959183673471
+                      }
+                  ],
+    "priorizar":  [
+                      {
+                          "DimGestion2022[UBIGEO]":  "021809",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "030602",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "040204",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "040206",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "050104",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "050501",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "050601",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "050906",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "051102",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "060701",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "060901",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "061001",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "061101",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "080301",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "081201",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "081211",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "090308",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "100608",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "100701",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "110110",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "110112",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "110201",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120201",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120210",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120301",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120413",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120421",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120432",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120701",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "120806",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "130103",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "130105",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "130106",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "130201",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "130704",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "130801",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "140108",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "140120",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "150102",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "150123",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "150406",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "150703",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "150704",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "150810",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "151004",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "151021",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "160113",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "160201",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "160501",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "160701",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "190111",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "190112",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "190113",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "200301",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "200606",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "200607",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "200706",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "211001",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "220301",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "220701",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "220905",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "220914",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "230102",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "230301",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "240105",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "250201",
+                          "[Priorizar]":  1
+                      },
+                      {
+                          "DimGestion2022[UBIGEO]":  "250301",
+                          "[Priorizar]":  1
+                      }
+                  ],
+    "brechasSistema":  [
+                           {
+                               "DimGestion2022[Categoria]":  "E",
+                               "[Brecha]":  -10.413773646745739
+                           },
+                           {
+                               "DimGestion2022[Categoria]":  "B",
+                               "[Brecha]":  -14.1939586684462
+                           }
+                       ],
+    "filasGold":  {
+                      "DimGestion2022":  {
+                                             "[Filas]":  1874
+                                         },
+                      "FactPredialIntegrado2022":  {
+                                                       "[Filas]":  1874
+                                                   },
+                      "DimAno":  {
+                                     "[Filas]":  18
+                                 },
+                      "DimFecha":  {
+                                       "[Filas]":  6574
+                                   },
+                      "DimFuente":  {
+                                        "[Filas]":  4
+                                    },
+                      "DimGenerica":  {
+                                          "[Filas]":  9
+                                      },
+                      "DimMunicipalidad":  {
+                                               "[Filas]":  1894
+                                           },
+                      "DimRubro":  {
+                                       "[Filas]":  6
+                                   },
+                      "FactPredialAnual":  {
+                                               "[Filas]":  8763
+                                           },
+                      "FactPresupuesto":  {
+                                              "[Filas]":  421897
+                                          },
+                      "FactRecaudacion":  {
+                                              "[Filas]":  3156198
+                                          },
+                      "FactSaldosPredial":  {
+                                                "[Filas]":  7354
+                                            },
+                      "FactSiafPredial2022":  {
+                                                  "[Filas]":  1567
+                                              },
+                      "FactSismeprePredial2022":  {
+                                                      "[Filas]":  836
+                                                  },
+                      "ingreso_categoria_anio":  {
+                                                     "[Filas]":  144
+                                                 }
+                  }
+}

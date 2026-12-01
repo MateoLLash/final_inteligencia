@@ -1,0 +1,18 @@
+﻿{
+    "schema":  "codex.powerbi.pbipChangeImpactGate.v1",
+    "generated":  "2026-11-30T17:10:35",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "baseRef":  "",
+    "headRef":  "HEAD",
+    "changeCount":  0,
+    "changedFiles":  [
+
+                     ],
+    "affectedMetricCount":  0,
+    "decision":  "Warn",
+    "blockingReasonCount":  0,
+    "affectedMetrics":  [
+
+                        ],
+    "prSummary":  "KPI impact requires reviewer attention before release."
+}

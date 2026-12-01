@@ -1,0 +1,176 @@
+[
+  {
+    "Fuente": "RENAMU/Base_RENAMU_2022_f.csv",
+    "Bronze": "medallion/bronze/RENAMU/025e01cd9561a00e/Base_RENAMU_2022_f.csv",
+    "SHA256": "025e01cd9561a00efd9a0fc4e7df58fd093d6fb6edeb1779fee33f3bf2e72842",
+    "Bytes": 6477538
+  },
+  {
+    "Fuente": "SIAF/2009-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/73e4fbd18a5328de/2009-Ingreso.csv",
+    "SHA256": "73e4fbd18a5328de4d364785e4ccb098f8ba64908c6c215327eae99a17c98dd0",
+    "Bytes": 578912608
+  },
+  {
+    "Fuente": "SIAF/2010-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/47e663098b726f6b/2010-Ingreso.csv",
+    "SHA256": "47e663098b726f6b9ddb6577d7ac079ce4f5e17d3aa82bfe618d06bc7c53d1c0",
+    "Bytes": 622435890
+  },
+  {
+    "Fuente": "SIAF/2011-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/100b25e04d0264ab/2011-Ingreso.csv",
+    "SHA256": "100b25e04d0264ab79513eb21d74804e70a34ca406ad6524ca93318177df7435",
+    "Bytes": 637240960
+  },
+  {
+    "Fuente": "SIAF/2012-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/6cc52042ccabc1ca/2012-Ingreso.csv",
+    "SHA256": "6cc52042ccabc1ca462841df2f783ff1b0ea7ca6fbc2dff4553c6727caabfd39",
+    "Bytes": 366973396
+  },
+  {
+    "Fuente": "SIAF/2013-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/8b895e6548fd6064/2013-Ingreso.csv",
+    "SHA256": "8b895e6548fd606439408a41cad155142e166cde2edd7355964e5d9c7c59b946",
+    "Bytes": 348611152
+  },
+  {
+    "Fuente": "SIAF/2014-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/38349f9f5b5131e4/2014-Ingreso.csv",
+    "SHA256": "38349f9f5b5131e44d1da46b188c5502bd9a5e466c22f27efdaa24f5dfa9d49c",
+    "Bytes": 364813710
+  },
+  {
+    "Fuente": "SIAF/2015-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/d74bef16d2830057/2015-Ingreso.csv",
+    "SHA256": "d74bef16d28300577cb7afd7eda83d069b7b0a161432accd2e15229940e60bb2",
+    "Bytes": 380709850
+  },
+  {
+    "Fuente": "SIAF/2016-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/96eea53a3e2dcd11/2016-Ingreso.csv",
+    "SHA256": "96eea53a3e2dcd11da0f4ab1ef89f01e09b1c5f81ddf7dbf3d99acef820245d4",
+    "Bytes": 372292757
+  },
+  {
+    "Fuente": "SIAF/2017-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/b0ec7fa75cf0dc7b/2017-Ingreso.csv",
+    "SHA256": "b0ec7fa75cf0dc7b7d6ddfbdaf1355b8ad866a7b1f749f1a1685efea02beafd8",
+    "Bytes": 332747248
+  },
+  {
+    "Fuente": "SIAF/2018-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/b427a21b3ab51fa2/2018-Ingreso.csv",
+    "SHA256": "b427a21b3ab51fa2f7fad0e15f2973f10206045fabe05b36c3711ba58085e3e5",
+    "Bytes": 319062399
+  },
+  {
+    "Fuente": "SIAF/2019-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/f947b690e2f8361d/2019-Ingreso.csv",
+    "SHA256": "f947b690e2f8361d43205637774feb0d967e531d0f1d7c02dde437f5650ea663",
+    "Bytes": 343639652
+  },
+  {
+    "Fuente": "SIAF/2020-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/556ba86adef67c96/2020-Ingreso.csv",
+    "SHA256": "556ba86adef67c9610acfd8b24adcb7055caa26d1b7c38b1bf68b063af0eb8c7",
+    "Bytes": 338241106
+  },
+  {
+    "Fuente": "SIAF/2021-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/479a343dc32a5f3a/2021-Ingreso.csv",
+    "SHA256": "479a343dc32a5f3ab0b1deef396681992bcaa25870396842ed94e1d772ea693e",
+    "Bytes": 403417098
+  },
+  {
+    "Fuente": "SIAF/2022-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/8481bbcd4da03a4f/2022-Ingreso.csv",
+    "SHA256": "8481bbcd4da03a4fa7821c446c00c7fd0856e6f0d4491a0c0b99fe034c0b27a7",
+    "Bytes": 377233156
+  },
+  {
+    "Fuente": "SIAF/2023-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/4d2229eba6c2f384/2023-Ingreso.csv",
+    "SHA256": "4d2229eba6c2f384991b4d1eb2a7dffde1cc947e1ee391d76e3295580dad99e3",
+    "Bytes": 362058435
+  },
+  {
+    "Fuente": "SIAF/2024-Ingreso.csv",
+    "Bronze": "medallion/bronze/SIAF/3febe514ca0def27/2024-Ingreso.csv",
+    "SHA256": "3febe514ca0def27dca921c991988952e14a5c4469893a6d0fbb42b904037dc8",
+    "Bytes": 369942256
+  },
+  {
+    "Fuente": "SIAF/2025-Ingreso-Diario.csv",
+    "Bronze": "medallion/bronze/SIAF/6fb9697e87552ef3/2025-Ingreso-Diario.csv",
+    "SHA256": "6fb9697e87552ef386d9699ed410adb700f36161f983e03d1aeb41023c1ce64b",
+    "Bytes": 429297280
+  },
+  {
+    "Fuente": "SIAF/2025-Ingreso-Mensual.csv",
+    "Bronze": "medallion/bronze/SIAF/dbd93d6aea6973eb/2025-Ingreso-Mensual.csv",
+    "SHA256": "dbd93d6aea6973ebcb5688dd11fa383019580715658022f79f77c591acdd421e",
+    "Bytes": 429297280
+  },
+  {
+    "Fuente": "SIAF/2026-Ingreso-Diario.csv",
+    "Bronze": "medallion/bronze/SIAF/c7ed9f1dc128f328/2026-Ingreso-Diario.csv",
+    "SHA256": "c7ed9f1dc128f3284cb11d93b217d2ed6638eb1afd65b7e0ef462410adfe0b6d",
+    "Bytes": 375857553
+  },
+  {
+    "Fuente": "SIAF/2026-Ingreso-Mensual.csv",
+    "Bronze": "medallion/bronze/SIAF/0b06c7d0e953e49d/2026-Ingreso-Mensual.csv",
+    "SHA256": "0b06c7d0e953e49d55d2ad79eb5d6ba7d6c7005b89ce9a654f1663cdab0fa96d",
+    "Bytes": 319913064
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_ano_aplicacion.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/9f9a9b02c66e170a/rentas_ano_aplicacion.csv",
+    "SHA256": "9f9a9b02c66e170ac1958384112c592412aa2e3fcbeb7683c8cff7ba7e1eeb38",
+    "Bytes": 2913
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_entidad_estado.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/c5be5dd61af8d55a/rentas_entidad_estado.csv",
+    "SHA256": "c5be5dd61af8d55a36478b8ba47dfca1c3b9c53ee766d875ced29410b54984cf",
+    "Bytes": 1648057
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_esat_estadistica_atm.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/2cc58d181d60aea8/rentas_esat_estadistica_atm.csv",
+    "SHA256": "2cc58d181d60aea85ce5a4cbd61ea65af4982cbe76769ca93e8d3b30fdae7856",
+    "Bytes": 38225598
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_estadistica.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/afeb1de99c802ad1/rentas_estadistica.csv",
+    "SHA256": "afeb1de99c802ad19f6cc231b625f474845b5e00f529c11131568d3b800d4a76",
+    "Bytes": 9281
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_formulario.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/6ff5f9ba7c0b57ac/rentas_formulario.csv",
+    "SHA256": "6ff5f9ba7c0b57ac1dfe1cf9e78b323e6ec9fc72f870d3804bb15ff0942cbf44",
+    "Bytes": 11933
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_preguntas.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/fcbb3091305dbfb9/rentas_preguntas.csv",
+    "SHA256": "fcbb3091305dbfb978fcaa8a31c455f0cf2e92082498f963250c46fdc5d2d8d7",
+    "Bytes": 201938
+  },
+  {
+    "Fuente": "SISMEPRE/rentas_respuestas.csv",
+    "Bronze": "medallion/bronze/SISMEPRE/46009aa5628dffc3/rentas_respuestas.csv",
+    "SHA256": "46009aa5628dffc35e89a8301dd786042e763743794d7c3a956a3d80169a833c",
+    "Bytes": 18909431
+  },
+  {
+    "Fuente": "municipalidades/CategoriasMunicipalidades.csv",
+    "Bronze": "medallion/bronze/municipalidades/125ad97358789ca0/CategoriasMunicipalidades.csv",
+    "SHA256": "125ad97358789ca0117638b3d637942dd8bcf5d962f48366b8fafeb4f4c7b3f5",
+    "Bytes": 42326
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "version": "2026-11-30",
+  "estado": "DATOS_SILVER_GOLD_PUBLICADOS; MEDIDAS_Y_PAGINAS_POWER_BI_PENDIENTES",
+  "reglas": {
+    "periodo": "Integración 2022; personal al 31/03/2022. Serie SIAF histórica solo contexto separado.",
+    "identidad": "UBIGEO texto de seis dígitos como clave integrada; SEC_EJEC conservado para validación. No unir hechos sin agregación previa.",
+    "clasificacion": "Categoría CSV y ClasificacionSIS2022 separadas. No aplicar bloques A–C / D–E como equivalencias sin sustento. Categoría pendiente permanece en universo.",
+    "mediana": "Calcular razón por municipio antes de mediana del grupo. No equivale a razón de totales. Empates no se reparten artificialmente.",
+    "pares": "Tramos de recaudación baja/media/alta por terciles, no tamaño municipal. Empates comparten tramo; si no hay variación no crear tres grupos ficticios.",
+    "brecha": "Brecha solo con n≥10 en ambos grupos; sin respaldo automático ni cambio semántico de grupos. Mostrar medianas y n insuficiente. Comparación general solo como visual separado y rotulado.",
+    "conectividad": "Mantener completa=100 %, parcial<100 %. VFI informado; P13_i=2 permite cero estructural si cantidad vacía/0; P13_i=1 exige cantidad válida. Mismo criterio P14. Denominador>0, proporción 0–100 %.",
+    "faltantes": "Vacío real permanece NULL; cero declarado se conserva. No imputar municipios sin reporte. Los ceros estructurales requieren respuesta padre explícita y válida.",
+    "cobro": "CobroEmisión=100×Actual/Emisión inicial: referencia descriptiva, no eficiencia ajustada. No recortar >100 %; señalarlos para revisar cortes/actualizaciones.",
+    "referencias": "Ejecución≥100 %=alcanza PIM, no prueba de buena gestión. Percentiles describen posición relativa; no son metas oficiales.",
+    "elegibilidad": "Cada indicador tiene su propia bandera. I14 no exige todos los campos de I11/I12/I16. Filtros de capacidad no reducen el universo del denominador de cobertura.",
+    "categoria_historia": "No asignar vigencia anual a la categoría CSV. SISMEPRE clasificación 2022 es atributo distinto cuya semántica requiere respaldo antes de agrupar.",
+    "umbrales": "n mínimo=10 y 100 % son parámetros/reglas explícitas; sí pueden estar en configuración. Conteos, medianas y cortes observados nunca se fijan como constantes.",
+    "fuentes_comparadas": "Las razones SIAF/SISMEPRE son comparaciones entre fuentes; no asumir participaciones contables, causalidad ni igualdad exacta de conceptos."
+  },
+  "indicadores": [
+    {
+      "id": 1,
+      "dashboard": 1,
+      "nombre": "Brecha entre ejecución y cobro de emisión inicial",
+      "formula": "Ejecución − CobroEmisión (pp)",
+      "n_elegible_validacion": 469,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 2,
+      "dashboard": 1,
+      "nombre": "Presupuesto frente a emisión inicial",
+      "formula": "100 × PIM / Emisión",
+      "n_elegible_validacion": 470,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 3,
+      "dashboard": 2,
+      "nombre": "Recaudación SIAF por contribuyente afecto",
+      "formula": "Caja / Afectos (S/ por afecto)",
+      "n_elegible_validacion": 470,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 4,
+      "dashboard": 2,
+      "nombre": "Presupuesto por contribuyente afecto",
+      "formula": "PIM / Afectos (S/ por afecto)",
+      "n_elegible_validacion": 470,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 5,
+      "dashboard": 3,
+      "nombre": "Diferencia entre SIAF y cobranza SISMEPRE",
+      "formula": "100 × (Caja − Actual − Anterior) / Caja",
+      "n_elegible_validacion": 573,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 6,
+      "dashboard": 3,
+      "nombre": "Cumplimiento de referencias según pago web",
+      "formula": "100 × municipios con Ejecución ≥ 100 y CobroEmisión ≥ mediana / elegibles del grupo web",
+      "n_elegible_validacion": 469,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 7,
+      "dashboard": 3,
+      "nombre": "Cobranza ordinaria corriente relativa a SIAF",
+      "formula": "100 × OrdinariaActual / Caja",
+      "n_elegible_validacion": 573,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 8,
+      "dashboard": 4,
+      "nombre": "Saldo predial respecto a recaudación anual",
+      "formula": "Saldo / Caja (veces)",
+      "n_elegible_validacion": 739,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 9,
+      "dashboard": 4,
+      "nombre": "Cobranza anterior relativa a SIAF",
+      "formula": "100 × Anterior / Caja",
+      "n_elegible_validacion": 573,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 10,
+      "dashboard": 4,
+      "nombre": "Peso de la cobranza coactiva",
+      "formula": "100 × Coactiva / (Actual + Anterior); brecha con/sin área",
+      "n_elegible_validacion": 557,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 11,
+      "dashboard": 5,
+      "nombre": "Brecha de cobro por carga del personal",
+      "formula": "Mediana(CobroEmisión, carga alta) − mediana(carga baja)",
+      "n_elegible_validacion": 423,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 12,
+      "dashboard": 5,
+      "nombre": "Brecha de cobro según conectividad",
+      "formula": "Mediana(CobroEmisión, conectividad 100 %) − mediana(parcial)",
+      "n_elegible_validacion": 470,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 13,
+      "dashboard": 6,
+      "nombre": "Brecha de cobro según sistema de rentas",
+      "formula": "Mediana(CobroEmisión, con sistema) − mediana(sin sistema), por tramo de ejecución",
+      "n_elegible_validacion": 469,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 14,
+      "dashboard": 6,
+      "nombre": "Cobertura utilizable del diagnóstico básico",
+      "formula": "100 × elegibles básicos / universo RENAMU filtrado",
+      "n_elegible_validacion": 469,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 15,
+      "dashboard": 6,
+      "nombre": "Municipios a revisar que solicitan asistencia",
+      "formula": "100 × municipios a revisar con solicitud / municipios a revisar con solicitud informada",
+      "n_elegible_validacion": 469,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    },
+    {
+      "id": 16,
+      "dashboard": 5,
+      "nombre": "Brecha de cobro por peso del personal tributario",
+      "formula": "Mediana(CobroEmisión, peso alto) − mediana(peso bajo)",
+      "n_elegible_validacion": 419,
+      "estado": "Campos y elegibilidad publicados en Gold; medidas de grupo y páginas Power BI pendientes"
+    }
+  ],
+  "cortes": {
+    "RECAUDACION": {
+      "aplicacion": 2023,
+      "periodo": 1,
+      "formularios": [
+        "7"
+      ]
+    },
+    "EMISION": {
+      "aplicacion": 2023,
+      "periodo": 1,
+      "formularios": [
+        "6"
+      ]
+    },
+    "SALDOS": {
+      "aplicacion": 2024,
+      "periodo": 2,
+      "formularios": [
+        "8"
+      ]
+    }
+  },
+  "universo": 1874,
+  "observaciones": {
+    "personal_tributario_mayor_total": 14,
+    "cobro_emision_mayor_100": 35
+  },
+  "publicacion_datos": {
+    "run": "2026-11-30",
+    "registro": "medallion/ultima_extension_predial.json",
+    "verificacion": "calidad/predial/PruebasPredial.json"
+  }
+}

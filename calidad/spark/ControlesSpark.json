@@ -1,0 +1,1017 @@
+[
+  {
+    "regla": "SIAF_2009_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2009_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2010_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2010_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2011_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2011_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2012_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2012_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2013_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2013_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2014_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2014_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2015_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2015_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2016_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2016_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2017_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2017_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2018_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2018_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2019_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2019_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2020_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2020_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2021_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2021_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2022_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2022_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2023_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2023_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2024_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2024_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2025_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2025_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2026_CLAVES_MONTOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "SIAF_2026_DUPLICADOS",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "UBIGEO_NOMBRES",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_RENAMU2022",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "LETRAS_CATEGORIA",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_DIM_MUNICIPALIDAD",
+    "resultado": "CUMPLE",
+    "detalle": "1894 filas / 1894 claves"
+  },
+  {
+    "regla": "FK_SIAF",
+    "resultado": "CUMPLE",
+    "detalle": "0 huérfanos"
+  },
+  {
+    "regla": "PK_CATALOGO_FORMULARIO",
+    "resultado": "CUMPLE",
+    "detalle": "98 filas / 98 claves"
+  },
+  {
+    "regla": "PK_SIS_CORTE_PERIODO",
+    "resultado": "CUMPLE",
+    "detalle": "42582 filas / 42582 claves"
+  },
+  {
+    "regla": "PK_FACT_SISMEPRE",
+    "resultado": "CUMPLE",
+    "detalle": "22404 filas / 22404 claves"
+  },
+  {
+    "regla": "FK_SISMEPRE",
+    "resultado": "CUMPLE",
+    "detalle": "0 huérfanos"
+  },
+  {
+    "regla": "SILVER_SOLO_PARQUET",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "TODOS_LOS_ANIOS",
+    "resultado": "CUMPLE",
+    "detalle": "18"
+  },
+  {
+    "regla": "RECONCILIACION_2015_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "15230682622.00 = 15230682622.00"
+  },
+  {
+    "regla": "RECONCILIACION_2015_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "23981697082.00 = 23981697082.00"
+  },
+  {
+    "regla": "RECONCILIACION_2015_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "23379799371.92 = 23379799371.92"
+  },
+  {
+    "regla": "RECONCILIACION_2019_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "17176954509.00 = 17176954509.00"
+  },
+  {
+    "regla": "RECONCILIACION_2019_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "30611969755.00 = 30611969755.00"
+  },
+  {
+    "regla": "RECONCILIACION_2019_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "29207075904.64 = 29207075904.64"
+  },
+  {
+    "regla": "RECONCILIACION_2010_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "9138750404.00 = 9138750404.00"
+  },
+  {
+    "regla": "RECONCILIACION_2010_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "20936495766.00 = 20936495766.00"
+  },
+  {
+    "regla": "RECONCILIACION_2010_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "20161720469.81 = 20161720469.81"
+  },
+  {
+    "regla": "RECONCILIACION_2016_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "14269909830.00 = 14269909830.00"
+  },
+  {
+    "regla": "RECONCILIACION_2016_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "26444948923.00 = 26444948923.00"
+  },
+  {
+    "regla": "RECONCILIACION_2016_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "25955945617.82 = 25955945617.82"
+  },
+  {
+    "regla": "RECONCILIACION_2017_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "14553447220.00 = 14553447220.00"
+  },
+  {
+    "regla": "RECONCILIACION_2017_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "29055111952.00 = 29055111952.00"
+  },
+  {
+    "regla": "RECONCILIACION_2017_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "28792315811.73 = 28792315811.73"
+  },
+  {
+    "regla": "RECONCILIACION_2025_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "28435132264.00 = 28435132264.00"
+  },
+  {
+    "regla": "RECONCILIACION_2025_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "43220975328.00 = 43220975328.00"
+  },
+  {
+    "regla": "RECONCILIACION_2025_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "46161337422.01 = 46161337422.01"
+  },
+  {
+    "regla": "RECONCILIACION_2022_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "19281181547.00 = 19281181547.00"
+  },
+  {
+    "regla": "RECONCILIACION_2022_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "46206114337.00 = 46206114337.00"
+  },
+  {
+    "regla": "RECONCILIACION_2022_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "45705723223.25 = 45705723223.25"
+  },
+  {
+    "regla": "RECONCILIACION_2023_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "25117221373.00 = 25117221373.00"
+  },
+  {
+    "regla": "RECONCILIACION_2023_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "40007054554.00 = 40007054554.00"
+  },
+  {
+    "regla": "RECONCILIACION_2023_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "42540041644.62 = 42540041644.62"
+  },
+  {
+    "regla": "RECONCILIACION_2009_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "11999770343.00 = 11999770343.00"
+  },
+  {
+    "regla": "RECONCILIACION_2009_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "20695880588.00 = 20695880588.00"
+  },
+  {
+    "regla": "RECONCILIACION_2009_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "18496566589.82 = 18496566589.82"
+  },
+  {
+    "regla": "RECONCILIACION_2011_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "10793489970.00 = 10793489970.00"
+  },
+  {
+    "regla": "RECONCILIACION_2011_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "21313954962.00 = 21313954962.00"
+  },
+  {
+    "regla": "RECONCILIACION_2011_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "20858379545.35 = 20858379545.35"
+  },
+  {
+    "regla": "RECONCILIACION_2021_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "19612831122.00 = 19612831122.00"
+  },
+  {
+    "regla": "RECONCILIACION_2021_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "41972679368.00 = 41972679368.00"
+  },
+  {
+    "regla": "RECONCILIACION_2021_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "41019387657.48 = 41019387657.48"
+  },
+  {
+    "regla": "RECONCILIACION_2012_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "14826201287.00 = 14826201287.00"
+  },
+  {
+    "regla": "RECONCILIACION_2012_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "27204557897.00 = 27204557897.00"
+  },
+  {
+    "regla": "RECONCILIACION_2012_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "26275624987.76 = 26275624987.76"
+  },
+  {
+    "regla": "RECONCILIACION_2014_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "16352951558.00 = 16352951558.00"
+  },
+  {
+    "regla": "RECONCILIACION_2014_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "27065641744.00 = 27065641744.00"
+  },
+  {
+    "regla": "RECONCILIACION_2014_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "25854964812.36 = 25854964812.36"
+  },
+  {
+    "regla": "RECONCILIACION_2020_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "17975452116.00 = 17975452116.00"
+  },
+  {
+    "regla": "RECONCILIACION_2020_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "34936268874.00 = 34936268874.00"
+  },
+  {
+    "regla": "RECONCILIACION_2020_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "33460037363.39 = 33460037363.39"
+  },
+  {
+    "regla": "RECONCILIACION_2024_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "29706504568.00 = 29706504568.00"
+  },
+  {
+    "regla": "RECONCILIACION_2024_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "42037734415.00 = 42037734415.00"
+  },
+  {
+    "regla": "RECONCILIACION_2024_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "44935373340.16 = 44935373340.16"
+  },
+  {
+    "regla": "RECONCILIACION_2026_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "30394734607.00 = 30394734607.00"
+  },
+  {
+    "regla": "RECONCILIACION_2026_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "51834031425.00 = 51834031425.00"
+  },
+  {
+    "regla": "RECONCILIACION_2026_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "46694584368.16 = 46694584368.16"
+  },
+  {
+    "regla": "RECONCILIACION_2013_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "17559535020.00 = 17559535020.00"
+  },
+  {
+    "regla": "RECONCILIACION_2013_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "28949550688.00 = 28949550688.00"
+  },
+  {
+    "regla": "RECONCILIACION_2013_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "26565006182.23 = 26565006182.23"
+  },
+  {
+    "regla": "RECONCILIACION_2018_PIA",
+    "resultado": "CUMPLE",
+    "detalle": "15386258259.00 = 15386258259.00"
+  },
+  {
+    "regla": "RECONCILIACION_2018_PIM",
+    "resultado": "CUMPLE",
+    "detalle": "33760388338.00 = 33760388338.00"
+  },
+  {
+    "regla": "RECONCILIACION_2018_Recaudado",
+    "resultado": "CUMPLE",
+    "detalle": "32385766518.53 = 32385766518.53"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2019_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1206622934.71"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2019_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "60494093.92"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2019_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "232600862.52"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2019_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "105546790.69"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2025_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "2097989683.82"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2025_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "132287241.22"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2025_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "459193333.41"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2025_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "252490216.29"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2023_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1869434811.65"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2023_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "99806662.65"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2023_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "478027158.04"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2023_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "201921466.75"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2022_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1635330865.22"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2022_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "60870505.61"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2022_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "410465350.36"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2022_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "159341705.47"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2021_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1683743315.29"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2021_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "57355963.10"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2021_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "398628414.39"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2021_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "135762978.61"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2020_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1379829428.11"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2020_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "27466778.34"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2020_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "198901740.52"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2020_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "70786915.28"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2024_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1972270910.20"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2024_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "130961571.87"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2024_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "476289731.39"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2024_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "220747956.18"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2018_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1218021568.94"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2018_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "69627715.66"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2018_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "248337081.14"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2018_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "119403265.90"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2015_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2015_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2015_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2015_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2017_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2017_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2017_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2017_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2016_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2016_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2016_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2016_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2014_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2014_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2014_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2014_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2011_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "24213434.18"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2011_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "9715457.48"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2011_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2011_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2012_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "29371510.42"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2012_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "10801745.36"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2012_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2012_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2026_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "1415730619.65"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2026_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "19609021.10"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2026_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "218493098.75"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2026_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "119573906.25"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2013_ActualOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "37155542.08"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2013_ActualCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "11219219.12"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2013_AnteriorOrdinaria",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactPredialAnual_2013_AnteriorCoactiva",
+    "resultado": "CUMPLE",
+    "detalle": "0.00"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2019_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "383245026.83"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2019_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "138743497.49"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2025_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "768872196.87"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2025_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "214086700.64"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2023_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "2924952588.79"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2023_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "1322161370.37"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2022_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "6522180679.81"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2022_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "1266063254.99"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2021_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "2899347644.20"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2021_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "1101312996.16"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2020_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "415461875.35"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2020_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "165061253.34"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2024_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "613269474.07"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2024_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "228086047.69"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2018_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "1487145144.02"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2018_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "605505234.49"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2015_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "289144350.84"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2015_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "84617637.28"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2017_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "2894490612.39"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2017_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "676029990.73"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2016_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "889408124.25"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2016_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "378053534.95"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2014_SaldoOrdinario",
+    "resultado": "CUMPLE",
+    "detalle": "907029172.20"
+  },
+  {
+    "regla": "RECONCILIACION_SIS_FactSaldosPredial_2014_SaldoCoactivo",
+    "resultado": "CUMPLE",
+    "detalle": "355541936.40"
+  },
+  {
+    "regla": "FK_GOLD_FactRecaudacion",
+    "resultado": "CUMPLE",
+    "detalle": "0 huérfanos"
+  },
+  {
+    "regla": "FK_ANIO_FactRecaudacion",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "PK_GOLD_FactRecaudacion",
+    "resultado": "CUMPLE",
+    "detalle": "3156198 filas / 3156198 claves"
+  },
+  {
+    "regla": "FK_GOLD_FactPresupuesto",
+    "resultado": "CUMPLE",
+    "detalle": "0 huérfanos"
+  },
+  {
+    "regla": "FK_ANIO_FactPresupuesto",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "PK_GOLD_FactPresupuesto",
+    "resultado": "CUMPLE",
+    "detalle": "421897 filas / 421897 claves"
+  },
+  {
+    "regla": "FK_GOLD_FactPredialAnual",
+    "resultado": "CUMPLE",
+    "detalle": "0 huérfanos"
+  },
+  {
+    "regla": "FK_ANIO_FactPredialAnual",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "PK_GOLD_FactPredialAnual",
+    "resultado": "CUMPLE",
+    "detalle": "8763 filas / 8763 claves"
+  },
+  {
+    "regla": "FK_GOLD_FactSaldosPredial",
+    "resultado": "CUMPLE",
+    "detalle": "0 huérfanos"
+  },
+  {
+    "regla": "FK_ANIO_FactSaldosPredial",
+    "resultado": "CUMPLE",
+    "detalle": "0"
+  },
+  {
+    "regla": "PK_GOLD_FactSaldosPredial",
+    "resultado": "CUMPLE",
+    "detalle": "7354 filas / 7354 claves"
+  },
+  {
+    "regla": "GOLD_SOLO_PARQUET",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "CATEGORIAS_PENDIENTES",
+    "resultado": "OBSERVACION",
+    "detalle": "271"
+  }
+]

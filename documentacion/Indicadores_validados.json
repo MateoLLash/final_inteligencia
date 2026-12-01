@@ -1,0 +1,229 @@
+{
+  "estado": "DEFINICIONES_VALIDADAS_IMPLEMENTACION_NUEVA_PENDIENTE",
+  "indicadores": [
+    {
+      "dashboard": "Dashboard 1 Presupuesto y ejecución municipal",
+      "indicador": "1 Presupuesto inicial de ingresos",
+      "contenido": [
+        "Cálculo: Suma de MONTO_PIA del año y municipalidades seleccionados.",
+        "Sustento: SIAF → FactPresupuesto[PIA].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 1 Presupuesto y ejecución municipal",
+      "indicador": "2 Presupuesto modificado de ingresos",
+      "contenido": [
+        "Cálculo: Suma de MONTO_PIM del ejercicio seleccionado.",
+        "Sustento: SIAF → FactPresupuesto[PIM].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 1 Presupuesto y ejecución municipal",
+      "indicador": "3 Ingresos registrados como recaudados",
+      "contenido": [
+        "Cálculo: Suma de MONTO_RECAUDADO.",
+        "Sustento: SIAF → FactRecaudacion[Recaudado].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 1 Presupuesto y ejecución municipal",
+      "indicador": "4 Avance frente al presupuesto modificado",
+      "contenido": [
+        "Cálculo: Recaudado / PIM × 100. Si el denominador es cero o falta, mostrar sin dato.",
+        "Sustento: Medidas de recaudado y PIM.",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 2 Facilidades de pago de tributos y servicios",
+      "indicador": "1 Pago en efectivo en ventanilla",
+      "contenido": [
+        "Cálculo: UBIGEO con VFI_P31=1 y P31_1=1 / UBIGEO con VFI_P31=1 y P31_1 en {0,1} × 100. Mostrar también el conteo afirmativo.",
+        "Campos y periodo: RENAMU 2022: VFI_P31, P31_1 y Ubigeo. Código 1=Sí; 0=No. Diccionario oficial, página 21.",
+        "Validación y lectura: 1,815 de 1,874 entidades: 96,85 %. Cada modalidad se cuenta por separado; pueden coexistir. Nuevos atributos y medidas pendientes de implementar."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 2 Facilidades de pago de tributos y servicios",
+      "indicador": "2 Pago con tarjeta en ventanilla",
+      "contenido": [
+        "Cálculo: UBIGEO con VFI_P31=1 y P31_2=2 / UBIGEO con VFI_P31=1 y P31_2 en {0,2} × 100. Mostrar también el conteo afirmativo.",
+        "Campos y periodo: RENAMU 2022: VFI_P31, P31_2 y Ubigeo. Código 2=Sí; 0=No. Diccionario oficial, página 21.",
+        "Validación y lectura: 144 de 1,874 entidades: 7,68 %. Cada modalidad se cuenta por separado; pueden coexistir. Nuevos atributos y medidas pendientes de implementar."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 2 Facilidades de pago de tributos y servicios",
+      "indicador": "3 Pago por la página web municipal",
+      "contenido": [
+        "Cálculo: UBIGEO con VFI_P31=1 y P31_3=3 / UBIGEO con VFI_P31=1 y P31_3 en {0,3} × 100. Mostrar también el conteo afirmativo.",
+        "Campos y periodo: RENAMU 2022: VFI_P31, P31_3 y Ubigeo. Código 3=Sí; 0=No. Diccionario oficial, página 21.",
+        "Validación y lectura: 51 de 1,874 entidades: 2,72 %. Cada modalidad se cuenta por separado; pueden coexistir. Nuevos atributos y medidas pendientes de implementar."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 2 Facilidades de pago de tributos y servicios",
+      "indicador": "4 Pago mediante instituciones financieras",
+      "contenido": [
+        "Cálculo: UBIGEO con VFI_P31=1 y P31_4=4 / UBIGEO con VFI_P31=1 y P31_4 en {0,4} × 100. Mostrar también el conteo afirmativo.",
+        "Campos y periodo: RENAMU 2022: VFI_P31, P31_4 y Ubigeo. Código 4=Sí; 0=No. Diccionario oficial, página 21.",
+        "Validación y lectura: 407 de 1,874 entidades: 21,72 %. Cada modalidad se cuenta por separado; pueden coexistir. Nuevos atributos y medidas pendientes de implementar."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 3 Recaudación del impuesto predial",
+      "indicador": "1 Predial del ejercicio actual",
+      "contenido": [
+        "Cálculo: MON_RECAUDACTUAL_ORDIN + MON_RECAUDACTUAL_COAC, sumados para el corte elegido.",
+        "Sustento: rentas_esat_estadistica_atm.csv → FactPredialAnual[ActualOrdinaria, ActualCoactiva].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 3 Recaudación del impuesto predial",
+      "indicador": "2 Recuperación de ejercicios anteriores",
+      "contenido": [
+        "Cálculo: MON_RECAUDANTER_ORDI + MON_RECAUDANTER_COAC.",
+        "Sustento: FactPredialAnual[AnteriorOrdinaria, AnteriorCoactiva].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 3 Recaudación del impuesto predial",
+      "indicador": "3 Predial total reportado",
+      "contenido": [
+        "Cálculo: Predial actual + recuperación anterior. No añadir nuevamente componentes que puedan estar incluidos.",
+        "Sustento: Los cuatro campos de FactPredialAnual.",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 3 Recaudación del impuesto predial",
+      "indicador": "4 Participación de recuperación anterior",
+      "contenido": [
+        "Cálculo: Recuperación anterior / predial total reportado × 100.",
+        "Sustento: Medidas anteriores, con el mismo universo y corte.",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 4 Saldos y seguimiento de cobranza",
+      "indicador": "1 Saldo predial ordinario",
+      "contenido": [
+        "Cálculo: Suma de MON_SALDOPREDIAL_ORD en un mismo corte.",
+        "Sustento: rentas_esat_estadistica_atm.csv → FactSaldosPredial[SaldoOrdinario].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 4 Saldos y seguimiento de cobranza",
+      "indicador": "2 Saldo predial coactivo",
+      "contenido": [
+        "Cálculo: Suma de MON_SALDOPREDIAL_COAC.",
+        "Sustento: FactSaldosPredial[SaldoCoactivo].",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 4 Saldos y seguimiento de cobranza",
+      "indicador": "3 Saldo predial total",
+      "contenido": [
+        "Cálculo: Saldo ordinario + saldo coactivo, conservando el mismo corte y verificando componentes excluyentes.",
+        "Sustento: Los dos campos de FactSaldosPredial.",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 4 Saldos y seguimiento de cobranza",
+      "indicador": "4 Participación del saldo coactivo",
+      "contenido": [
+        "Cálculo: Saldo coactivo / saldo predial total × 100.",
+        "Sustento: Medidas anteriores.",
+        "Estado: Calculable con Gold actual; medida base existente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 5 Capacidad tributaria y herramientas",
+      "indicador": "1 Personal exclusivo de administración tributaria",
+      "contenido": [
+        "Cálculo: Suma de P32_2_T para VFI_P32=1 y P32=1, con cantidad válida no negativa y total igual a mujeres más hombres.",
+        "Campos y periodo: RENAMU: VFI_P32, P32, P32_2_T, P32_2_M y P32_2_H. Diccionario, p. 21.",
+        "Validación y lectura: Se verificaron 10.020 personas y 1.184 entidades que declaran personal exclusivo. Las entidades sin personal no se confunden con no respuesta. Nueva medida pendiente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 5 Capacidad tributaria y herramientas",
+      "indicador": "2 Municipalidades con sistema de rentas",
+      "contenido": [
+        "Cálculo: UBIGEO con P17_7=7 / UBIGEO con VFI_P17=1 y P17_7 en {0,7} × 100.",
+        "Campos y periodo: RENAMU 2022: VFI_P17 y P17_7. Código 7=Sí; 0=No. Diccionario, p. 5.",
+        "Validación y lectura: 849 de 1.874: 45,30 %. No implica que sea software propio. Nueva medida pendiente."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 5 Capacidad tributaria y herramientas",
+      "indicador": "3 Municipalidades que declaran SRTM",
+      "contenido": [
+        "Cálculo: UBIGEO con P16_5=5 / UBIGEO con VFI_P16=1 y P16_5 en {0,5} × 100.",
+        "Campos y periodo: RENAMU 2022: VFI_P16 y P16_5. Código 5=Sí; 0=No. Diccionario, p. 5.",
+        "Validación y lectura: 256 de 1.874: 13,66 %. No sumar esta cifra al sistema de rentas: las características pueden coexistir."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 5 Capacidad tributaria y herramientas",
+      "indicador": "4 Municipalidades con sistema de catastro",
+      "contenido": [
+        "Cálculo: UBIGEO con P17_8=8 / UBIGEO con VFI_P17=1 y P17_8 en {0,8} × 100.",
+        "Campos y periodo: RENAMU 2022: VFI_P17 y P17_8. Código 8=Sí; 0=No. Diccionario, p. 5.",
+        "Validación y lectura: 255 de 1.874: 13,61 %. Tener área de catastro y tener sistema informático son atributos diferentes."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 6 Gestión y resultados para el seguimiento",
+      "indicador": "1 Predial por trabajador exclusivo observado",
+      "contenido": [
+        "Cálculo: Suma de predial actual y anterior de los UBIGEO comparables / suma de P32_2_T de esos mismos UBIGEO con personal mayor que cero.",
+        "Campos y periodo: FactPredialAnual 2022 + RENAMU P32_2_T válido. Clave: UBIGEO.",
+        "Validación y lectura: Universo: 505 entidades. Razón: S/ 256.348,91 por trabajador observado. Es una razón con una plantilla puntual, no productividad anual ajustada."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 6 Gestión y resultados para el seguimiento",
+      "indicador": "2 Predial promedio según sistema de rentas",
+      "contenido": [
+        "Cálculo: Para cada grupo: predial anual 2022 / número de UBIGEO del grupo con reporte financiero y atributo válido. Presentar ambos promedios y tamaños.",
+        "Campos y periodo: FactPredialAnual 2022 + RENAMU VFI_P17 y P17_7.",
+        "Validación y lectura: Sí: 423 entidades, promedio S/ 4.816.647,63. No: 152, S/ 1.503.726,85. Comparar dentro de categorías cuando haya casos suficientes."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 6 Gestión y resultados para el seguimiento",
+      "indicador": "3 Saldo coactivo en entidades sin área declarada",
+      "contenido": [
+        "Cálculo: SaldoCoactivo 2022 de UBIGEO con P33A=3 / SaldoCoactivo 2022 de UBIGEO con VFI_P33=1 y P33A en {1,2,3} × 100.",
+        "Campos y periodo: FactSaldosPredial 2022 + RENAMU VFI_P33 y P33A. Códigos 1 y 2=Tiene; 3=No tiene. Diccionario, p. 21.",
+        "Validación y lectura: Universo: 740 entidades. Importe en grupo sin área: S/ 7.424.298,54; participación 0,59 %. No demuestra incumplimiento ni ausencia total de acciones de cobranza."
+      ]
+    },
+    {
+      "dashboard": "Dashboard 6 Gestión y resultados para el seguimiento",
+      "indicador": "4 Cobertura del cruce RENAMU y SISMEPRE",
+      "contenido": [
+        "Cálculo: UBIGEO presentes en RENAMU 2022 y recaudación predial SISMEPRE 2022 / UBIGEO RENAMU × 100.",
+        "Campos y periodo: RENAMU Ubigeo y FactPredialAnual[Ano, UBIGEO]. El cálculo ya no exige presencia en SIAF.",
+        "Validación y lectura: 575 de 1.874 entidades: 30,68 %. Cobertura de los cortes Gold seleccionados; no representa ausencia de todo reporte original. Nuevas medidas pendientes de implementar."
+      ]
+    }
+  ],
+  "distribucionFuentes": {
+    "dashboard1": "SIAF",
+    "dashboard2": "RENAMU",
+    "dashboard3": "SISMEPRE",
+    "dashboard4": "SISMEPRE",
+    "dashboard5": "RENAMU",
+    "dashboard6": "RENAMU y SISMEPRE"
+  }
+}

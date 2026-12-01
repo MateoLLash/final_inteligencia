@@ -1,0 +1,331 @@
+{
+  "estado": "CAMPOS_Y_COBERTURA_VERIFICADOS_NO_PUBLICADOS_EN_MODELO",
+  "diccionario": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2022/Diccionario.pdf",
+  "paginasPDF": [
+    5,
+    21
+  ],
+  "renamu": {
+    "filas": 1874,
+    "codigos": {
+      "P16_5": {
+        "validos": 1874,
+        "si": 256,
+        "no": 1618
+      },
+      "P17_7": {
+        "validos": 1874,
+        "si": 849,
+        "no": 1025
+      },
+      "P17_8": {
+        "validos": 1874,
+        "si": 255,
+        "no": 1619
+      },
+      "P31_3": {
+        "validos": 1874,
+        "si": 51,
+        "no": 1823
+      },
+      "P31_1": {
+        "validos": 1874,
+        "si": 1815,
+        "no": 59
+      },
+      "P31_2": {
+        "validos": 1874,
+        "si": 144,
+        "no": 1730
+      },
+      "P31_4": {
+        "validos": 1874,
+        "si": 407,
+        "no": 1467
+      }
+    },
+    "personal2021": 9753,
+    "personalMarzo2022": 10020,
+    "entidadesConPersonal": 1184,
+    "inconsistenciasPersonal": []
+  },
+  "sismepre": {
+    "2022": {
+      "personal": {
+        "filas": 408,
+        "entidades": 406,
+        "entidadesValidas": 405,
+        "conflictos": {
+          "300440": [
+            "52",
+            "56"
+          ]
+        },
+        "distribucion": {
+          "totalPersonal": 7945,
+          "ceros": 6
+        }
+      },
+      "herramienta": {
+        "filas": 2448,
+        "entidades": 406,
+        "entidadesValidas": 405,
+        "conflictos": {
+          "300440": [
+            "48",
+            "50"
+          ]
+        },
+        "distribucion": {
+          "50": 220,
+          "49": 67,
+          "47": 35,
+          "51": 3,
+          "48": 57,
+          "46": 23
+        }
+      },
+      "preguntas": [
+        {
+          "PREGUNTA_ID": "11",
+          "PREGUNTA_PADRE_ID": "1",
+          "DESCRIPCION": "3. Número total de personas que laboran y/o prestan servicios en exclusividad para la Administración Tributaria Municipal:<br><small>(Incluir todas las modalidades de contratación.)</small>"
+        },
+        {
+          "PREGUNTA_ID": "45",
+          "PREGUNTA_PADRE_ID": "0",
+          "DESCRIPCION": "27. La municipalidad lleva el control de la determinación del Impuesto Predial mediante:<br><small>(Seleccionar sólo una alternativa)</small>"
+        },
+        {
+          "PREGUNTA_ID": "46",
+          "PREGUNTA_PADRE_ID": "45",
+          "DESCRIPCION": "27.1.  No tiene sistema informático.  (Sólo guarda la información de forma física.  Por ejemplo: En archivadores)"
+        },
+        {
+          "PREGUNTA_ID": "47",
+          "PREGUNTA_PADRE_ID": "45",
+          "DESCRIPCION": "27.2. Una base de datos en Excel"
+        },
+        {
+          "PREGUNTA_ID": "48",
+          "PREGUNTA_PADRE_ID": "45",
+          "DESCRIPCION": "27.3. Un sistema informático desarrollado por la misma municipalidad"
+        },
+        {
+          "PREGUNTA_ID": "49",
+          "PREGUNTA_PADRE_ID": "45",
+          "DESCRIPCION": "27.4. El Sistema de Recaudación Tributaria Municipal (SRTM) que el MEF brinda a las municipalidades"
+        },
+        {
+          "PREGUNTA_ID": "50",
+          "PREGUNTA_PADRE_ID": "45",
+          "DESCRIPCION": "27.5. Un sistema informático desarrollado por terceros"
+        },
+        {
+          "PREGUNTA_ID": "51",
+          "PREGUNTA_PADRE_ID": "45",
+          "DESCRIPCION": "27.6. Otra forma diferente de las anteriores"
+        }
+      ]
+    },
+    "2025": {
+      "personal": {
+        "filas": 765,
+        "entidades": 765,
+        "entidadesValidas": 765,
+        "conflictos": {},
+        "distribucion": {
+          "totalPersonal": 12964,
+          "ceros": 17
+        }
+      },
+      "herramienta": {
+        "filas": 4590,
+        "entidades": 765,
+        "entidadesValidas": 765,
+        "conflictos": {},
+        "distribucion": {
+          "70": 405,
+          "67": 68,
+          "69": 153,
+          "68": 60,
+          "66": 68,
+          "71": 11
+        }
+      },
+      "preguntas": [
+        {
+          "PREGUNTA_ID": "65",
+          "PREGUNTA_PADRE_ID": "0",
+          "DESCRIPCION": "26. La municipalidad lleva el control de la determinación del impuesto predial mediante:<br><small>(Seleccionar sólo una alternativa)</small>"
+        },
+        {
+          "PREGUNTA_ID": "66",
+          "PREGUNTA_PADRE_ID": "65",
+          "DESCRIPCION": "26.a.  No tiene sistema informático.  (Sólo guarda la información de forma física.  Por ejemplo: En archivadores)"
+        },
+        {
+          "PREGUNTA_ID": "67",
+          "PREGUNTA_PADRE_ID": "65",
+          "DESCRIPCION": "26.b. Una base de datos en Excel"
+        },
+        {
+          "PREGUNTA_ID": "68",
+          "PREGUNTA_PADRE_ID": "65",
+          "DESCRIPCION": "26.c. Un sistema informático desarrollado por la misma municipalidad"
+        },
+        {
+          "PREGUNTA_ID": "69",
+          "PREGUNTA_PADRE_ID": "65",
+          "DESCRIPCION": "26.d. El Sistema de Recaudación Tributaria Municipal (SRTM) que el MEF brinda a las municipalidades"
+        },
+        {
+          "PREGUNTA_ID": "70",
+          "PREGUNTA_PADRE_ID": "65",
+          "DESCRIPCION": "26.e. Un sistema informático desarrollado por terceros"
+        },
+        {
+          "PREGUNTA_ID": "71",
+          "PREGUNTA_PADRE_ID": "65",
+          "DESCRIPCION": "26.f. Otra forma diferente de las anteriores"
+        },
+        {
+          "PREGUNTA_ID": "11",
+          "PREGUNTA_PADRE_ID": "1",
+          "DESCRIPCION": "3. Número total de personas que laboran y/o prestan servicios en exclusividad para la Administración Tributaria Municipal al cierre de junio del 2025:<br><small>(Incluir todas las modalidades de contratación.)</small>"
+        }
+      ]
+    }
+  },
+  "cruces2022": {
+    "universoRENAMU": 1874,
+    "RENAMU_con_predial2022": 575,
+    "RENAMU_SIAF_SIS2022": 575,
+    "predialConPersonalPositivo": 505,
+    "predialPorPersonalSnapshotMarzo2022": "256348.9078659993174837902400",
+    "grupos": {
+      "P16_5": {
+        "Si": {
+          "municipalidades": 126,
+          "predialTotal": "181377099.00",
+          "predialPromedio": "1439500.785714285714285714286"
+        },
+        "No": {
+          "municipalidades": 449,
+          "predialTotal": "2084631327.66",
+          "predialPromedio": "4642831.464721603563474387528"
+        }
+      },
+      "P17_7": {
+        "Si": {
+          "municipalidades": 423,
+          "predialTotal": "2037441945.83",
+          "predialPromedio": "4816647.626075650118203309693"
+        },
+        "No": {
+          "municipalidades": 152,
+          "predialTotal": "228566480.83",
+          "predialPromedio": "1503726.847565789473684210526"
+        }
+      },
+      "P17_8": {
+        "Si": {
+          "municipalidades": 116,
+          "predialTotal": "1083876343.91",
+          "predialPromedio": "9343761.585431034482758620690"
+        },
+        "No": {
+          "municipalidades": 459,
+          "predialTotal": "1182132082.75",
+          "predialPromedio": "2575451.160675381263616557734"
+        }
+      },
+      "P31_3": {
+        "Si": {
+          "municipalidades": 49,
+          "predialTotal": "1260039966.15",
+          "predialPromedio": "25715101.35"
+        },
+        "No": {
+          "municipalidades": 526,
+          "predialTotal": "1005968460.51",
+          "predialPromedio": "1912487.567509505703422053232"
+        }
+      },
+      "P31_1": {
+        "Si": {
+          "municipalidades": 571,
+          "predialTotal": "2265802890.92",
+          "predialPromedio": "3968131.157478108581436077058"
+        },
+        "No": {
+          "municipalidades": 4,
+          "predialTotal": "205535.74",
+          "predialPromedio": "51383.935"
+        }
+      },
+      "P31_2": {
+        "Si": {
+          "municipalidades": 103,
+          "predialTotal": "1715652145.70",
+          "predialPromedio": "16656816.94854368932038834951"
+        },
+        "No": {
+          "municipalidades": 472,
+          "predialTotal": "550356280.96",
+          "predialPromedio": "1166009.069830508474576271186"
+        }
+      },
+      "P31_4": {
+        "Si": {
+          "municipalidades": 211,
+          "predialTotal": "1814631008.84",
+          "predialPromedio": "8600146.961327014218009478673"
+        },
+        "No": {
+          "municipalidades": 364,
+          "predialTotal": "451377417.82",
+          "predialPromedio": "1240047.851153846153846153846"
+        }
+      }
+    },
+    "sinPersonalConPredialPositivo": 66,
+    "saldoCoactivoConRespuestaArea": 740,
+    "saldoCoactivoSinAreaDeclarada": 429,
+    "importeCoactivoSinArea": "7424298.54",
+    "porcentajeCoactivoSinArea": "0.5864081838516544592699016011",
+    "RENAMU_SIS2022": 575
+  },
+  "diccionarioSHA256": "b4d84591687994c32aa82aa08973943700ad11877fd748db0ce03066eb507339",
+  "sistemasContradiccionNoTieneVsAfirmativo": 0,
+  "fechaReferenciaValidacion": "2026-11-18",
+  "documentoIndicadores": "documentacion/Indicadores_municipales_validados.docx",
+  "documentoPaginasRevisadas": 11,
+  "indicadoresPrincipales": 24,
+  "modalidadesPago2022": {
+    "P31_1": {
+      "validos": 1874,
+      "si": 1815,
+      "no": 59,
+      "porcentaje": 96.85
+    },
+    "P31_2": {
+      "validos": 1874,
+      "si": 144,
+      "no": 1730,
+      "porcentaje": 7.68
+    },
+    "P31_3": {
+      "validos": 1874,
+      "si": 51,
+      "no": 1823,
+      "porcentaje": 2.72
+    },
+    "P31_4": {
+      "validos": 1874,
+      "si": 407,
+      "no": 1467,
+      "porcentaje": 21.72
+    }
+  }
+}
