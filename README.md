@@ -15,7 +15,7 @@ Instrucciones y solución de errores: [Compartir y configurar](documentacion/COM
 
 Repositorio: [MateoLLash/final_inteligencia](https://github.com/MateoLLash/final_inteligencia).
 La [entrega del proyecto](https://github.com/MateoLLash/final_inteligencia/releases/tag/entrega-2026-12-01) incluye el paquete verificado de los 29 originales de Bronze.
-El repositorio es privado: el propietario debe invitar a sus compañeros para que puedan descargarlo con sus cuentas de GitHub.
+El repositorio está configurado como público: tus compañeros pueden descargarlo mediante su enlace.
 
 ## Informe vigente
 
