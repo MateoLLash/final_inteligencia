@@ -21,7 +21,7 @@ El repositorio está configurado como público: tus compañeros pueden descargar
 
 Las páginas **1–2 permiten seleccionar 2017–2026**, con información predial compatible de SIAF y SISMEPRE. Las páginas **3–6 permiten seleccionar 2022–2026**, incorporando el RENAMU del ejercicio elegido. El SIAF general 2009–2026 se conserva, pero no todos sus años tienen componentes SISMEPRE para estos indicadores.
 
-El modelo contiene **19 tablas visibles de Gold**, cinco auxiliares ocultas y **91 medidas** dentro de `FactPredialIntegrado`. Las tablas terminadas en `2022` conservan la instantánea original. Consulta [la guía](powerbi/Predial2022/GUIA.md), [la ampliación multianual](documentacion/Ampliacion_multianual.md) y [la validación](powerbi/Predial2022/EstadoValidacion.json).
+El modelo contiene **19 tablas visibles de Gold**, seis auxiliares ocultas y **104 medidas** dentro de `FactPredialIntegrado`. Las tablas terminadas en `2022` conservan la instantánea original. Consulta [la guía](powerbi/Predial2022/GUIA.md), [la ampliación multianual](documentacion/Ampliacion_multianual.md) y [la validación](powerbi/Predial2022/EstadoValidacion.json).
 
 **2026 es parcial:** caja hasta junio, PIM reportado hasta noviembre y sin saldos SISMEPRE 2026 para I08. En 2017 I01 no tiene recaudación SISMEPRE compatible, aunque I02–I04 sí tienen componentes. El pie del informe informa los cortes.
 

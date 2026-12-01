@@ -185,7 +185,8 @@
               },
               "queryRef": "ViaCobro.Via",
               "nativeQueryRef": "Via",
-              "active": true
+              "active": true,
+              "displayName": "Via"
             }
           ]
         },
@@ -203,7 +204,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Cobranza por vía millones",
-              "nativeQueryRef": "Cobranza por vía millones"
+              "nativeQueryRef": "Cobranza por vía millones",
+              "displayName": "Cobranza por vía millones"
             }
           ]
         }

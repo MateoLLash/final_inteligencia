@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I10 · brecha con/sin área'"
+                  "Value": "'I10 · con área menos sin área'"
                 }
               }
             },

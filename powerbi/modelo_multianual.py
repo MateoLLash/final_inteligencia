@@ -41,6 +41,8 @@ RETURN IF(A=2026, "2026 PARCIAL · Caja SIAF/SIS hasta mes " & FORMAT(MC,"0") & 
 IF(A=2025,"2025 · Caja anual; SIS mezcla insoluto+reajuste e insoluto. Comparar según definición reportada.",
 IF(A=2017,"2017 · Hay emisión y afectos SISMEPRE; no hay recaudación SIS compatible para I01. Sin RENAMU imputado.",
 IF(A<2022, FORMAT(A,"0") & " · SIAF + SISMEPRE; sin capacidades RENAMU imputadas. Categoría CSV de referencia.",FORMAT(A,"0") & " · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03."))))''','@','Periodo y cortes')
+    from lectura_exposicion import agregar_medidas
+    agregar_medidas(b, tables)
     for m in b['MEASURES']:
         if m['name']!='Año seleccionado':
             # El filtro directo del hecho conserva el ejercicio aun dentro de ALLSELECTED.

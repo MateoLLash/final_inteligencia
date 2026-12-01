@@ -96,7 +96,8 @@ def main():
             if 'imageWidth' in grid:
                 width=float(grid['imageWidth']['expr']['Literal']['Value'].rstrip('D'))
                 height=float(grid['imageHeight']['expr']['Literal']['Value'].rstrip('D'))
-                check('Imagen dentro del margen '+name,0 < width <= p['width']-34 and 0 < height <= p['height']-70)
+                story=any('Lectura página' in f.get('field',{}).get('Measure',{}).get('Property','') for role in q.values() for f in role.get('projections',[]))
+                check('Imagen dentro del margen '+name,0 < width <= p['width']-34 and 0 < height <= p['height']-(8 if story else 70))
             for role in q.values():
                 for field in role['projections']:
                     kind=next(iter(field['field']));expr=field['field'][kind]

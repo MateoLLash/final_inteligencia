@@ -185,7 +185,8 @@
               },
               "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO",
-              "active": true
+              "active": true,
+              "displayName": "UBIGEO"
             }
           ]
         },
@@ -203,8 +204,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Categoria",
-              "nativeQueryRef": "Categoría",
-              "active": true
+              "nativeQueryRef": "Categoria",
+              "active": true,
+              "displayName": "Categoría"
             }
           ]
         },
@@ -222,7 +224,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Punto afectos",
-              "nativeQueryRef": "Contribuyentes afectos"
+              "nativeQueryRef": "Punto afectos",
+              "displayName": "Contribuyentes afectos"
             }
           ]
         },
@@ -240,7 +243,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Punto caja",
-              "nativeQueryRef": "Recaudado (S/ M)"
+              "nativeQueryRef": "Punto caja",
+              "displayName": "Recaudado (S/ M)"
             }
           ]
         },
@@ -259,7 +263,8 @@
               },
               "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Distrito",
-              "active": true
+              "active": true,
+              "displayName": "Distrito"
             },
             {
               "field": {
@@ -273,7 +278,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I03 Recaudado por afecto",
-              "nativeQueryRef": "I03 · recaudado por afecto"
+              "nativeQueryRef": "I03 Recaudado por afecto",
+              "displayName": "I03 · recaudado por afecto"
             }
           ]
         }

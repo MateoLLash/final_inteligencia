@@ -184,8 +184,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.GrupoArea",
-              "nativeQueryRef": "Área coactiva",
-              "active": true
+              "nativeQueryRef": "GrupoArea",
+              "active": true,
+              "displayName": "Área coactiva"
             }
           ]
         },
@@ -203,7 +204,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Mediana peso coactivo",
-              "nativeQueryRef": "Mediana peso coactivo"
+              "nativeQueryRef": "Mediana peso coactivo",
+              "displayName": "Mediana peso coactivo"
             }
           ]
         },
@@ -221,7 +223,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.n indicador 10",
-              "nativeQueryRef": "n indicador 10"
+              "nativeQueryRef": "n indicador 10",
+              "displayName": "n indicador 10"
             }
           ]
         }

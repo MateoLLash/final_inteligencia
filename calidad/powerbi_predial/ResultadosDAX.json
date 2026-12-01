@@ -91,7 +91,20 @@
                     "Año seleccionado":  2022,
                     "Hay datos de cartera":  1,
                     "Cobertura I01 e I02":  "n I01: 469 · I02: 470",
-                    "Nota de periodo":  "2022 · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03."
+                    "Nota de periodo":  "2022 · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03.",
+                    "Cobertura visible 03":  "470 / 1,874",
+                    "Cobertura visible 06":  "469 / 1,874",
+                    "Cobertura visible 08":  "739 / 1,874",
+                    "Cobertura visible 11":  "423 / 1,874",
+                    "Saldo disponible tarjeta":  "1.02 veces",
+                    "Municipios por nivel 06":  0,
+                    "Municipios por nivel 11":  0,
+                    "Lectura página 01 SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u00271100\u0027%20height=\u002796\u0027%20viewBox=\u00270%200%201100%2096\u0027%3E%3Crect%20width=\u00271100\u0027%20height=\u002796\u0027%20rx=\u002710\u0027%20fill=\u0027rgb(232,244,243)\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002716\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002716\u0027%20y=\u002724\u0027%20font-weight=\u0027600\u0027%3EVálidos:%20I01%20469;%20I02%20470%20de%201,874%20del%20ámbito.%20No%20es%20el%20total%20del%20país.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002751\u0027%3EI01%20compara%20ejecución%20y%20cobro%20por%20municipio;%20I02%20divide%20PIM%20entre%20emisión%20inicial.%20Las%20tarjetas%20muestran%20medianas.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002779\u0027%20fill=\u0027rgb(83,103,127)\u0027%3EAl%20cambiar%20el%20año%20cambian%20los%20municipios%20con%20datos%20válidos.%20Una%20variación%20no%20explica%20por%20sí%20sola%20su%20causa.%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Lectura página 02 SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u00271100\u0027%20height=\u002796\u0027%20viewBox=\u00270%200%201100%2096\u0027%3E%3Crect%20width=\u00271100\u0027%20height=\u002796\u0027%20rx=\u002710\u0027%20fill=\u0027rgb(232,244,243)\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002716\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002716\u0027%20y=\u002724\u0027%20font-weight=\u0027600\u0027%3EI03:%20470%20/%201,874%20municipios%20del%20ámbito%20cumplen%20los%20requisitos%20de%20cálculo.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002751\u0027%3EI03%20=%20recaudado%20SIAF%20/%20afectos;%20I04%20=%20PIM%20/%20afectos.%20Se%20presenta%20la%20mediana%20municipal,%20no%20la%20razón%20de%20totales.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002779\u0027%20fill=\u0027rgb(83,103,127)\u0027%3EAl%20cambiar%20el%20año%20cambian%20los%20municipios%20con%20datos%20válidos.%20Una%20variación%20no%20explica%20por%20sí%20sola%20su%20causa.%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Lectura página 03 SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u00271100\u0027%20height=\u002796\u0027%20viewBox=\u00270%200%201100%2096\u0027%3E%3Crect%20width=\u00271100\u0027%20height=\u002796\u0027%20rx=\u002710\u0027%20fill=\u0027rgb(232,244,243)\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002716\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002716\u0027%20y=\u002724\u0027%20font-weight=\u0027600\u0027%3EI06:%20469%20/%201,874%20válidos;%20111%20cumplen%20ambas%20referencias.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002751\u0027%3ECumplir:%20ejecución%20de%20al%20menos%20100%20%25%20y%20cobro%20de%20al%20menos%2047.1%20%25.%20Los%20grupos%20web%20describen%20asociaciones.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002779\u0027%20fill=\u0027rgb(83,103,127)\u0027%3EAl%20cambiar%20el%20año%20cambian%20los%20municipios%20con%20datos%20válidos.%20Una%20variación%20no%20explica%20por%20sí%20sola%20su%20causa.%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Lectura página 04 SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u00271100\u0027%20height=\u002796\u0027%20viewBox=\u00270%200%201100%2096\u0027%3E%3Crect%20width=\u00271100\u0027%20height=\u002796\u0027%20rx=\u002710\u0027%20fill=\u0027rgb(232,244,243)\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002716\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002716\u0027%20y=\u002724\u0027%20font-weight=\u0027600\u0027%3EVálidos:%20I08%20739;%20I09%20573;%20I10%20557.%20Cada%20indicador%20tiene%20su%20propia%20cobertura.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002751\u0027%3EI08%20indica%20cuántas%20veces%20el%20saldo%20equivale%20a%20la%20caja;%20I09%20recupera%20deuda%20anterior;%20I10%20compara%20peso%20coactivo.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002779\u0027%20fill=\u0027rgb(83,103,127)\u0027%3EAl%20cambiar%20el%20año%20cambian%20los%20municipios%20con%20datos%20válidos.%20Una%20variación%20no%20explica%20por%20sí%20sola%20su%20causa.%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Lectura página 05 SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u00271100\u0027%20height=\u002796\u0027%20viewBox=\u00270%200%201100%2096\u0027%3E%3Crect%20width=\u00271100\u0027%20height=\u002796\u0027%20rx=\u002710\u0027%20fill=\u0027rgb(232,244,243)\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002716\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002716\u0027%20y=\u002724\u0027%20font-weight=\u0027600\u0027%3EVálidos:%20carga%20I11%20423;%20conectividad%20I12%20470;%20peso%20del%20personal%20I16%20419.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002751\u0027%3EBrecha%20=%20mediana%20del%20primer%20grupo%20menos%20la%20del%20segundo,%20en%20puntos%20porcentuales.%20Negativa:%20el%20primer%20grupo%20cobra%20menos.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002779\u0027%20fill=\u0027rgb(83,103,127)\u0027%3EAl%20cambiar%20el%20año%20cambian%20los%20municipios%20con%20datos%20válidos.%20Una%20variación%20no%20explica%20por%20sí%20sola%20su%20causa.%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Lectura página 06 SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u00271100\u0027%20height=\u002796\u0027%20viewBox=\u00270%200%201100%2096\u0027%3E%3Crect%20width=\u00271100\u0027%20height=\u002796\u0027%20rx=\u002710\u0027%20fill=\u0027rgb(232,244,243)\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20font-size=\u002716\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u002716\u0027%20y=\u002724\u0027%20font-weight=\u0027600\u0027%3ECobertura%20I14:%20469%20/%201,874.%20Disponibilidad%20de%20datos,%20no%20desempeño.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002751\u0027%3EA%20revisar:%20ejecución%20menor%20a%20100%20%25%20y%20cobro%20bajo%20la%20mediana.%20I15:%20solicitudes%20de%20asistencia%20/%20municipios%20a%20revisar.%3C/text%3E%3Ctext%20x=\u002716\u0027%20y=\u002779\u0027%20fill=\u0027rgb(83,103,127)\u0027%3EAl%20cambiar%20el%20año%20cambian%20los%20municipios%20con%20datos%20válidos.%20Una%20variación%20no%20explica%20por%20sí%20sola%20su%20causa.%3C/text%3E%3C/g%3E%3C/svg%3E"
                 },
     "errores":  [
 
@@ -439,53 +452,8 @@
                       "DimAno":  {
                                      "[Filas]":  18
                                  },
-                      "DimFecha":  {
-                                       "[Filas]":  6574
-                                   },
-                      "DimFuente":  {
-                                        "[Filas]":  4
-                                    },
-                      "DimGenerica":  {
-                                          "[Filas]":  9
-                                      },
-                      "DimGestion2022":  {
-                                             "[Filas]":  1874
-                                         },
                       "DimMunicipalidad":  {
                                                "[Filas]":  1894
-                                           },
-                      "DimRubro":  {
-                                       "[Filas]":  6
-                                   },
-                      "FactPredialAnual":  {
-                                               "[Filas]":  8763
-                                           },
-                      "FactPredialIntegrado2022":  {
-                                                       "[Filas]":  1874
-                                                   },
-                      "FactPresupuesto":  {
-                                              "[Filas]":  421897
-                                          },
-                      "FactRecaudacion":  {
-                                              "[Filas]":  3156198
-                                          },
-                      "FactSaldosPredial":  {
-                                                "[Filas]":  7354
-                                            },
-                      "FactSiafPredial":  {
-                                              "[Filas]":  15662
-                                          },
-                      "FactSiafPredial2022":  {
-                                                  "[Filas]":  1567
-                                              },
-                      "FactSismeprePredial":  {
-                                                  "[Filas]":  7860
-                                              },
-                      "FactSismeprePredial2022":  {
-                                                      "[Filas]":  836
-                                                  },
-                      "ingreso_categoria_anio":  {
-                                                     "[Filas]":  144
-                                                 }
+                                           }
                   }
 }

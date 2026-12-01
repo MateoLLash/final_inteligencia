@@ -1,9 +1,10 @@
 ﻿{
-    "target":  "localhost:51930",
+    "target":  "localhost:57400",
     "newDatabase":  "Predial2022_Validacion_Codex",
     "originalDatabases":  [
-                              "7afaf8b5-d393-41c1-916f-ec0eb69e85ab"
+                              "53440926-0a51-4d98-bac2-be311b49c1bf"
                           ],
     "operation":  "Crear exclusivamente base temporal de validación",
-    "rollback":  "Eliminar exclusivamente Predial2022_Validacion_Codex; ningún objeto de otras bases se modifica."
+    "rollback":  "Eliminar exclusivamente Predial2022_Validacion_Codex; ningún objeto de otras bases se modifica.",
+    "alcance":  "Solo tablas de indicadores, dimensiones y auxiliares; hechos historicos sin cambios no reprocesados."
 }

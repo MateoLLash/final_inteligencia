@@ -1,0 +1,12 @@
+﻿{
+    "schema":  "codex.powerbi.reviewMemory.v1",
+    "reviews":  [
+                    {
+                        "generated":  "2026-12-01T16:33:00",
+                        "path":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+                        "decision":  "No-Go",
+                        "fixCount":  39,
+                        "p0Count":  0
+                    }
+                ]
+}

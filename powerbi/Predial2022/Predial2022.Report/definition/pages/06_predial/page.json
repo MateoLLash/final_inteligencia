@@ -3,7 +3,7 @@
   "name": "06_predial",
   "displayName": "Capacidad y resultados",
   "displayOption": "FitToPage",
-  "height": 900,
+  "height": 1000,
   "width": 1440,
   "objects": {
     "background": [

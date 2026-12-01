@@ -1020,7 +1020,7 @@
           },
           {
             "name": "I06 Cumplimiento según web",
-            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(100 * DIVIDE([n cumple referencias], [n indicador 06]), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(100 * DIVIDE(COALESCE([n cumple referencias],0), [n indicador 06]), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
             "formatString": "0.0\" %\"",
             "displayFolder": "06 Cumplimiento",
             "lineageTag": "01cd5616-8e48-58ab-8d9e-fa36d00f6e9c",
@@ -1439,6 +1439,116 @@
             "displayFolder": "Periodo y cortes",
             "lineageTag": "44879555-dc90-5c95-883f-7a10678baa7b",
             "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobertura visible 03",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(FORMAT(COALESCE([n indicador 03],0),\"#,0\") & \" / \" & FORMAT([Universo municipal],\"#,0\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "01a51c76-cce8-5446-92c9-46fdb786357f",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobertura visible 06",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(FORMAT(COALESCE([n indicador 06],0),\"#,0\") & \" / \" & FORMAT([Universo municipal],\"#,0\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "8112d9d0-00a6-52a4-973f-8b4aadac89a1",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobertura visible 08",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(FORMAT(COALESCE([n indicador 08],0),\"#,0\") & \" / \" & FORMAT([Universo municipal],\"#,0\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "72631e6c-c1c3-5493-9489-67905b6fa3d0",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Cobertura visible 11",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(FORMAT(COALESCE([n indicador 11],0),\"#,0\") & \" / \" & FORMAT([Universo municipal],\"#,0\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "6df72e6d-d30a-5292-8ffd-46747884d3a5",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Saldo disponible tarjeta",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(IF(ISBLANK([I08 Saldo sobre caja]),\"Sin saldo disponible\",FORMAT([I08 Saldo sobre caja],\"0.00\") & \" veces\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "eca64f06-7419-5887-b818-48adcdb24d8d",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Municipios por nivel 06",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR G = SELECTEDVALUE(NivelCobro[Nivel])\nVAR B = FILTER(FactPredialIntegrado, FactPredialIntegrado[Elegible06] = TRUE())\nRETURN COALESCE(COUNTROWS(FILTER(B, SWITCH(G,\n\"1. Menos de 50 %\", FactPredialIntegrado[CobroEmisionInicial] < 50,\n\"2. De 50 a menos de 100 %\", FactPredialIntegrado[CobroEmisionInicial] >= 50 && FactPredialIntegrado[CobroEmisionInicial] < 100,\n\"3. Desde 100 %\", FactPredialIntegrado[CobroEmisionInicial] >= 100, FALSE()))),0), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "#,0",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "77fd8003-64ec-5b2c-8537-b5d60d261145",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Municipios por nivel 11",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR G = SELECTEDVALUE(NivelCobro[Nivel])\nVAR B = FILTER(FactPredialIntegrado, FactPredialIntegrado[Elegible11] = TRUE())\nRETURN COALESCE(COUNTROWS(FILTER(B, SWITCH(G,\n\"1. Menos de 50 %\", FactPredialIntegrado[CobroEmisionInicial] < 50,\n\"2. De 50 a menos de 100 %\", FactPredialIntegrado[CobroEmisionInicial] >= 50 && FactPredialIntegrado[CobroEmisionInicial] < 100,\n\"3. Desde 100 %\", FactPredialIntegrado[CobroEmisionInicial] >= 100, FALSE()))),0), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "#,0",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "cef2f568-bed9-5515-a220-e8498219f492",
+            "description": "Ejercicio seleccionado. Respeta territorio, categoría y cobertura; los faltantes no se imputan."
+          },
+          {
+            "name": "Lectura página 01 SVG",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR A = [Año seleccionado]\nVAR U = FORMAT([Universo municipal],\"#,0\")\nVAR Aviso = IF(A=2026,\"2026 parcial: caja a junio; PIM reportado a noviembre. No comparar como un año completo.\",\nIF(A=2025,\"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa diferencia al comparar años.\",\n\"Al cambiar el año cambian los municipios con datos válidos. Una variación no explica por sí sola su causa.\"))\nVAR L1 = \"Válidos: I01 \" & FORMAT(COALESCE([n indicador 01],0),\"#,0\") & \"; I02 \" & FORMAT(COALESCE([n indicador 02],0),\"#,0\") & \" de \" & U & \" del ámbito. No es el total del país.\"\nVAR L2 = \"I01 compara ejecución y cobro por municipio; I02 divide PIM entre emisión inicial. Las tarjetas muestran medianas.\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='rgb(232,244,243)'/><g font-family='Segoe UI' font-size='16' fill='rgb(32,51,77)'><text x='16' y='24' font-weight='600'>\" & L1 & \"</text><text x='16' y='51'>\" & L2 & \"</text><text x='16' y='79' fill='rgb(83,103,127)'>\" & Aviso & \"</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "87d92cbc-7b17-54ad-8284-e552caf2ab97",
+            "description": "Explica cobertura, fórmula y límites del ejercicio sin atribuir causalidad.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Lectura página 02 SVG",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR A = [Año seleccionado]\nVAR U = FORMAT([Universo municipal],\"#,0\")\nVAR Aviso = IF(A=2026,\"2026 parcial: caja a junio; PIM reportado a noviembre. No comparar como un año completo.\",\nIF(A=2025,\"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa diferencia al comparar años.\",\n\"Al cambiar el año cambian los municipios con datos válidos. Una variación no explica por sí sola su causa.\"))\nVAR L1 = \"I03: \" & [Cobertura visible 03] & \" municipios del ámbito cumplen los requisitos de cálculo.\"\nVAR L2 = \"I03 = recaudado SIAF / afectos; I04 = PIM / afectos. Se presenta la mediana municipal, no la razón de totales.\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='rgb(232,244,243)'/><g font-family='Segoe UI' font-size='16' fill='rgb(32,51,77)'><text x='16' y='24' font-weight='600'>\" & L1 & \"</text><text x='16' y='51'>\" & L2 & \"</text><text x='16' y='79' fill='rgb(83,103,127)'>\" & Aviso & \"</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "fd1792d5-8770-5d90-8978-73a89ad2f1e6",
+            "description": "Explica cobertura, fórmula y límites del ejercicio sin atribuir causalidad.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Lectura página 03 SVG",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR A = [Año seleccionado]\nVAR U = FORMAT([Universo municipal],\"#,0\")\nVAR Aviso = IF(A=2026,\"2026 parcial: caja a junio; PIM reportado a noviembre. No comparar como un año completo.\",\nIF(A=2025,\"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa diferencia al comparar años.\",\n\"Al cambiar el año cambian los municipios con datos válidos. Una variación no explica por sí sola su causa.\"))\nVAR L1 = \"I06: \" & [Cobertura visible 06] & \" válidos; \" & FORMAT(COALESCE([n cumple referencias],0),\"#,0\") & \" cumplen ambas referencias.\"\nVAR L2 = \"Cumplir: ejecución de al menos 100 % y cobro de al menos \" & FORMAT([Umbral cobro para web],\"0.0\") & \" %. Los grupos web describen asociaciones.\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='rgb(232,244,243)'/><g font-family='Segoe UI' font-size='16' fill='rgb(32,51,77)'><text x='16' y='24' font-weight='600'>\" & L1 & \"</text><text x='16' y='51'>\" & L2 & \"</text><text x='16' y='79' fill='rgb(83,103,127)'>\" & Aviso & \"</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "642d9b30-b517-5a60-950c-486fc5ec1b22",
+            "description": "Explica cobertura, fórmula y límites del ejercicio sin atribuir causalidad.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Lectura página 04 SVG",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR A = [Año seleccionado]\nVAR U = FORMAT([Universo municipal],\"#,0\")\nVAR Aviso = IF(A=2026,\"2026 parcial: caja a junio; PIM reportado a noviembre. No comparar como un año completo.\",\nIF(A=2025,\"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa diferencia al comparar años.\",\n\"Al cambiar el año cambian los municipios con datos válidos. Una variación no explica por sí sola su causa.\"))\nVAR L1 = \"Válidos: I08 \" & FORMAT(COALESCE([n indicador 08],0),\"#,0\") & \"; I09 \" & FORMAT(COALESCE([n indicador 09],0),\"#,0\") & \"; I10 \" & FORMAT(COALESCE([n indicador 10],0),\"#,0\") & \". Cada indicador tiene su propia cobertura.\"\nVAR L2 = IF(A=2026,\"Sin saldo reportado para I08 en 2026. I09 e I10 sí usan cobranza disponible; un saldo faltante no vale cero.\",\"I08 indica cuántas veces el saldo equivale a la caja; I09 recupera deuda anterior; I10 compara peso coactivo.\")\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='rgb(232,244,243)'/><g font-family='Segoe UI' font-size='16' fill='rgb(32,51,77)'><text x='16' y='24' font-weight='600'>\" & L1 & \"</text><text x='16' y='51'>\" & L2 & \"</text><text x='16' y='79' fill='rgb(83,103,127)'>\" & Aviso & \"</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "c959391d-b24a-5459-8ee8-f5ea5acef0d6",
+            "description": "Explica cobertura, fórmula y límites del ejercicio sin atribuir causalidad.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Lectura página 05 SVG",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR A = [Año seleccionado]\nVAR U = FORMAT([Universo municipal],\"#,0\")\nVAR Aviso = IF(A=2026,\"2026 parcial: caja a junio; PIM reportado a noviembre. No comparar como un año completo.\",\nIF(A=2025,\"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa diferencia al comparar años.\",\n\"Al cambiar el año cambian los municipios con datos válidos. Una variación no explica por sí sola su causa.\"))\nVAR L1 = \"Válidos: carga I11 \" & FORMAT(COALESCE([n indicador 11],0),\"#,0\") & \"; conectividad I12 \" & FORMAT(COALESCE([n indicador 12],0),\"#,0\") & \"; peso del personal I16 \" & FORMAT(COALESCE([n indicador 16],0),\"#,0\") & \".\"\nVAR L2 = \"Brecha = mediana del primer grupo menos la del segundo, en puntos porcentuales. Negativa: el primer grupo cobra menos.\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='rgb(232,244,243)'/><g font-family='Segoe UI' font-size='16' fill='rgb(32,51,77)'><text x='16' y='24' font-weight='600'>\" & L1 & \"</text><text x='16' y='51'>\" & L2 & \"</text><text x='16' y='79' fill='rgb(83,103,127)'>\" & Aviso & \"</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "810c4016-c0db-5297-8385-ac5e0b9bcf92",
+            "description": "Explica cobertura, fórmula y límites del ejercicio sin atribuir causalidad.",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "Lectura página 06 SVG",
+            "expression": "VAR __Ejercicio = [Año seleccionado] RETURN CALCULATE(VAR A = [Año seleccionado]\nVAR U = FORMAT([Universo municipal],\"#,0\")\nVAR Aviso = IF(A=2026,\"2026 parcial: caja a junio; PIM reportado a noviembre. No comparar como un año completo.\",\nIF(A=2025,\"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa diferencia al comparar años.\",\n\"Al cambiar el año cambian los municipios con datos válidos. Una variación no explica por sí sola su causa.\"))\nVAR L1 = \"Cobertura I14: \" & FORMAT(COALESCE([n básico sin filtro de capacidad],0),\"#,0\") & \" / \" & U & \". Disponibilidad de datos, no desempeño.\"\nVAR L2 = \"A revisar: ejecución menor a 100 % y cobro bajo la mediana. I15: solicitudes de asistencia / municipios a revisar.\"\nVAR S = \"<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='rgb(232,244,243)'/><g font-family='Segoe UI' font-size='16' fill='rgb(32,51,77)'><text x='16' y='24' font-weight='600'>\" & L1 & \"</text><text x='16' y='51'>\" & L2 & \"</text><text x='16' y='79' fill='rgb(83,103,127)'>\" & Aviso & \"</text></g></svg>\"\nRETURN \"data:image/svg+xml;utf8,\" & SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(S,\"%\",\"%25\"),\"#\",\"%23\"),\"&\",\"%26\"),\"<\",\"%3C\"),\">\",\"%3E\"),\" \",\"%20\"), KEEPFILTERS(TREATAS({__Ejercicio}, FactPredialIntegrado[Ano])), KEEPFILTERS(TREATAS({__Ejercicio}, DimGestionMunicipal[Ano])))",
+            "formatString": "@",
+            "displayFolder": "Lectura para exponer",
+            "lineageTag": "cd6409c1-ede3-5b72-a5b6-37c8101c6593",
+            "description": "Explica cobertura, fórmula y límites del ejercicio sin atribuir causalidad.",
+            "dataCategory": "ImageUrl"
           }
         ]
       },
@@ -1567,6 +1677,32 @@
               "type": "m",
               "expression": [
                 "let Datos = #table(type table [Nivel = text], {{\"Todos\"}, {\"Baja\"}, {\"Media\"}, {\"Alta\"}}) in Datos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "NivelCobro",
+        "isHidden": true,
+        "lineageTag": "4f5639f5-52ef-5cdd-92a0-4b6291865dc9",
+        "columns": [
+          {
+            "name": "Nivel",
+            "dataType": "string",
+            "sourceColumn": "Nivel",
+            "summarizeBy": "none",
+            "lineageTag": "c6060639-9a7e-569a-b905-0bae7d922507"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "NivelCobro",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Datos = #table(type table [Nivel = text], {{\"1. Menos de 50 %\"},{\"2. De 50 a menos de 100 %\"},{\"3. Desde 100 %\"}}) in Datos"
               ]
             }
           }
@@ -4109,7 +4245,7 @@
     "annotations": [
       {
         "name": "PBI_QueryOrder",
-        "value": "[\"DimGestionMunicipal\", \"FactPredialIntegrado\", \"GrupoCarga\", \"GrupoPeso\", \"TramoEjecucion\", \"ViaCobro\", \"TramoRecaudacion\", \"DimAno\", \"DimFecha\", \"DimFuente\", \"DimGenerica\", \"DimGestion2022\", \"DimMunicipalidad\", \"DimRubro\", \"FactPredialAnual\", \"FactPredialIntegrado2022\", \"FactPresupuesto\", \"FactRecaudacion\", \"FactSaldosPredial\", \"FactSiafPredial\", \"FactSiafPredial2022\", \"FactSismeprePredial\", \"FactSismeprePredial2022\", \"ingreso_categoria_anio\"]"
+        "value": "[\"DimGestionMunicipal\", \"FactPredialIntegrado\", \"GrupoCarga\", \"GrupoPeso\", \"TramoEjecucion\", \"ViaCobro\", \"TramoRecaudacion\", \"NivelCobro\", \"DimAno\", \"DimFecha\", \"DimFuente\", \"DimGenerica\", \"DimGestion2022\", \"DimMunicipalidad\", \"DimRubro\", \"FactPredialAnual\", \"FactPredialIntegrado2022\", \"FactPresupuesto\", \"FactRecaudacion\", \"FactSaldosPredial\", \"FactSiafPredial\", \"FactSiafPredial2022\", \"FactSismeprePredial\", \"FactSismeprePredial2022\", \"ingreso_categoria_anio\"]"
       }
     ]
   }

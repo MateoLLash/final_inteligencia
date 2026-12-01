@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I11 · brecha por carga'"
+                  "Value": "'I11 · carga alta menos baja'"
                 }
               }
             },

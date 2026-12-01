@@ -1,4 +1,4 @@
-﻿param([string]$Server='localhost:56396')
+﻿param([string]$Server='localhost:56396',[switch]$SoloIndicadores)
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 $out=Join-Path $root 'calidad/powerbi_predial'
@@ -13,7 +13,17 @@ if($srv.Databases.FindByName($id)){throw 'Ya existe la base de validación; revi
 $db=[Microsoft.AnalysisServices.Tabular.JsonSerializer]::DeserializeDatabase((Get-Content (Join-Path $root 'powerbi/Predial2022/Predial2022.SemanticModel/model.bim') -Raw -Encoding UTF8))
 $db.ID=$id
 $db.Name=$id
+if($SoloIndicadores){
+    $core=@('DimGestionMunicipal','FactPredialIntegrado','DimAno','DimMunicipalidad')
+    $remove=@($db.Model.Tables | Where-Object {(-not $_.IsHidden) -and $_.Name -notin $core})
+    $names=@($remove | ForEach-Object {$_.Name})
+    foreach($rel in @($db.Model.Relationships)){
+        if($rel.FromTable.Name -in $names -or $rel.ToTable.Name -in $names){$db.Model.Relationships.Remove($rel)}
+    }
+    foreach($table in $remove){$db.Model.Tables.Remove($table)}
+}
 $plan=[ordered]@{target=$Server;newDatabase=$id;originalDatabases=@($srv.Databases | ForEach-Object {$_.ID});operation='Crear exclusivamente base temporal de validación';rollback='Eliminar exclusivamente Predial2022_Validacion_Codex; ningún objeto de otras bases se modifica.'}
+$plan['alcance']=if($SoloIndicadores){'Solo tablas de indicadores, dimensiones y auxiliares; hechos historicos sin cambios no reprocesados.'}else{'Modelo completo'}
 $plan | ConvertTo-Json -Depth 5 | Set-Content (Join-Path $out 'PlanMotorNativo.json') -Encoding UTF8
 try {
     $srv.Databases.Add($db)

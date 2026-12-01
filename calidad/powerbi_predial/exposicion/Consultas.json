@@ -1,0 +1,113 @@
+﻿{
+    "2022":  {
+                 "tramos":  [
+                                {
+                                    "NivelCobro[Nivel]":  "1. Menos de 50 %",
+                                    "[n06]":  264,
+                                    "[n11]":  242
+                                },
+                                {
+                                    "NivelCobro[Nivel]":  "2. De 50 a menos de 100 %",
+                                    "[n06]":  161,
+                                    "[n11]":  147
+                                },
+                                {
+                                    "NivelCobro[Nivel]":  "3. Desde 100 %",
+                                    "[n06]":  44,
+                                    "[n11]":  34
+                                }
+                            ],
+                 "totales":  {
+                                 "[n06]":  469,
+                                 "[n11]":  423,
+                                 "[saldo]":  "1.02 veces",
+                                 "[cobertura08]":  "739 / 1,874"
+                             },
+                 "grupos":  [
+                                {
+                                    "DimGestionMunicipal[GrupoWeb]":  "Sin pago web",
+                                    "[n]":  420,
+                                    "[porcentaje]":  21.19047619047619
+                                },
+                                {
+                                    "DimGestionMunicipal[GrupoWeb]":  "Con pago web",
+                                    "[n]":  49,
+                                    "[porcentaje]":  44.897959183673471
+                                }
+                            ]
+             },
+    "2023":  {
+                 "tramos":  [
+                                {
+                                    "NivelCobro[Nivel]":  "1. Menos de 50 %",
+                                    "[n06]":  228,
+                                    "[n11]":  195
+                                },
+                                {
+                                    "NivelCobro[Nivel]":  "2. De 50 a menos de 100 %",
+                                    "[n06]":  283,
+                                    "[n11]":  252
+                                },
+                                {
+                                    "NivelCobro[Nivel]":  "3. Desde 100 %",
+                                    "[n06]":  102,
+                                    "[n11]":  86
+                                }
+                            ],
+                 "totales":  {
+                                 "[n06]":  613,
+                                 "[n11]":  533,
+                                 "[saldo]":  "1.01 veces",
+                                 "[cobertura08]":  "645 / 1,891"
+                             },
+                 "grupos":  [
+                                {
+                                    "DimGestionMunicipal[GrupoWeb]":  "Sin pago web",
+                                    "[n]":  564,
+                                    "[porcentaje]":  27.836879432624112
+                                },
+                                {
+                                    "DimGestionMunicipal[GrupoWeb]":  "Con pago web",
+                                    "[n]":  49,
+                                    "[porcentaje]":  59.183673469387756
+                                }
+                            ]
+             },
+    "2026":  {
+                 "tramos":  [
+                                {
+                                    "NivelCobro[Nivel]":  "1. Menos de 50 %",
+                                    "[n06]":  395,
+                                    "[n11]":  363
+                                },
+                                {
+                                    "NivelCobro[Nivel]":  "2. De 50 a menos de 100 %",
+                                    "[n06]":  100,
+                                    "[n11]":  98
+                                },
+                                {
+                                    "NivelCobro[Nivel]":  "3. Desde 100 %",
+                                    "[n06]":  35,
+                                    "[n11]":  25
+                                }
+                            ],
+                 "totales":  {
+                                 "[n06]":  530,
+                                 "[n11]":  486,
+                                 "[saldo]":  "Sin saldo disponible",
+                                 "[cobertura08]":  "0 / 1,892"
+                             },
+                 "grupos":  [
+                                {
+                                    "DimGestionMunicipal[GrupoWeb]":  "Sin pago web",
+                                    "[n]":  478,
+                                    "[porcentaje]":  5.439330543933055
+                                },
+                                {
+                                    "DimGestionMunicipal[GrupoWeb]":  "Con pago web",
+                                    "[n]":  52,
+                                    "[porcentaje]":  0
+                                }
+                            ]
+             }
+}

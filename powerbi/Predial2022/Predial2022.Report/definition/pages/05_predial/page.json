@@ -3,7 +3,7 @@
   "name": "05_predial",
   "displayName": "Capacidad tributaria",
   "displayOption": "FitToPage",
-  "height": 900,
+  "height": 1000,
   "width": 1440,
   "objects": {
     "background": [

@@ -32,7 +32,7 @@ Con Docker Desktop iniciado, sigue `pipelines/spark/LEEME.md` para ejecutar `Eje
 
 ## Sobre los años y las medidas
 
-Las paginas 1-2 permiten elegir 2017-2026; las paginas 3-6, 2022-2026 con RENAMU del ejercicio correspondiente. Las 91 medidas estan dentro de `FactPredialIntegrado` y las 19 tablas de Gold estan visibles. Consulta `powerbi/Predial2022/GUIA.md` para revisar cortes y coberturas.
+Las paginas 1-2 permiten elegir 2017-2026; las paginas 3-6, 2022-2026 con RENAMU del ejercicio correspondiente. Las 104 medidas estan dentro de `FactPredialIntegrado` y las 19 tablas de Gold estan visibles. Consulta `powerbi/Predial2022/GUIA.md` para revisar cortes y coberturas.
 
 Para reconstruir las nuevas ediciones, descarga tambien [RENAMU_2023_2026.zip](https://github.com/MateoLLash/final_inteligencia/releases/download/actualizacion-multianual-2026-12-01/RENAMU_2023_2026.zip) y extraelo en la raiz. Para ver Power BI basta Gold incluido.
 

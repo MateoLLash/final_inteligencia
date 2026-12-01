@@ -1,0 +1,208 @@
+{
+  "estado": "CORRECTO",
+  "comparaciones": 38,
+  "controles": [
+    [
+      2022,
+      "grupo n",
+      0
+    ],
+    [
+      2022,
+      "grupo porcentaje",
+      0
+    ],
+    [
+      2022,
+      "grupo n",
+      1
+    ],
+    [
+      2022,
+      "grupo porcentaje",
+      1
+    ],
+    [
+      2022,
+      "tramo",
+      6,
+      0
+    ],
+    [
+      2022,
+      "tramo",
+      6,
+      1
+    ],
+    [
+      2022,
+      "tramo",
+      6,
+      2
+    ],
+    [
+      2022,
+      "suma de tramos",
+      6
+    ],
+    [
+      2022,
+      "tramo",
+      11,
+      0
+    ],
+    [
+      2022,
+      "tramo",
+      11,
+      1
+    ],
+    [
+      2022,
+      "tramo",
+      11,
+      2
+    ],
+    [
+      2022,
+      "suma de tramos",
+      11
+    ],
+    [
+      2023,
+      "grupo n",
+      0
+    ],
+    [
+      2023,
+      "grupo porcentaje",
+      0
+    ],
+    [
+      2023,
+      "grupo n",
+      1
+    ],
+    [
+      2023,
+      "grupo porcentaje",
+      1
+    ],
+    [
+      2023,
+      "tramo",
+      6,
+      0
+    ],
+    [
+      2023,
+      "tramo",
+      6,
+      1
+    ],
+    [
+      2023,
+      "tramo",
+      6,
+      2
+    ],
+    [
+      2023,
+      "suma de tramos",
+      6
+    ],
+    [
+      2023,
+      "tramo",
+      11,
+      0
+    ],
+    [
+      2023,
+      "tramo",
+      11,
+      1
+    ],
+    [
+      2023,
+      "tramo",
+      11,
+      2
+    ],
+    [
+      2023,
+      "suma de tramos",
+      11
+    ],
+    [
+      2026,
+      "grupo n",
+      0
+    ],
+    [
+      2026,
+      "grupo porcentaje",
+      0
+    ],
+    [
+      2026,
+      "grupo n",
+      1
+    ],
+    [
+      2026,
+      "grupo porcentaje",
+      1
+    ],
+    [
+      2026,
+      "tramo",
+      6,
+      0
+    ],
+    [
+      2026,
+      "tramo",
+      6,
+      1
+    ],
+    [
+      2026,
+      "tramo",
+      6,
+      2
+    ],
+    [
+      2026,
+      "suma de tramos",
+      6
+    ],
+    [
+      2026,
+      "tramo",
+      11,
+      0
+    ],
+    [
+      2026,
+      "tramo",
+      11,
+      1
+    ],
+    [
+      2026,
+      "tramo",
+      11,
+      2
+    ],
+    [
+      2026,
+      "suma de tramos",
+      11
+    ],
+    "Saldo ausente no se convierte en cero",
+    "Cobertura sin saldo indica cero elegibles"
+  ],
+  "cero_web_2026": "0 de 52 cumple: 0 %, con denominador positivo",
+  "integridad": "Distribuciones exhaustivas, sin recortar valores extremos ni cambiar Gold."
+}

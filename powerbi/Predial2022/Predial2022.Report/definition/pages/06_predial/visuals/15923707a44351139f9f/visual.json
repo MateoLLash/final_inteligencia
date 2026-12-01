@@ -184,8 +184,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Categoria",
-              "nativeQueryRef": "Categoría",
-              "active": true
+              "nativeQueryRef": "Categoria",
+              "active": true,
+              "displayName": "Categoría"
             }
           ]
         },
@@ -204,7 +205,8 @@
               },
               "queryRef": "DimGestionMunicipal.GrupoSistema",
               "nativeQueryRef": "GrupoSistema",
-              "active": true
+              "active": true,
+              "displayName": "GrupoSistema"
             }
           ]
         },
@@ -222,7 +224,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Cobro por sistema y tramo",
-              "nativeQueryRef": "Cobro por sistema y tramo"
+              "nativeQueryRef": "Cobro por sistema y tramo",
+              "displayName": "Cobro por sistema y tramo"
             }
           ]
         },
@@ -240,7 +243,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.n sistema por tramo",
-              "nativeQueryRef": "n sistema por tramo"
+              "nativeQueryRef": "n sistema por tramo",
+              "displayName": "n sistema por tramo"
             },
             {
               "field": {
@@ -254,7 +258,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I13 Brecha sistema por tramo",
-              "nativeQueryRef": "I13 Brecha sistema por tramo"
+              "nativeQueryRef": "I13 Brecha sistema por tramo",
+              "displayName": "I13 Brecha sistema por tramo"
             }
           ]
         }

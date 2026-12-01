@@ -1,0 +1,15 @@
+﻿{
+    "schema":  "codex.powerbi.semanticTestFixtures.v1",
+    "generated":  "2026-12-01T16:37:44",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "fixturePath":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\revision_exposicion\\offline-review\\innovation-review\\max-ai-review\\semantic-test-fixtures\\semantic-fixture.csv",
+    "expectationCount":  0,
+    "tableCount":  [
+                       null,
+                       null,
+                       null
+                   ],
+    "expectations":  [
+
+                     ]
+}

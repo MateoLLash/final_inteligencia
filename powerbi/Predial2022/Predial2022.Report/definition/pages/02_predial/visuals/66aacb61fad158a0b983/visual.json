@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Detalle municipal · recaudado y presupuesto por contribuyente'"
+                  "Value": "'Detalle municipal · medianas en soles por contribuyente'"
                 }
               }
             },
@@ -197,7 +197,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.UBIGEO",
-              "nativeQueryRef": "UBIGEO"
+              "nativeQueryRef": "UBIGEO",
+              "displayName": "UBIGEO"
             },
             {
               "field": {
@@ -211,7 +212,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Distrito",
-              "nativeQueryRef": "Municipalidad"
+              "nativeQueryRef": "Distrito",
+              "displayName": "Municipalidad"
             },
             {
               "field": {
@@ -225,7 +227,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Categoria",
-              "nativeQueryRef": "Categoría"
+              "nativeQueryRef": "Categoria",
+              "displayName": "Categoría"
             },
             {
               "field": {
@@ -239,7 +242,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I03 Recaudado por afecto",
-              "nativeQueryRef": "I03 · S/ por afecto"
+              "nativeQueryRef": "I03 Recaudado por afecto",
+              "displayName": "I03 · S/ por afecto"
             },
             {
               "field": {
@@ -253,21 +257,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I04 PIM por afecto",
-              "nativeQueryRef": "I04 · PIM por afecto"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "FactPredialIntegrado"
-                    }
-                  },
-                  "Property": "n indicador 03"
-                }
-              },
-              "queryRef": "FactPredialIntegrado.n indicador 03",
-              "nativeQueryRef": "Municipios válidos"
+              "nativeQueryRef": "I04 PIM por afecto",
+              "displayName": "I04 · PIM por afecto"
             }
           ]
         }
@@ -319,21 +310,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "10D"
                 }
               }
             },
             "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "columnAdjustment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'growToFit'"
+                  "Value": "false"
                 }
               }
             },
@@ -461,13 +445,85 @@
             }
           }
         }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "70D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.UBIGEO"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "180D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.Distrito"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "155D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.Categoria"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "343.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactPredialIntegrado.I03 Recaudado por afecto"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "343.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactPredialIntegrado.I04 PIM por afecto"
+          }
+        }
       ]
     }
   },
   "filterConfig": {
     "filters": [
       {
-        "name": "a7ab567c-3df3-5631-ae2d-e977303abb9d",
+        "name": "efcbc8a3-aab5-5250-a604-f0184d27b7a8",
         "field": {
           "Measure": {
             "Expression": {

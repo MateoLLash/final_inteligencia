@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I05 · conciliación entre fuentes'"
+                  "Value": "'I05 · diferencias para revisar, no errores confirmados'"
                 }
               }
             },
@@ -197,7 +197,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.UBIGEO",
-              "nativeQueryRef": "UBIGEO"
+              "nativeQueryRef": "UBIGEO",
+              "displayName": "UBIGEO"
             },
             {
               "field": {
@@ -211,7 +212,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Distrito",
-              "nativeQueryRef": "Municipalidad"
+              "nativeQueryRef": "Distrito",
+              "displayName": "Municipalidad"
             },
             {
               "field": {
@@ -225,7 +227,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I05 Diferencia relativa entre fuentes",
-              "nativeQueryRef": "Diferencia fuentes (%)"
+              "nativeQueryRef": "I05 Diferencia relativa entre fuentes",
+              "displayName": "Diferencia fuentes (%)"
             },
             {
               "field": {
@@ -239,21 +242,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Recaudado millones",
-              "nativeQueryRef": "SIAF (S/ M)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "FactPredialIntegrado"
-                    }
-                  },
-                  "Property": "Señal de revisión"
-                }
-              },
-              "queryRef": "FactPredialIntegrado.Señal de revisión",
-              "nativeQueryRef": "Señal de revisión"
+              "nativeQueryRef": "Recaudado millones",
+              "displayName": "SIAF (S/ M)"
             }
           ]
         }
@@ -305,21 +295,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "10D"
                 }
               }
             },
             "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "columnAdjustment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'growToFit'"
+                  "Value": "false"
                 }
               }
             },
@@ -447,13 +430,71 @@
             }
           }
         }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "70D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.UBIGEO"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "145D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.Distrito"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "193.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactPredialIntegrado.I05 Diferencia relativa entre fuentes"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "193.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactPredialIntegrado.Recaudado millones"
+          }
+        }
       ]
     }
   },
   "filterConfig": {
     "filters": [
       {
-        "name": "6faf54c1-2546-5058-bf99-8eccada35052",
+        "name": "6de65be6-d6dc-584d-bffa-6508f6ba9655",
         "field": {
           "Measure": {
             "Expression": {

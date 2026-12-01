@@ -184,8 +184,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.GrupoArea",
-              "nativeQueryRef": "Área coactiva",
-              "active": true
+              "nativeQueryRef": "GrupoArea",
+              "active": true,
+              "displayName": "Área coactiva"
             }
           ]
         },
@@ -203,7 +204,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I09 Recuperación anterior por caja",
-              "nativeQueryRef": "I09 Recuperación anterior por caja"
+              "nativeQueryRef": "I09 Recuperación anterior por caja",
+              "displayName": "I09 Recuperación anterior por caja"
             }
           ]
         }

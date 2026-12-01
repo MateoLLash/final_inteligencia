@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Municipalidades · I08'"
+                  "Value": "'I08 · válidos / universo del ámbito'"
                 }
               }
             },
@@ -180,11 +180,11 @@
                       "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "n indicador 08"
+                  "Property": "Cobertura visible 08"
                 }
               },
-              "queryRef": "FactPredialIntegrado.n indicador 08",
-              "nativeQueryRef": "n indicador 08"
+              "queryRef": "FactPredialIntegrado.Cobertura visible 08",
+              "nativeQueryRef": "Cobertura visible 08"
             }
           ]
         }

@@ -329,7 +329,8 @@ def chart(vtype,title,x,y,w,h,query,legend=False):
             'GrupoConectividad':'Conectividad','I03 Recaudado por afecto':'I03 · recaudado por afecto',
             'I04 PIM por afecto':'I04 · PIM por afecto'}
     for fields in query.values():
-        for p in fields:p['nativeQueryRef']=labels.get(p['nativeQueryRef'],p['nativeQueryRef'])
+        for p in fields:
+            p['displayName']=labels.get(p['nativeQueryRef'],p['nativeQueryRef'])
     objects={'categoryAxis':props(fontSize=lit(10),labelColor=color(MUTED)),
              'valueAxis':props(fontSize=lit(10),labelColor=color(MUTED),labelDisplayUnits=lit(1),gridlineColor=color('#E9EFF5')),
              'legend':props(show=lit(legend),position=lit('Top'),fontSize=lit(10)),
@@ -357,7 +358,7 @@ def detail(title,x,y,w,h,measures,columns=None,filter_measure=None):
     fields=columns or [C('Distrito')]
     if not any(p['field']['Column']['Property']=='UBIGEO' for p in fields):fields=[C('UBIGEO')]+fields
     result=visual('tableEx',x,y,w,h,title,{'Values':fields+[M(m) for m in measures]},
-                  {'columnHeaders':props(fontColor=color('#FFFFFF'),backColor=color(NAVY),fontSize=lit(11),autoSizeColumnWidth=lit(True),columnAdjustment=lit('growToFit'),wordWrap=lit(True)),
+                  {'columnHeaders':props(fontColor=color('#FFFFFF'),backColor=color(NAVY),fontSize=lit(10),autoSizeColumnWidth=lit(False),wordWrap=lit(True)),
                    'values':props(fontColorPrimary=color(INK),fontColorSecondary=color(INK),fontSize=lit(11),backColorPrimary=color('#FFFFFF'),backColorSecondary=color('#F0F5F9'),wordWrap=lit(False)),
                    'grid':props(gridVertical=lit(False),gridHorizontal=lit(True),gridHorizontalColor=color('#E1E8F0'),rowPadding=lit(7)),
                    'total':props(totals=lit(False))})
@@ -366,12 +367,21 @@ def detail(title,x,y,w,h,measures,columns=None,filter_measure=None):
            'n indicador 03':'Municipios válidos','Mediana ejecución PIM':'Ejecución PIM (%)',
            'Mediana cobro emisión':'Cobro / emisión (%)','I02 PIM sobre emisión':'PIM / emisión (%)',
            'I05 Diferencia relativa entre fuentes':'Diferencia fuentes (%)','Recaudado millones':'SIAF (S/ M)',
-           'I08 Saldo sobre caja':'Saldo / caja (%)','I09 Recuperación anterior por caja':'Recuperación (%)',
+           'I08 Saldo sobre caja':'Saldo / caja (veces)','I09 Recuperación anterior por caja':'Recuperación (%)',
            'Mediana peso coactivo':'Coactiva (%)','Saldo millones':'Saldo (S/ M)',
            'Distrito':'Municipalidad','Categoria':'Categoría','Municipalidad':'Municipalidad'}
     for p in result['visual']['query']['queryState']['Values']['projections']:
         p.pop('active',None)
-        p['nativeQueryRef']=short.get(p['nativeQueryRef'],p['nativeQueryRef'])
+        p['displayName']=short.get(p['nativeQueryRef'],p['nativeQueryRef'])
+    projections=result['visual']['query']['queryState']['Values']['projections']
+    budget=w-48
+    fixed={'UBIGEO':70,'Distrito':180 if w>800 else 145,'Categoria':155}
+    widths=[]
+    for p in projections:
+        prop=next(iter(p['field'].values()))['Property'];widths.append(fixed.get(prop))
+    remaining=budget-sum(x or 0 for x in widths)
+    share=remaining/max(1,sum(x is None for x in widths))
+    result['visual']['objects']['columnWidth']=[{'properties':{'value':lit(width or share)},'selector':{'metadata':p['queryRef']}} for p,width in zip(projections,widths)]
     valid_measure=filter_measure or measures[0]
     result['filterConfig']={'filters':[{'name':uid(CURRENT['name']+'/'+title+'/validos'),
         'field':M(valid_measure)['field'],'type':'Advanced','filter':{
@@ -426,11 +436,12 @@ def begin(number,title,question,n):
            5:'La carga relaciona contribuyentes y personal.\n\nCada comparación informa su cobertura.',
            6:'Primero revisamos cobertura; luego priorizamos.\n\nLa lista orienta el seguimiento municipal.'}
     text(notes[number],20,718 if extra else 638,190,112 if extra else 155,11,MUTED)
-    label_measure('Nota de periodo',250,844,1140,32,9)
+    label_measure('Nota de periodo',250,960,1140,30,10)
     if number==1:label_measure('Cobertura I01 e I02',1050,65,340,30,10)
 
 
 def build_pages():
+    global CURRENT
     begin(1,'Presupuesto y recaudación','¿Alcanzar el presupuesto coincide con cobrar la emisión inicial?',1)
     for x,m,t,a in [(250,'I01 Brecha ejecución y cobro','I01 · brecha mediana',CORAL),(539,'I02 PIM sobre emisión','I02 · PIM / emisión inicial',BLUE),(828,'PIM millones','PIM predial · reportado',GOLD),(1117,'Recaudado millones','Recaudado SIAF · al corte',TEAL)]:card(m,t,x,112,273,104,a)
     svg('Anillos comparativos SVG','Dos referencias para leer la brecha',250,238,475,268)
@@ -438,25 +449,27 @@ def build_pages():
     chart('clusteredBarChart','I01 · brecha por categoría, en pp',250,526,475,285,{'Category':[C('Categoria')],'Y':[M('I01 Brecha ejecución y cobro')]})
     detail('Del presupuesto a la emisión · detalle municipal',745,526,645,285,['I02 PIM sobre emisión','Mediana ejecución PIM','Mediana cobro emisión'])
     begin(2,'Base tributaria','¿Cuánto se recauda y presupuesta por contribuyente afecto?',3)
-    for x,m,t,a in [(250,'I03 Recaudado por afecto','I03 · recaudado por afecto',TEAL),(539,'I04 PIM por afecto','I04 · PIM por afecto',BLUE),(828,'Afectos reportados','Contribuyentes · reportados',GOLD),(1117,'n indicador 03','Municipalidades · I03',CORAL)]:card(m,t,x,112,273,104,a)
+    for x,m,t,a in [(250,'I03 Recaudado por afecto','I03 · recaudado por afecto',TEAL),(539,'I04 PIM por afecto','I04 · PIM por afecto',BLUE),(828,'Afectos reportados','Contribuyentes · reportados',GOLD),(1117,'Cobertura visible 03','I03 · válidos / universo del ámbito',CORAL)]:card(m,t,x,112,273,104,a)
     chart('scatterChart','Constelación municipal · afectos y recaudación',250,238,650,320,{'Category':[C('UBIGEO')],'Series':[C('Categoria')],'X':[M('Punto afectos')],'Y':[M('Punto caja')],'Tooltips':[C('Distrito'),M('I03 Recaudado por afecto')]},True)
     chart('clusteredColumnChart','Recaudado y PIM por afecto · S/',920,238,470,320,{'Category':[C('Categoria')],'Y':[M('I03 Recaudado por afecto'),M('I04 PIM por afecto')]},True)
-    detail('Detalle municipal · recaudado y presupuesto por contribuyente',250,578,1140,253,['I03 Recaudado por afecto','I04 PIM por afecto','n indicador 03'],[C('Distrito'),C('Categoria')])
+    detail('Detalle municipal · medianas en soles por contribuyente',250,578,1140,253,['I03 Recaudado por afecto','I04 PIM por afecto'],[C('Distrito'),C('Categoria')])
     begin(3,'Eficiencia de cobranza','¿Qué resultados coinciden con los medios de pago disponibles?',6)
-    for x,m,t,a in [(250,'I06 Cumplimiento según web','I06 · cumple ambas referencias',TEAL),(539,'I05 Diferencia relativa entre fuentes','I05 · diferencia entre fuentes',CORAL),(828,'I07 Ordinaria por caja','I07 · ordinaria / caja',BLUE),(1117,'n indicador 06','Municipalidades · I06',GOLD)]:card(m,t,x,112,273,104,a)
-    chart('scatterChart','Mapa de resultados · ejecución y cobro (%)',250,238,650,320,{'Category':[C('UBIGEO')],'Series':[C('GrupoWeb')],'X':[M('Punto ejecución')],'Y':[M('Punto cobro')],'Tooltips':[C('Distrito')]},True)
+    for x,m,t,a in [(250,'I06 Cumplimiento según web','I06 · cumple ambas referencias',TEAL),(539,'I05 Diferencia relativa entre fuentes','I05 · diferencia entre fuentes',CORAL),(828,'I07 Ordinaria por caja','I07 · ordinaria / caja',BLUE),(1117,'Cobertura visible 06','I06 · válidos / universo del ámbito',GOLD)]:card(m,t,x,112,273,104,a)
+    chart('clusteredBarChart','Municipios por cobro / emisión · población válida I06',250,238,650,320,{'Category':[C('Nivel','NivelCobro')],'Y':[M('Municipios por nivel 06')]})
     svg('Comparación web SVG','I06 · dos perfiles de cumplimiento',920,238,470,320)
     chart('clusteredColumnChart','I07 · cobranza ordinaria relativa, por canales',250,578,470,233,{'Category':[C('CanalesPago')],'Y':[M('I07 Ordinaria por caja')],'Tooltips':[M('n indicador 07')]})
-    detail('I05 · conciliación entre fuentes',740,578,650,233,['I05 Diferencia relativa entre fuentes','Recaudado millones','Señal de revisión'])
+    detail('I05 · diferencias para revisar, no errores confirmados',740,578,650,233,['I05 Diferencia relativa entre fuentes','Recaudado millones'])
     begin(4,'Deuda y cobranza coactiva','¿Qué saldo queda frente a la caja al corte y cómo se recupera la deuda?',8)
-    for x,m,t,a in [(250,'I08 Saldo sobre caja','I08 · saldo / caja al corte',CORAL),(539,'I09 Recuperación anterior por caja','I09 · recuperación relativa',TEAL),(828,'I10 Brecha por área','I10 · brecha con/sin área',BLUE),(1117,'n indicador 08','Municipalidades · I08',GOLD)]:card(m,t,x,112,273,104,a)
+    for x,m,t,a in [(250,'Saldo disponible tarjeta','I08 · saldo / caja al corte',CORAL),(539,'I09 Recuperación anterior por caja','I09 · recuperación relativa',TEAL),(828,'I10 Brecha por área','I10 · con área menos sin área',BLUE),(1117,'Cobertura visible 08','I08 · válidos / universo del ámbito',GOLD)]:
+        v=card(m,t,x,112,273,104,a)
+        if m=='Saldo disponible tarjeta':v['visual']['objects']['labels'][0]['properties']['fontSize']=lit(21)
     chart('donutChart','Composición de la cobranza · S/ millones',250,238,375,300,{'Category':[C('Via','ViaCobro')],'Y':[M('Cobranza por vía millones')]},True)
     chart('clusteredColumnChart','I09 · recuperación y tipo de área coactiva',645,238,350,300,{'Category':[C('GrupoArea')],'Y':[M('I09 Recuperación anterior por caja')]})
     chart('clusteredColumnChart','I10 · peso de la cobranza coactiva',1015,238,375,300,{'Category':[C('GrupoArea')],'Y':[M('Mediana peso coactivo')],'Tooltips':[M('n indicador 10')]})
     detail('Cartera municipal · saldos y recuperación según datos disponibles',250,558,1140,253,['I08 Saldo sobre caja','I09 Recuperación anterior por caja','Mediana peso coactivo','Saldo millones'],filter_measure='Hay datos de cartera')
     begin(5,'Capacidad tributaria','¿Cómo varía la cobranza según carga, peso del personal y conectividad?',11)
-    for x,m,t,a in [(250,'I11 Brecha Carga','I11 · brecha por carga',CORAL),(539,'I12 Brecha conectividad','I12 · brecha de conectividad',TEAL),(828,'I16 Brecha PesoPersonal','I16 · brecha por peso',BLUE),(1117,'n indicador 11','Municipalidades · I11',GOLD)]:card(m,t,x,112,273,104,a)
-    chart('scatterChart','Panorama municipal · afectos por trabajador y cobro (%)',250,238,1140,280,{'Category':[C('UBIGEO')],'Series':[C('Categoria')],'X':[M('Punto carga')],'Y':[M('Punto cobro carga')],'Tooltips':[C('Distrito'),M('n indicador 11')]},True)
+    for x,m,t,a in [(250,'I11 Brecha Carga','I11 · carga alta menos baja',CORAL),(539,'I12 Brecha conectividad','I12 · completa menos parcial',TEAL),(828,'I16 Brecha PesoPersonal','I16 · peso alto menos bajo',BLUE),(1117,'Cobertura visible 11','I11 · válidos / universo del ámbito',GOLD)]:card(m,t,x,112,273,104,a)
+    chart('clusteredBarChart','Municipios por cobro / emisión · población válida I11',250,238,1140,280,{'Category':[C('Nivel','NivelCobro')],'Y':[M('Municipios por nivel 11')]})
     svg('Carga comparada SVG','I11 · distancia entre niveles de carga',250,538,369,293)
     svg('Conectividad comparada SVG','I12 · dos perfiles de conectividad',635,538,369,293)
     svg('Peso personal comparado SVG','I16 · brecha por peso del personal',1020,538,370,293)
@@ -466,7 +479,7 @@ def build_pages():
     chart('clusteredColumnChart','I13 · cobro por sistema dentro de cada categoría',590,238,800,300,{'Category':[C('Categoria')],'Series':[C('GrupoSistema')],'Y':[M('Cobro por sistema y tramo')],'Tooltips':[M('n sistema por tramo'),M('I13 Brecha sistema por tramo')]},True)
     slicer('Tramo','Tramo de ejecución para I13',250,558,320,76,table='TramoEjecucion',selected='Por debajo del PIM')
     text('Brechas: al menos 10 por grupo.\nLos grupos con menos respaldo\nse mantienen en los conteos.\n\nEl mosaico indica disponibilidad,\nno desempeño municipal.',250,654,320,157,11,MUTED)
-    priority=detail('Municipalidades a revisar que solicitan asistencia',590,558,800,253,['Mediana ejecución PIM','Mediana cobro emisión','Señal de revisión'],[C('Distrito')])
+    priority=detail('Municipios con señal de revisión y solicitud de asistencia',590,558,800,253,['Mediana ejecución PIM','Mediana cobro emisión'],[C('Distrito')])
     priority['filterConfig']={'filters':[{'name':'solo_priorizados','field':M('Priorizar municipio')['field'],'type':'Advanced',
         'filter':{'Version':2,'From':[{'Name':'m','Entity':'FactPredialIntegrado','Type':0}],
             'Where':[{'Condition':{'Comparison':{'ComparisonKind':0,
@@ -474,10 +487,13 @@ def build_pages():
                 'Right':{'Literal':{'Value':'1L'}}}}}]}}]}
     priority['visual']['query']['sortDefinition']={'sort':[{'field':M('Mediana cobro emisión')['field'],'direction':'Ascending'}]}
     # Cada página usa los mismos filtros comunes y un lienzo 16:10 con espacio de lectura.
+    from lectura_exposicion import agregar_panel
     for page in PAGES:
+        CURRENT=page
+        agregar_panel(globals(),int(page['name'][:2]))
         folder=REPORT/'definition/pages'/page['name']
         page_doc={'$schema':'https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json',
-                  'name':page['name'],'displayName':page['title'],'displayOption':'FitToPage','height':900,'width':1440,
+                  'name':page['name'],'displayName':page['title'],'displayOption':'FitToPage','height':1000,'width':1440,
                   'objects':{'background':props(color=color(BG),transparency=lit(0)),'outspace':props(color=color(BG))}}
         # Una franja de cabecera continua sin imágenes ni recursos remotos.
         header=page['visuals'][0]

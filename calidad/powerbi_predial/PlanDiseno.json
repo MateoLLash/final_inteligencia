@@ -2,10 +2,10 @@
   "estado": "BORRADOR_PBIP_PENDIENTE_VALIDACION_DESKTOP",
   "modelo": "Predial2022",
   "fuente": "Gold Parquet local",
-  "tablas": 24,
-  "medidas": 91,
+  "tablas": 25,
+  "medidas": 104,
   "paginas": 6,
-  "visuales": 139,
+  "visuales": 145,
   "nativos": [
     "card",
     "clusteredBarChart",

@@ -185,7 +185,8 @@
               },
               "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO",
-              "active": true
+              "active": true,
+              "displayName": "UBIGEO"
             }
           ]
         },
@@ -203,8 +204,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Categoria",
-              "nativeQueryRef": "Categoría",
-              "active": true
+              "nativeQueryRef": "Categoria",
+              "active": true,
+              "displayName": "Categoría"
             }
           ]
         },
@@ -222,7 +224,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Punto PIM",
-              "nativeQueryRef": "PIM predial (S/ M)"
+              "nativeQueryRef": "Punto PIM",
+              "displayName": "PIM predial (S/ M)"
             }
           ]
         },
@@ -240,7 +243,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Punto emisión",
-              "nativeQueryRef": "Emisión inicial (S/ M)"
+              "nativeQueryRef": "Punto emisión",
+              "displayName": "Emisión inicial (S/ M)"
             }
           ]
         },
@@ -259,7 +263,8 @@
               },
               "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Distrito",
-              "active": true
+              "active": true,
+              "displayName": "Distrito"
             },
             {
               "field": {
@@ -273,7 +278,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I02 PIM sobre emisión",
-              "nativeQueryRef": "I02 PIM sobre emisión"
+              "nativeQueryRef": "I02 PIM sobre emisión",
+              "displayName": "I02 PIM sobre emisión"
             }
           ]
         }

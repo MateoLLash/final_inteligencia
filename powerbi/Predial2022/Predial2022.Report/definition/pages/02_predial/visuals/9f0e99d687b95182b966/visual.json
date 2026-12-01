@@ -184,8 +184,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Categoria",
-              "nativeQueryRef": "Categoría",
-              "active": true
+              "nativeQueryRef": "Categoria",
+              "active": true,
+              "displayName": "Categoría"
             }
           ]
         },
@@ -203,7 +204,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I03 Recaudado por afecto",
-              "nativeQueryRef": "I03 · recaudado por afecto"
+              "nativeQueryRef": "I03 Recaudado por afecto",
+              "displayName": "I03 · recaudado por afecto"
             },
             {
               "field": {
@@ -217,7 +219,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I04 PIM por afecto",
-              "nativeQueryRef": "I04 · PIM por afecto"
+              "nativeQueryRef": "I04 PIM por afecto",
+              "displayName": "I04 · PIM por afecto"
             }
           ]
         }

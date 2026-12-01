@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I16 · brecha por peso'"
+                  "Value": "'I16 · peso alto menos bajo'"
                 }
               }
             },

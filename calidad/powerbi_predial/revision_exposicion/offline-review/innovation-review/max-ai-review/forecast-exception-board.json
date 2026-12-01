@@ -1,0 +1,19 @@
+﻿{
+    "schema":  "codex.powerbi.forecastExceptionBoard.v1",
+    "root":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "forecastDirectory":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "generated":  "2026-12-01T16:34:32",
+    "status":  "NeedsData",
+    "availableFiles":  [
+
+                       ],
+    "missingFiles":  [
+                         "ai-forecast-summary.csv",
+                         "ai-forecast-top-deltas.csv",
+                         "ai-forecast-model-quality.csv"
+                     ],
+    "exceptionCount":  0,
+    "exceptions":  [
+
+                   ]
+}

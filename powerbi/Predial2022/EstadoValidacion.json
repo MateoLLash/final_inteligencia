@@ -1,11 +1,11 @@
 {
-  "estado": "VALIDADO_MOTOR_Y_DATOS_PENDIENTE_REVISION_VISUAL",
+  "estado": "VALIDADO_CALCULOS_Y_ESTRUCTURA_REVISION_VISUAL_PARCIAL",
   "modelo": "PredialMunicipalMultianual",
   "fuente": "Gold Parquet local",
-  "tablas": 24,
-  "medidas": 91,
+  "tablas": 25,
+  "medidas": 104,
   "paginas": 6,
-  "visuales": 139,
+  "visuales": 145,
   "nativos": [
     "card",
     "clusteredBarChart",
@@ -22,28 +22,10 @@
     "Cobertura ignora filtros de capacidad y conserva filtros territoriales/categoría.",
     "Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo."
   ],
-  "anos_paginas_1_2": [
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025,
-    2026
-  ],
-  "anos_paginas_3_6": [
-    2022,
-    2023,
-    2024,
-    2025,
-    2026
-  ],
-  "revision_estatica": 1263,
-  "comparaciones_independientes_datos": 718227,
-  "comparaciones_dax_multianual": 380,
-  "comparaciones_dax_regresion_2022": 60,
-  "limite": "2026 parcial: caja junio, PIM reportado noviembre; sin saldo compatible para I08. Revision visual Desktop pendiente."
+  "revision_estatica": 1373,
+  "controles_exposicion": 38,
+  "controles_dax_regresion": 60,
+  "controles_dax_anuales": 380,
+  "revision_visual": "Capturas del usuario de las seis paginas revisadas; paneles SVG 2026 renderizados e inspeccionados. Pendiente comprobar el lienzo actualizado completo en Desktop.",
+  "alcance_motor": "Bloque de indicadores y dimensiones procesado en base temporal separada. Tablas historicas ajenas al cambio sin reprocesar."
 }

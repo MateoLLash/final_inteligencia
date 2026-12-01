@@ -1,4 +1,4 @@
-﻿param([string]$Server='localhost:56396',[string]$Database='Predial2022_Validacion_Codex')
+﻿param([string]$Server='localhost:56396',[string]$Database='Predial2022_Validacion_Codex',[switch]$SoloIndicadores)
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 $out=Join-Path $root 'calidad/powerbi_predial'
@@ -36,7 +36,7 @@ try {
     $priorizar=Invoke-Dax 'EVALUATE FILTER(SUMMARIZECOLUMNS(DimGestionMunicipal[UBIGEO],"Priorizar",[Priorizar municipio]),[Priorizar]=1)'
     $i13=Invoke-Dax 'EVALUATE SUMMARIZECOLUMNS(DimGestionMunicipal[Categoria],"Brecha",[I13 Brecha sistema por tramo])'
     $tableCounts=[ordered]@{}
-    foreach($t in $bim.model.tables | Where-Object { -not $_.isHidden }) {
+    foreach($t in $bim.model.tables | Where-Object { (-not $_.isHidden) -and ((-not $SoloIndicadores) -or $_.name -in @('DimGestionMunicipal','FactPredialIntegrado','DimAno','DimMunicipalidad')) }) {
         $q="EVALUATE ROW(""Filas"", COUNTROWS('"+$t.name+"'))"
         $tableCounts[$t.name]=Invoke-Dax $q
     }

@@ -1,0 +1,13 @@
+﻿{
+    "schema":  "codex.powerbi.refreshBlastRadius.v1",
+    "generated":  "2026-12-01T16:39:57",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "refreshRisk":  100,
+    "capacityRiskLevel":  "High",
+    "serviceFindingCount":  5,
+    "affectedKpiCount":  0,
+    "affectedKpis":  [
+
+                     ],
+    "escalation":  "Escalate refresh/capacity risk before release."
+}

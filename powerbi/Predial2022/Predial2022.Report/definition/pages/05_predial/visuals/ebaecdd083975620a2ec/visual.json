@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I12 · brecha de conectividad'"
+                  "Value": "'I12 · completa menos parcial'"
                 }
               }
             },

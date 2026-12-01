@@ -17,7 +17,7 @@ Cada página empieza en 2022 y permite elegir un solo año. La cabecera y el pie
 
 ## Hechos y dimensiones
 
-Las **19 tablas de Gold** están visibles. Las cinco listas auxiliares de grupos y tramos están ocultas. Las **91 medidas** se encuentran dentro de `FactPredialIntegrado`, organizadas por indicador y presentación.
+Las **19 tablas de Gold** están visibles. Las seis listas auxiliares de grupos y tramos están ocultas. Las **104 medidas** se encuentran dentro de `FactPredialIntegrado`, organizadas por indicador y presentación.
 
 | Tabla o grupo | Función |
 |---|---|
@@ -57,8 +57,14 @@ Para canales de pago se utilizan cuatro canales comunes a todas las ediciones. L
 
 ## Validación
 
-Se procesó el modelo completo en una base temporal del motor de Power BI Desktop, separada del informe abierto. Las 91 medidas se ejecutaron sin errores. El resultado de 2022 pasó 60 controles independientes; la ampliación de datos pasó 718 227 comparaciones. Diez ejercicios y los tramos de las cinco ediciones RENAMU pasaron 380 comprobaciones DAX independientes.
+Se procesó el bloque de indicadores y sus dimensiones en una base temporal del motor de Power BI Desktop, separada del informe abierto. Las 104 medidas se ejecutaron sin errores. El resultado de 2022 pasó 60 controles independientes; la ampliación de datos pasó 718 227 comparaciones. Diez ejercicios y los tramos de las cinco ediciones RENAMU pasaron 380 comprobaciones DAX independientes.
 
 Evidencias: `calidad/powerbi_predial/ResultadosDAX.json`, `ContrasteIndependienteDAX.json`, `RevisionEstatica.json` y `calidad/renamu_multianual/ContrasteIndependiente.json`, `ContrasteDAXporAno.json`.
 
 Los esquemas, referencias y márgenes se verifican estáticamente. La apariencia completa de las seis páginas en Desktop sigue pendiente de revisión porque el control del escritorio no está disponible. Las pruebas del motor no sustituyen esa revisión visual.
+
+## Ajustes para exponer
+
+Las tarjetas distinguen municipios validos y universo del ambito. Cada pagina incluye tres frases dinamicas sobre cobertura, calculo y limites del periodo. Las tablas tienen encabezados cortos y anchos explicitos. Las paginas 3 y 5 usan tres tramos exhaustivos de cobro en lugar de dispersiones comprimidas por extremos. I06 muestra 0 % cuando no hay exitos y el denominador es positivo; I08 avisa cuando falta el saldo.
+
+Guion con ejemplos: `documentacion/Guion_dashboards_multianual.md`. Los 104 calculos DAX pasaron sin errores; 38 controles independientes verifican los nuevos tramos, ceros y faltantes. La ultima prueba nativa reproceso solo las tablas implicadas en los indicadores, sus dimensiones y auxiliares. Las tablas historicas de Gold no cambiaron. Falta revisar el lienzo actualizado completo en Desktop.

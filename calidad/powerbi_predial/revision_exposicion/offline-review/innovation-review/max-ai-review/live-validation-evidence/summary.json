@@ -1,0 +1,15 @@
+﻿{
+    "schema":  "codex.powerbi.liveValidationEvidenceRecorder.v1",
+    "generated":  "2026-12-01T16:41:19",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "outputDirectory":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\revision_exposicion\\offline-review\\innovation-review\\max-ai-review\\live-validation-evidence",
+    "liveStatus":  "TargetResolved",
+    "evidenceCount":  1,
+    "evidence":  [
+                     {
+                         "artifact":  "live-endpoint",
+                         "evidenceState":  "Observed",
+                         "path":  "Data Source=localhost:57400"
+                     }
+                 ]
+}

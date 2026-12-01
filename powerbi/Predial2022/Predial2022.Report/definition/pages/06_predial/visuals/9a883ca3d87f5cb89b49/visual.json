@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Municipalidades a revisar que solicitan asistencia'"
+                  "Value": "'Municipios con señal de revisión y solicitud de asistencia'"
                 }
               }
             },
@@ -197,7 +197,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.UBIGEO",
-              "nativeQueryRef": "UBIGEO"
+              "nativeQueryRef": "UBIGEO",
+              "displayName": "UBIGEO"
             },
             {
               "field": {
@@ -211,7 +212,8 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Distrito",
-              "nativeQueryRef": "Municipalidad"
+              "nativeQueryRef": "Distrito",
+              "displayName": "Municipalidad"
             },
             {
               "field": {
@@ -225,7 +227,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Mediana ejecución PIM",
-              "nativeQueryRef": "Ejecución PIM (%)"
+              "nativeQueryRef": "Mediana ejecución PIM",
+              "displayName": "Ejecución PIM (%)"
             },
             {
               "field": {
@@ -239,21 +242,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.Mediana cobro emisión",
-              "nativeQueryRef": "Cobro / emisión (%)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "FactPredialIntegrado"
-                    }
-                  },
-                  "Property": "Señal de revisión"
-                }
-              },
-              "queryRef": "FactPredialIntegrado.Señal de revisión",
-              "nativeQueryRef": "Señal de revisión"
+              "nativeQueryRef": "Mediana cobro emisión",
+              "displayName": "Cobro / emisión (%)"
             }
           ]
         }
@@ -305,21 +295,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "10D"
                 }
               }
             },
             "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "columnAdjustment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'growToFit'"
+                  "Value": "false"
                 }
               }
             },
@@ -445,6 +428,64 @@
                 }
               }
             }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "70D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.UBIGEO"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "145D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DimGestionMunicipal.Distrito"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "268.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactPredialIntegrado.Mediana ejecución PIM"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "268.5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactPredialIntegrado.Mediana cobro emisión"
           }
         }
       ]

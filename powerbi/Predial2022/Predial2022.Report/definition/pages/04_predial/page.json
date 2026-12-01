@@ -3,7 +3,7 @@
   "name": "04_predial",
   "displayName": "Deuda y cobranza coactiva",
   "displayOption": "FitToPage",
-  "height": 900,
+  "height": 1000,
   "width": 1440,
   "objects": {
     "background": [

@@ -185,7 +185,8 @@
               },
               "queryRef": "DimGestionMunicipal.CanalesPago",
               "nativeQueryRef": "CanalesPago",
-              "active": true
+              "active": true,
+              "displayName": "CanalesPago"
             }
           ]
         },
@@ -203,7 +204,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I07 Ordinaria por caja",
-              "nativeQueryRef": "I07 Ordinaria por caja"
+              "nativeQueryRef": "I07 Ordinaria por caja",
+              "displayName": "I07 Ordinaria por caja"
             }
           ]
         },
@@ -221,7 +223,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.n indicador 07",
-              "nativeQueryRef": "n indicador 07"
+              "nativeQueryRef": "n indicador 07",
+              "displayName": "n indicador 07"
             }
           ]
         }

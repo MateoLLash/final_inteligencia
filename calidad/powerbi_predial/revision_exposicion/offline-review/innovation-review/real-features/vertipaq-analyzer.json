@@ -1,0 +1,26 @@
+﻿{
+    "schema":  "codex.powerbi.liveVertiPaqAnalyzer.v1",
+    "generated":  "2026-12-01T16:42:50",
+    "sectionCount":  3,
+    "sections":  [
+                     {
+                         "name":  "Tables",
+                         "status":  "Read",
+                         "rowCount":  24,
+                         "error":  null
+                     },
+                     {
+                         "name":  "Relationships",
+                         "status":  "Read",
+                         "rowCount":  30,
+                         "error":  null
+                     },
+                     {
+                         "name":  "Columns",
+                         "status":  "Read",
+                         "rowCount":  388,
+                         "error":  null
+                     }
+                 ],
+    "note":  "Uses live DMVs available through Desktop XMLA. Full VertiPaq dictionary/segment detail depends on exposed DMV support."
+}

@@ -184,8 +184,9 @@
                 }
               },
               "queryRef": "DimGestionMunicipal.Categoria",
-              "nativeQueryRef": "Categoría",
-              "active": true
+              "nativeQueryRef": "Categoria",
+              "active": true,
+              "displayName": "Categoría"
             }
           ]
         },
@@ -203,7 +204,8 @@
                 }
               },
               "queryRef": "FactPredialIntegrado.I01 Brecha ejecución y cobro",
-              "nativeQueryRef": "I01 Brecha ejecución y cobro"
+              "nativeQueryRef": "I01 Brecha ejecución y cobro",
+              "displayName": "I01 Brecha ejecución y cobro"
             }
           ]
         }

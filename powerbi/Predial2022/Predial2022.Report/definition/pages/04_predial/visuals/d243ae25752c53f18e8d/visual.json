@@ -180,11 +180,11 @@
                       "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "I08 Saldo sobre caja"
+                  "Property": "Saldo disponible tarjeta"
                 }
               },
-              "queryRef": "FactPredialIntegrado.I08 Saldo sobre caja",
-              "nativeQueryRef": "I08 Saldo sobre caja"
+              "queryRef": "FactPredialIntegrado.Saldo disponible tarjeta",
+              "nativeQueryRef": "Saldo disponible tarjeta"
             }
           ]
         }
@@ -208,7 +208,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "27D"
+                  "Value": "21D"
                 }
               }
             },

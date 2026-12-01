@@ -1,0 +1,12 @@
+﻿{
+    "schema":  "codex.powerbi.autonomousQALab.v1",
+    "generated":  "2026-12-01T16:37:09",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "outputDirectory":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\revision_exposicion\\offline-review\\innovation-review\\max-ai-review\\autonomous-qa-lab",
+    "qaQuestionCount":  0,
+    "semanticCheckCount":  0,
+    "pendingCount":  0,
+    "failedCount":  0,
+    "visualReadinessStatus":  "ManualValidationRequired",
+    "releaseRisk":  "Low"
+}

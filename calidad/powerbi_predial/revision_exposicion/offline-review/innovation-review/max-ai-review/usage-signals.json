@@ -1,0 +1,25 @@
+﻿{
+    "schema":  "codex.powerbi.usageSignals.v1",
+    "generated":  "2026-12-01T16:34:32",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "usagePath":  "",
+    "status":  "EmptyImport",
+    "expectedColumns":  [
+                            "ReportName",
+                            "DatasetName",
+                            "WorkspaceName",
+                            "UserPrincipalName",
+                            "Activity",
+                            "Operation",
+                            "CreationTime",
+                            "ViewCount"
+                        ],
+    "fileCount":  0,
+    "signalCount":  0,
+    "reportUsage":  [
+
+                    ],
+    "signals":  [
+
+                ]
+}

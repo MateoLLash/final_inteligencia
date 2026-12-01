@@ -1,0 +1,17 @@
+﻿{
+    "schema":  "codex.powerbi.visualSchemaCheck.v1",
+    "generated":  "2026-12-01T16:43:24",
+    "findingCount":  2,
+    "findings":  [
+                     {
+                         "severity":  "High",
+                         "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022\\GUIA.md",
+                         "message":  "Invalid JSON: Primitivo JSON no válido: ."
+                     },
+                     {
+                         "severity":  "High",
+                         "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022\\LEEME.md",
+                         "message":  "Invalid JSON: Primitivo JSON no válido: ."
+                     }
+                 ]
+}

@@ -1,0 +1,130 @@
+﻿{
+    "schema":  "codex.powerbi.agenticRemediationPlan.v1",
+    "generated":  "2026-12-01T16:36:09",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "itemCount":  10,
+    "items":  [
+                  {
+                      "rank":  1,
+                      "theme":  "Release Gate",
+                      "severity":  "Fail",
+                      "measure":  null,
+                      "businessImpact":  "No-Go when below warn threshold",
+                      "technicalEvidence":  "KPI trust score: Overall KPI trust score.",
+                      "proposedFix":  "Resolve this release-gate check before publishing.",
+                      "validation":  "Rerun New-PowerBITrustReleaseGate.ps1.",
+                      "ownerHint":  "BI release owner",
+                      "releaseImpact":  "No-Go when below warn threshold"
+                  },
+                  {
+                      "rank":  2,
+                      "theme":  "Service Governance",
+                      "severity":  "High",
+                      "measure":  null,
+                      "businessImpact":  "Service governance and tenant release evidence.",
+                      "technicalEvidence":  "Trust gate is No-Go: Resolve local trust gate findings before service rollout.",
+                      "proposedFix":  "Validate ownership, endorsement, labels, refresh, and source-control status in the service.",
+                      "validation":  "Rerun New-PowerBIServiceScanner.ps1 and attach tenant evidence.",
+                      "ownerHint":  "Power BI service owner",
+                      "releaseImpact":  "Release blocker candidate."
+                  },
+                  {
+                      "rank":  3,
+                      "theme":  "Release Gate",
+                      "severity":  "Warn",
+                      "measure":  null,
+                      "businessImpact":  "Warn",
+                      "technicalEvidence":  "Open P1 guided fixes: Open P1 fixes require explicit caveat or waiver.",
+                      "proposedFix":  "Resolve this release-gate check before publishing.",
+                      "validation":  "Rerun New-PowerBITrustReleaseGate.ps1.",
+                      "ownerHint":  "BI release owner",
+                      "releaseImpact":  "Warn"
+                  },
+                  {
+                      "rank":  4,
+                      "theme":  "Release Gate",
+                      "severity":  "Warn",
+                      "measure":  null,
+                      "businessImpact":  "Warn",
+                      "technicalEvidence":  "Live validation availability: Live validation was not requested.",
+                      "proposedFix":  "Resolve this release-gate check before publishing.",
+                      "validation":  "Rerun New-PowerBITrustReleaseGate.ps1.",
+                      "ownerHint":  "BI release owner",
+                      "releaseImpact":  "Warn"
+                  },
+                  {
+                      "rank":  5,
+                      "theme":  "Service Governance",
+                      "severity":  "Medium",
+                      "measure":  null,
+                      "businessImpact":  "Service governance and tenant release evidence.",
+                      "technicalEvidence":  "PBIP readiness is Strong: Prefer PBIP/TMDL source before managed service deployment.",
+                      "proposedFix":  "Validate ownership, endorsement, labels, refresh, and source-control status in the service.",
+                      "validation":  "Rerun New-PowerBIServiceScanner.ps1 and attach tenant evidence.",
+                      "ownerHint":  "Power BI service owner",
+                      "releaseImpact":  "Release evidence gap."
+                  },
+                  {
+                      "rank":  6,
+                      "theme":  "Service Governance",
+                      "severity":  "Medium",
+                      "measure":  null,
+                      "businessImpact":  "Service governance and tenant release evidence.",
+                      "technicalEvidence":  "Workspace ownership must be confirmed: Service scan needs named owners for semantic model, report, refresh, and deployment pipeline.",
+                      "proposedFix":  "Validate ownership, endorsement, labels, refresh, and source-control status in the service.",
+                      "validation":  "Rerun New-PowerBIServiceScanner.ps1 and attach tenant evidence.",
+                      "ownerHint":  "Power BI service owner",
+                      "releaseImpact":  "Release evidence gap."
+                  },
+                  {
+                      "rank":  7,
+                      "theme":  "Service Governance",
+                      "severity":  "Medium",
+                      "measure":  null,
+                      "businessImpact":  "Service governance and tenant release evidence.",
+                      "technicalEvidence":  "Refresh and gateway health not yet proven: Collect refresh history, gateway mapping, and credential owner before release.",
+                      "proposedFix":  "Validate ownership, endorsement, labels, refresh, and source-control status in the service.",
+                      "validation":  "Rerun New-PowerBIServiceScanner.ps1 and attach tenant evidence.",
+                      "ownerHint":  "Power BI service owner",
+                      "releaseImpact":  "Release evidence gap."
+                  },
+                  {
+                      "rank":  8,
+                      "theme":  "Semantic Remediation",
+                      "severity":  "Low",
+                      "measure":  null,
+                      "businessImpact":  "Model quality and release trust improvement.",
+                      "technicalEvidence":  null,
+                      "proposedFix":  null,
+                      "validation":  "Rerun guided fix, semantic tests, and release gate.",
+                      "ownerHint":  "Metric owner",
+                      "releaseImpact":  "Improves release quality."
+                  },
+                  {
+                      "rank":  9,
+                      "theme":  "Semantic Remediation",
+                      "severity":  "Low",
+                      "measure":  null,
+                      "businessImpact":  "Model quality and release trust improvement.",
+                      "technicalEvidence":  null,
+                      "proposedFix":  null,
+                      "validation":  "Rerun guided fix, semantic tests, and release gate.",
+                      "ownerHint":  "Metric owner",
+                      "releaseImpact":  "Improves release quality."
+                  },
+                  {
+                      "rank":  10,
+                      "theme":  "Semantic Remediation",
+                      "severity":  "Low",
+                      "measure":  null,
+                      "businessImpact":  "Model quality and release trust improvement.",
+                      "technicalEvidence":  null,
+                      "proposedFix":  null,
+                      "validation":  "Rerun guided fix, semantic tests, and release gate.",
+                      "ownerHint":  "Metric owner",
+                      "releaseImpact":  "Improves release quality."
+                  }
+              ],
+    "releaseDecision":  "No-Go",
+    "recommendedNextAction":  "Start with rank 1: Release Gate"
+}
