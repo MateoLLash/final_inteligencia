@@ -13,6 +13,10 @@ No abras el PBIP dentro del ZIP ni descargues solamente ese archivo. **Silver y 
 
 Instrucciones y solución de errores: [Compartir y configurar](documentacion/COMPARTIR_PROYECTO.md).
 
+Repositorio: [MateoLLash/final_inteligencia](https://github.com/MateoLLash/final_inteligencia).
+La [entrega del proyecto](https://github.com/MateoLLash/final_inteligencia/releases/tag/entrega-2026-12-01) incluye el paquete verificado de los 29 originales de Bronze.
+El repositorio es privado: el propietario debe invitar a sus compañeros para que puedan descargarlo con sus cuentas de GitHub.
+
 ## Informe vigente
 
 Las seis páginas analizan **2022**, cruzando SIAF, SISMEPRE y RENAMU. El modelo contiene las **15 tablas de Gold**, incluidos los hechos históricos de SIAF 2009–2026. El selector histórico de las dos primeras páginas es una ampliación pendiente.

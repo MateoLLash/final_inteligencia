@@ -26,6 +26,8 @@ No se distribuyen cachés locales de Power BI, checkpoints de Jupyter, dependenc
 
 Los CSV originales ocupan varios GB y algunos superan el límite de archivos de GitHub. Se entregan comprimidos en un paquete de Bronze, separado del código. Descarga ese paquete en la entrega de GitHub y extráelo **en la raíz del proyecto**, conservando `medallion/bronze/...`. Esto completa los datos originales sin cambiar Silver ni Gold.
 
+Descarga: [Fuentes_Bronze.zip](https://github.com/MateoLLash/final_inteligencia/releases/download/entrega-2026-12-01/Fuentes_Bronze.zip). Su tamaño y SHA-256 están en [Fuentes_Bronze_entrega.json](Fuentes_Bronze_entrega.json). Para abrir Power BI no necesitas este paquete: Gold ya está en el repositorio.
+
 Con Docker Desktop iniciado, sigue `pipelines/spark/LEEME.md` para ejecutar `Ejecutar_pipeline.ps1`. Para explorar el notebook, sigue `notebooks/LEEME.md` e inicia `Iniciar_notebook.ps1`.
 
 ## Sobre los años y las medidas
