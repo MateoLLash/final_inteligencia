@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I08 · saldo / caja anual'"
+                  "Value": "'I08 · saldo / caja al corte'"
                 }
               }
             },

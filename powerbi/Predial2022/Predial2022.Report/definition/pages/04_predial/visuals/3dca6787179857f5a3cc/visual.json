@@ -113,7 +113,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "¿Qué saldo queda frente a la caja anual y cómo se recupera la deuda?",
+                    "value": "¿Qué saldo queda frente a la caja al corte y cómo se recupera la deuda?",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "12pt",

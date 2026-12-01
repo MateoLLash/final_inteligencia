@@ -448,8 +448,8 @@ def build_pages():
     svg('Comparación web SVG','I06 · dos perfiles de cumplimiento',920,238,470,320)
     chart('clusteredColumnChart','I07 · cobranza ordinaria relativa, por canales',250,578,470,233,{'Category':[C('CanalesPago')],'Y':[M('I07 Ordinaria por caja')],'Tooltips':[M('n indicador 07')]})
     detail('I05 · conciliación entre fuentes',740,578,650,233,['I05 Diferencia relativa entre fuentes','Recaudado millones','Señal de revisión'])
-    begin(4,'Deuda y cobranza coactiva','¿Qué saldo queda frente a la caja anual y cómo se recupera la deuda?',8)
-    for x,m,t,a in [(250,'I08 Saldo sobre caja','I08 · saldo / caja anual',CORAL),(539,'I09 Recuperación anterior por caja','I09 · recuperación relativa',TEAL),(828,'I10 Brecha por área','I10 · brecha con/sin área',BLUE),(1117,'n indicador 08','Municipalidades · I08',GOLD)]:card(m,t,x,112,273,104,a)
+    begin(4,'Deuda y cobranza coactiva','¿Qué saldo queda frente a la caja al corte y cómo se recupera la deuda?',8)
+    for x,m,t,a in [(250,'I08 Saldo sobre caja','I08 · saldo / caja al corte',CORAL),(539,'I09 Recuperación anterior por caja','I09 · recuperación relativa',TEAL),(828,'I10 Brecha por área','I10 · brecha con/sin área',BLUE),(1117,'n indicador 08','Municipalidades · I08',GOLD)]:card(m,t,x,112,273,104,a)
     chart('donutChart','Composición de la cobranza · S/ millones',250,238,375,300,{'Category':[C('Via','ViaCobro')],'Y':[M('Cobranza por vía millones')]},True)
     chart('clusteredColumnChart','I09 · recuperación y tipo de área coactiva',645,238,350,300,{'Category':[C('GrupoArea')],'Y':[M('I09 Recuperación anterior por caja')]})
     chart('clusteredColumnChart','I10 · peso de la cobranza coactiva',1015,238,375,300,{'Category':[C('GrupoArea')],'Y':[M('Mediana peso coactivo')],'Tooltips':[M('n indicador 10')]})
@@ -529,7 +529,7 @@ def main():
                     'Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo.']}
     save(OUT/'EstadoValidacion.json',plan)
     save(ROOT/'calidad/powerbi_predial/PlanDiseno.json',plan)
-    (OUT/'LEEME.md').write_text('# Predial integrado 2022\n\nAbrir `Predial2022.pbip` en Power BI Desktop y actualizar. Las consultas leen Gold Parquet; no se usan valores ilustrativos en las medidas.\n\nSe mantienen aparte el proyecto anterior y sus datos. El estado de validación distingue revisión estática, cálculo nativo y revisión visual.\n',encoding='utf-8')
+    (OUT/'LEEME.md').write_text('# Predial integrado multianual\n\nAbrir `Predial2022.pbip` en Power BI Desktop y actualizar. Páginas 1–2: 2017–2026; páginas 3–6: 2022–2026. Las consultas leen Gold Parquet. Revisar GUIA.md para cortes y cobertura; 2026 es parcial.\n\nSe mantienen las instantáneas anteriores. El estado de validación distingue revisión estática, cálculo nativo y revisión visual.\n',encoding='utf-8')
     print(json.dumps(plan,ensure_ascii=False,indent=2))
 
 
