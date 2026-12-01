@@ -1,0 +1,85 @@
+[
+  {
+    "ano": 2023,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2023-instituto-nacional-de-estad%C3%ADstica-e",
+    "zip": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2023.zip",
+      "archivo": "entradas/RENAMU/2023/RENAMU_2023_completo.zip",
+      "bytes": 2055272,
+      "sha256": "c2a94cc07ed909f24de9bdf0bcd593093b4f95b61ddc1735d6234d97ac952bb9"
+    },
+    "diccionario": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2023/Diccionario.pdf",
+      "archivo": "entradas/RENAMU/2023/Diccionario_RENAMU_2023.pdf",
+      "bytes": 992691,
+      "sha256": "0def893467de6b8aee5be5a4724c65cecffecc27b6f6dfeaeff7eded4135f2a6"
+    },
+    "archivos_zip": [
+      "CSV/",
+      "CSV/2.Diccionario de VariablesF01 - RENAMU 2023.pdf",
+      "CSV/Base-Datos_2023_f.csv"
+    ]
+  },
+  {
+    "ano": 2024,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2024-instituto-nacional-de-estad%C3%ADstica-e-0",
+    "zip": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2024.zip",
+      "archivo": "entradas/RENAMU/2024/RENAMU_2024_completo.zip",
+      "bytes": 2065623,
+      "sha256": "97b4923e803b2ace4bf3047b74686a50d6faf23ea6c28a56344995903824ce28"
+    },
+    "diccionario": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2024/Diccionario.pdf",
+      "archivo": "entradas/RENAMU/2024/Diccionario_RENAMU_2024.pdf",
+      "bytes": 996335,
+      "sha256": "74d3f2cd73cd9e70e32756da3e8dcbf991662038fa102b45e7c30cc7bc487206"
+    },
+    "archivos_zip": [
+      "928-Modulo1814/",
+      "928-Modulo1814/2.Diccionario de VariablesF01-RENAMU 2024.pdf",
+      "928-Modulo1814/Base-Datos_2024_f.csv"
+    ]
+  },
+  {
+    "ano": 2025,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2025-instituto-nacional-de-estad%C3%ADstica-e",
+    "zip": {
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/984-Modulo1963.zip",
+      "archivo": "entradas/RENAMU/2025/RENAMU_2025_completo.zip",
+      "bytes": 2251913,
+      "sha256": "cf494f3279440203e0ad31df816f5238449907c1086ee75e0b5f0a6ab20487c7"
+    },
+    "diccionario": {
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2025-142/Diccionario_Anexo01.pdf",
+      "archivo": "entradas/RENAMU/2025/Diccionario_RENAMU_2025.pdf",
+      "bytes": 968831,
+      "sha256": "0cc28b6957f33809fec76f5ba9acd3defb3fce5f42970fa5ab5f17e23dd8ab38"
+    },
+    "archivos_zip": [
+      "984-Modulo1963/",
+      "984-Modulo1963/2.Diccionario de VariablesF01-RENAMU 2025.pdf",
+      "984-Modulo1963/Base-Datos_2025_f_.csv"
+    ]
+  },
+  {
+    "ano": 2026,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2026-instituto-nacional-de-estad%C3%ADstica-e",
+    "zip": {
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1049-Modulo1963.zip",
+      "archivo": "entradas/RENAMU/2026/RENAMU_2026_completo.zip",
+      "bytes": 2341404,
+      "sha256": "2e3a206e9c4c2229175192fc98a084877bb1e7fd49a6630d5e9fcc09f540cd2f"
+    },
+    "diccionario": {
+      "url": "https://proyectos.inei.gob.pe/iinei/srienaho/Descarga/DocumentosMetodologicos/2026-142/Diccionario_Anexo01.pdf",
+      "archivo": "entradas/RENAMU/2026/Diccionario_RENAMU_2026.pdf",
+      "bytes": 1017819,
+      "sha256": "fe9eac1fb8cf778e64c71cd1391dd8a817fae37c5db8fdaa40bc790921a8b36f"
+    },
+    "archivos_zip": [
+      "2.Diccionario de VariablesF01-RENAMU 2026.pdf",
+      "Base_de_Datos_F01_RENAMU2026.csv"
+    ]
+  }
+]

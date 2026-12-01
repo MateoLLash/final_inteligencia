@@ -190,13 +190,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Peso personal comparado SVG"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Peso personal comparado SVG",
+              "queryRef": "FactPredialIntegrado.Peso personal comparado SVG",
               "nativeQueryRef": "Peso personal comparado SVG"
             }
           ]
@@ -265,7 +265,7 @@
             }
           },
           "selector": {
-            "metadata": "FactPredialIntegrado2022.Peso personal comparado SVG"
+            "metadata": "FactPredialIntegrado.Peso personal comparado SVG"
           }
         }
       ],

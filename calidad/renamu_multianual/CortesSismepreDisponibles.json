@@ -1,0 +1,1162 @@
+[
+  {
+    "ano": "2014",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2015",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2016",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2016",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2016",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2017",
+    "concepto": "EMISION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2017",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2017",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2017",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2017",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2018",
+    "concepto": "EMISION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2018",
+    "concepto": "EMISION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2018",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2018",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2018",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2018",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2018",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2018",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 520
+  },
+  {
+    "ano": "2019",
+    "concepto": "EMISION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2019",
+    "concepto": "EMISION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2019",
+    "concepto": "EMISION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2019",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2019",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2019",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2019",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2019",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2019",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2019",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 520
+  },
+  {
+    "ano": "2020",
+    "concepto": "EMISION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2020",
+    "concepto": "EMISION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2020",
+    "concepto": "EMISION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2020",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2020",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2020",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2020",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2020",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2020",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2020",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2020",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 520
+  },
+  {
+    "ano": "2021",
+    "concepto": "EMISION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "EMISION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2021",
+    "concepto": "EMISION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "1",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "10",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "11",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "12",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "2",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "3",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "4",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "5",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "6",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "7",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "8",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "9",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2021",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2021",
+    "concepto": "SALDOS",
+    "aplicacion": "2021",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 644
+  },
+  {
+    "ano": "2021",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2021",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2021",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2021",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 520
+  },
+  {
+    "ano": "2021",
+    "concepto": "SALDOS",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 847
+  },
+  {
+    "ano": "2022",
+    "concepto": "EMISION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 397
+  },
+  {
+    "ano": "2022",
+    "concepto": "EMISION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "1",
+    "filas": 397
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "2",
+    "filas": 397
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "3",
+    "filas": 397
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "4",
+    "filas": 397
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "1",
+    "mes": "5",
+    "filas": 397
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "10",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "11",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "12",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "6",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "7",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "8",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "9",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2022",
+    "concepto": "SALDOS",
+    "aplicacion": "2022",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 401
+  },
+  {
+    "ano": "2022",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2022",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 520
+  },
+  {
+    "ano": "2022",
+    "concepto": "SALDOS",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 847
+  },
+  {
+    "ano": "2022",
+    "concepto": "SALDOS",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 742
+  },
+  {
+    "ano": "2023",
+    "concepto": "EMISION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 575
+  },
+  {
+    "ano": "2023",
+    "concepto": "EMISION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 847
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "1",
+    "filas": 575
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "2",
+    "filas": 575
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "3",
+    "filas": 575
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "4",
+    "filas": 575
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "1",
+    "mes": "5",
+    "filas": 575
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "10",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "11",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "12",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "6",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "7",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "8",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "9",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 847
+  },
+  {
+    "ano": "2023",
+    "concepto": "SALDOS",
+    "aplicacion": "2023",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 520
+  },
+  {
+    "ano": "2023",
+    "concepto": "SALDOS",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 847
+  },
+  {
+    "ano": "2023",
+    "concepto": "SALDOS",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 742
+  },
+  {
+    "ano": "2023",
+    "concepto": "SALDOS",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 805
+  },
+  {
+    "ano": "2023",
+    "concepto": "SALDOS",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 774
+  },
+  {
+    "ano": "2023",
+    "concepto": "SALDOS",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 647
+  },
+  {
+    "ano": "2024",
+    "concepto": "EMISION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 847
+  },
+  {
+    "ano": "2024",
+    "concepto": "EMISION",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 805
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "1",
+    "filas": 847
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "2",
+    "filas": 847
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "3",
+    "filas": 847
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "1",
+    "mes": "4",
+    "filas": 847
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "10",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "11",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "12",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "5",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "6",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "7",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "8",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "9",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "SALDOS",
+    "aplicacion": "2024",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 742
+  },
+  {
+    "ano": "2024",
+    "concepto": "SALDOS",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 805
+  },
+  {
+    "ano": "2024",
+    "concepto": "SALDOS",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 774
+  },
+  {
+    "ano": "2024",
+    "concepto": "SALDOS",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 647
+  },
+  {
+    "ano": "2025",
+    "concepto": "EMISION",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 805
+  },
+  {
+    "ano": "2025",
+    "concepto": "EMISION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 647
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "1",
+    "filas": 805
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "2",
+    "filas": 805
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "3",
+    "filas": 805
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "4",
+    "filas": 805
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "10",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "11",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "12",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "5",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "6",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "7",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "8",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "9",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "SALDOS",
+    "aplicacion": "2025",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 805
+  },
+  {
+    "ano": "2025",
+    "concepto": "SALDOS",
+    "aplicacion": "2025",
+    "periodo": "2",
+    "mes": "13",
+    "filas": 774
+  },
+  {
+    "ano": "2025",
+    "concepto": "SALDOS",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "EMISION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "13",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "1",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "2",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "3",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "4",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "5",
+    "filas": 647
+  },
+  {
+    "ano": "2026",
+    "concepto": "RECAUDACION",
+    "aplicacion": "2026",
+    "periodo": "1",
+    "mes": "6",
+    "filas": 647
+  }
+]

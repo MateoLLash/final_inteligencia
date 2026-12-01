@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "37b3e34ffd5551328c45",
   "position": {
-    "x": 1117,
-    "y": 112,
+    "x": 250,
+    "y": 238,
     "z": 18,
-    "height": 104,
-    "width": 273,
+    "height": 320,
+    "width": 650,
     "tabOrder": 18
   },
   "visual": {
-    "visualType": "card",
+    "visualType": "scatterChart",
     "visualContainerObjects": {
       "background": [
         {
@@ -58,7 +58,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#ED786B'"
+                      "Value": "'#E1E8F0'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Municipalidades · I03'"
+                  "Value": "'Constelación municipal · afectos y recaudación'"
                 }
               }
             },
@@ -170,72 +170,216 @@
     "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimGestionMunicipal"
+                    }
+                  },
+                  "Property": "UBIGEO"
+                }
+              },
+              "queryRef": "DimGestionMunicipal.UBIGEO",
+              "nativeQueryRef": "UBIGEO",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimGestionMunicipal"
+                    }
+                  },
+                  "Property": "Categoria"
+                }
+              },
+              "queryRef": "DimGestionMunicipal.Categoria",
+              "nativeQueryRef": "Categoría",
+              "active": true
+            }
+          ]
+        },
+        "X": {
           "projections": [
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "n indicador 03"
+                  "Property": "Punto afectos"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n indicador 03",
-              "nativeQueryRef": "n indicador 03"
+              "queryRef": "FactPredialIntegrado.Punto afectos",
+              "nativeQueryRef": "Contribuyentes afectos"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPredialIntegrado"
+                    }
+                  },
+                  "Property": "Punto caja"
+                }
+              },
+              "queryRef": "FactPredialIntegrado.Punto caja",
+              "nativeQueryRef": "Recaudado (S/ M)"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimGestionMunicipal"
+                    }
+                  },
+                  "Property": "Distrito"
+                }
+              },
+              "queryRef": "DimGestionMunicipal.Distrito",
+              "nativeQueryRef": "Distrito",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPredialIntegrado"
+                    }
+                  },
+                  "Property": "I03 Recaudado por afecto"
+                }
+              },
+              "queryRef": "FactPredialIntegrado.I03 Recaudado por afecto",
+              "nativeQueryRef": "I03 · recaudado por afecto"
             }
           ]
         }
       }
     },
     "objects": {
-      "labels": [
+      "categoryAxis": [
         {
           "properties": {
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#20334D'"
-                    }
-                  }
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "27D"
-                }
-              }
-            },
-            "labelDisplayUnits": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
-                }
-              }
-            },
-            "precision": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
+                  "Value": "11D"
                 }
               }
             }
           }
         }
       ],
-      "categoryLabels": [
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "plotArea": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "bubbles": [
+        {
+          "properties": {
+            "bubbleSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "22D"
                 }
               }
             }

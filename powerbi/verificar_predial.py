@@ -60,10 +60,10 @@ def main():
     bim=json.loads((PROJECT/'Predial2022.SemanticModel/model.bim').read_text(encoding='utf-8'))
     tables={t['name']:{c['name'] for c in t['columns']} for t in bim['model']['tables']}
     measures={m['name'] for t in bim['model']['tables'] for m in t.get('measures',[])}
-    check('Dimensión con nombre de Gold', 'DimGestion2022' in tables)
-    check('Hecho con nombre de Gold', 'FactPredialIntegrado2022' in tables)
+    check('Dimensión con nombre de Gold', 'DimGestionMunicipal' in tables)
+    check('Hecho con nombre de Gold', 'FactPredialIntegrado' in tables)
     check('Sin tabla independiente de medidas', 'Medidas' not in tables)
-    check('Medidas alojadas en el hecho', all(not t.get('measures') or t['name']=='FactPredialIntegrado2022' for t in bim['model']['tables']))
+    check('Medidas alojadas en el hecho', all(not t.get('measures') or t['name']=='FactPredialIntegrado' for t in bim['model']['tables']))
     gold_names={p.name for p in (ROOT/'medallion/gold').iterdir() if p.is_dir()}
     visible={t['name'] for t in bim['model']['tables'] if not t.get('isHidden')}
     check('Todas las tablas de Gold visibles',gold_names <= visible)
@@ -75,10 +75,23 @@ def main():
     for page_path in pages:
         page=json.loads(page_path.read_text(encoding='utf-8'))
         query_boxes=[]
+        year_slicers=[]
         for path in (page_path.parent/'visuals').glob('*/visual.json'):
             v=json.loads(path.read_text(encoding='utf-8'));p=v['position'];name=v['name']
             check('Límites '+name,p['x']>=0 and p['y']>=0 and p['x']+p['width']<=page['width'] and p['y']+p['height']<=page['height'])
             q=v['visual'].get('query',{}).get('queryState',{})
+            if v['visual']['visualType']=='slicer' and any(
+                f.get('field',{}).get('Column',{}).get('Expression',{}).get('SourceRef',{}).get('Entity')=='DimAno'
+                for role in q.values() for f in role.get('projections',[])
+            ):
+                year_slicers.append(v)
+                years=v['filterConfig']['filters'][0]['filter']['Where'][0]['Condition']['In']['Values']
+                expected=range(2017 if page_path.parent.name[:2] in ['01','02'] else 2022,2027)
+                check('Anios permitidos '+name,[int(x[0]['Literal']['Value'].rstrip('L')) for x in years]==list(expected))
+                obj=v['visual']['objects']
+                check('Seleccion anual unica '+name,obj['selection'][0]['properties']['singleSelect']['expr']['Literal']['Value']=='true')
+                initial=obj['general'][0]['properties']['filter']['filter']['Where'][0]['Condition']['In']['Values']
+                check('Ejercicio inicial numerico '+name,initial==[[{'Literal':{'Value':'2022L'}}]])
             grid=v['visual'].get('objects',{}).get('grid',[{}])[0].get('properties',{})
             if 'imageWidth' in grid:
                 width=float(grid['imageWidth']['expr']['Literal']['Value'].rstrip('D'))
@@ -90,6 +103,7 @@ def main():
                     table=expr['Expression']['SourceRef']['Entity'];prop=expr['Property']
                     check('Campo '+name+' '+prop, table in tables and (prop in measures if kind=='Measure' else prop in tables[table]))
             if q:query_boxes.append((name,p))
+        check('Un segmentador anual por pagina '+page_path.parent.name,len(year_slicers)==1)
         for i,(a,p) in enumerate(query_boxes):
             for b,t in query_boxes[i+1:]:
                 overlaps=p['x']<t['x']+t['width'] and p['x']+p['width']>t['x'] and p['y']<t['y']+t['height'] and p['y']+p['height']>t['y']

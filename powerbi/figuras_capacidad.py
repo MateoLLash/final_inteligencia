@@ -6,7 +6,7 @@ def agregar_figuras(measure):
         ('Carga comparada SVG', 'Cobro por Carga', 'n por Carga', 'GrupoCarga[Grupo]', 'Alta', 'Baja',
          'I11 Brecha Carga', 'Carga alta', 'Carga baja', 'puntos'),
         ('Conectividad comparada SVG', 'Cobro por conectividad', 'n indicador 12',
-         'DimGestion2022[GrupoConectividad]', 'COMPLETA', 'PARCIAL',
+         'DimGestionMunicipal[GrupoConectividad]', 'COMPLETA', 'PARCIAL',
          'I12 Brecha conectividad', 'Completa', 'Parcial', 'anillos'),
         ('Peso personal comparado SVG', 'Cobro por PesoPersonal', 'n por PesoPersonal', 'GrupoPeso[Grupo]', 'Alta', 'Baja',
          'I16 Brecha PesoPersonal', 'Peso alto', 'Peso bajo', 'brecha'),

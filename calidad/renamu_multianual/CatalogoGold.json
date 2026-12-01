@@ -1,0 +1,2753 @@
+{
+  "DimAno": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteSIAF",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesComparacion",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EstadoSIAF",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimFecha": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Fecha",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Mes",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesNombre",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoMes",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimFuente": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Fuente",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Nombre",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimGenerica": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Generica",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Nombre",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimGestion2022": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Departamento",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Provincia",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Distrito",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TipoMunicipal",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoReferencia",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FechaPersonal",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SistemaRentas",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PagoWeb",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaTributaria",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaCatastro",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AreaCoactiva",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SinPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTributario",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotalDeclarado",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal1",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal2",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal3",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal4",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos1",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos2",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos3",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos4",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos5",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos6",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos7",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos8",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos9",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasInternet",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canales",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasOperativas",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConflictoPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotal",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConectividadBruta",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Conectividad",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "GrupoConectividad",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PesoPersonal",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Categoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EstadoCategoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimGestionMunicipal": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Departamento",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Provincia",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Distrito",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TipoMunicipal",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoReferencia",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FechaPersonal",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SistemaRentas",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PagoWeb",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaTributaria",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaCatastro",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AreaCoactiva",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SinPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTributario",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotalDeclarado",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal1",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal2",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal3",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal4",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CanalBilleteraDigital",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos1",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos2",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos3",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos4",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos5",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos6",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos7",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos8",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos9",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasInternet",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canales",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasOperativas",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConflictoPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotal",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConectividadBruta",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Conectividad",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "GrupoConectividad",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PesoPersonal",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Categoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EstadoCategoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Municipalidad",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ClaveMunicipioAno",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TieneRENAMU",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos10",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimMunicipalidad": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SEC_EJEC",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Municipalidad",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Departamento",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Provincia",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Distrito",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoReferencia",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Categoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EstadoCategoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PresenteRENAMU2022",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "DimRubro": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Rubro",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Nombre",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactPredialAnual": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SEC_EJEC",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoAplicacion",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Periodo",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Corte",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Formulario",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesReportados",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorte",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Definicion",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactPredialIntegrado": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Departamento",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Provincia",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Distrito",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TipoMunicipal",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoReferencia",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FechaPersonal",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SistemaRentas",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PagoWeb",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaTributaria",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaCatastro",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AreaCoactiva",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SinPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTributario",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotalDeclarado",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal1",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal2",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal3",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal4",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CanalBilleteraDigital",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos1",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos2",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos3",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos4",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos5",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos6",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos7",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos8",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos9",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasInternet",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canales",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasOperativas",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConflictoPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotal",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConectividadBruta",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Conectividad",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "GrupoConectividad",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PesoPersonal",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PIM",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Caja",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CajaSiafTotal",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteCaja",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FilasOrigen",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCortePresupuesto",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Emision",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Afectos",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoOrdinario",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoCoactivo",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CompletoEMISION",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DefinicionEMISION",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CompletoRECAUDACION",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DefinicionRECAUDACION",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CompletoSALDOS",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DefinicionSALDOS",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Categoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EstadoCategoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CobranzaActual",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CobranzaAnterior",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Coactiva",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Saldo",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "OrdinariaActual",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ejecucion",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CobroEmisionInicial",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Carga",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TotalCobranza",
+        "type": "decimal(26,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DiferenciaFuentes",
+        "type": "decimal(27,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I01",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I02",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I03",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I04",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I05",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I07",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I08",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I09",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I10",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ElegibleBasico",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible01",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible02",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible03",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible04",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible05",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible06",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible07",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible08",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible09",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible10",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible11",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible12",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible13",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible14",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible15",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible16",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "RevisarCobroMayorEmision",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MotivoNoBasico",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EsParcial",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ClaveMunicipioAno",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TieneRENAMU",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos10",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactPredialIntegrado2022": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Departamento",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Provincia",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Distrito",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TipoMunicipal",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoReferencia",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FechaPersonal",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SistemaRentas",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PagoWeb",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaTributaria",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AsistenciaCatastro",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AreaCoactiva",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SinPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTributario",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotalDeclarado",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal1",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal2",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal3",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canal4",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos1",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos2",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos3",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos4",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos5",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos6",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos7",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos8",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos9",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasInternet",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_ingest_ts",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Canales",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ComputadorasOperativas",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConflictoPersonal",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PersonalTotal",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ConectividadBruta",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Conectividad",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "GrupoConectividad",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PesoPersonal",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PIM",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Caja",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FilasOrigen",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ejecutoras",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DetallesPredial",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Emision",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Afectos",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoOrdinario",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoCoactivo",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Categoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "EstadoCategoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CobranzaActual",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CobranzaAnterior",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Coactiva",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Saldo",
+        "type": "decimal(25,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "OrdinariaActual",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ejecucion",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CobroEmisionInicial",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Carga",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "TotalCobranza",
+        "type": "decimal(26,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DiferenciaFuentes",
+        "type": "decimal(27,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I01",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I02",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I03",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I04",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I05",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I07",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I08",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I09",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "I10",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ElegibleBasico",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible01",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible02",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible03",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible04",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible05",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible06",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible07",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible08",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible09",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible10",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible11",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible12",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible13",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible14",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible15",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Elegible16",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "RevisarCobroMayorEmision",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MotivoNoBasico",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactPresupuesto": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SEC_EJEC",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Fuente",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Rubro",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Generica",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PIA",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PIM",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactRecaudacion": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Mes",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SEC_EJEC",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Fuente",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Rubro",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Generica",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Fecha",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Recaudado",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactSaldosPredial": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SEC_EJEC",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnoAplicacion",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Periodo",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Corte",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Formulario",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesReportados",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorte",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Definicion",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoOrdinario",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoCoactivo",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactSiafPredial": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PIM",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Caja",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CajaSiafTotal",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteCaja",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FilasOrigen",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCortePresupuesto",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ClaveMunicipioAno",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactSiafPredial2022": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PIM",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Caja",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "FilasOrigen",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ejecutoras",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DetallesPredial",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "_source_file",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactSismeprePredial": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Emision",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Afectos",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoOrdinario",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoCoactivo",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CompletoEMISION",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DefinicionEMISION",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CompletoRECAUDACION",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DefinicionRECAUDACION",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesCorteSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "MesesSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "CompletoSALDOS",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "DefinicionSALDOS",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ClaveMunicipioAno",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "FactSismeprePredial2022": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "UBIGEO",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "ActualCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorOrdinaria",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AnteriorCoactiva",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoRECAUDACION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Emision",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Afectos",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoEMISION",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoOrdinario",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "SaldoCoactivo",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "AplicacionSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "PeriodoSALDOS",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Ano",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "ingreso_categoria_anio": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "categoria",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "recaudado",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "pia",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "pim",
+        "type": "decimal(24,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "anio",
+        "type": "integer",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  }
+}

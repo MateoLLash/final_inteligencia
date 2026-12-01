@@ -1,11 +1,11 @@
 {
-  "estado": "CALCULOS_Y_FIGURAS_VALIDADOS_RENDER_DESKTOP_PENDIENTE",
-  "modelo": "Predial2022",
+  "estado": "VALIDADO_MOTOR_Y_DATOS_PENDIENTE_REVISION_VISUAL",
+  "modelo": "PredialMunicipalMultianual",
   "fuente": "Gold Parquet local",
-  "tablas": 20,
-  "medidas": 87,
+  "tablas": 24,
+  "medidas": 91,
   "paginas": 6,
-  "visuales": 140,
+  "visuales": 139,
   "nativos": [
     "card",
     "clusteredBarChart",
@@ -22,30 +22,28 @@
     "Cobertura ignora filtros de capacidad y conserva filtros territoriales/categoría.",
     "Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo."
   ],
-  "gold_visible": 15,
-  "auxiliares_ocultas": 5,
-  "calculo_nativo": {
-    "medidas": 87,
-    "errores": 0,
-    "estado": "CORRECTO"
-  },
-  "contraste_independiente": {
-    "comparaciones": 60,
-    "estado": "CORRECTO"
-  },
-  "revision_estatica": {
-    "pruebas": 969,
-    "estado": "CORRECTO"
-  },
-  "pruebas_figuras": {
-    "escenarios": [
-      "Nacional",
-      "Lima",
-      "UnMunicipio"
-    ],
-    "casos": 9,
-    "estado": "CORRECTO"
-  },
-  "figuras_svg": 6,
-  "revision_visual_desktop": "PENDIENTE_CONFIRMAR_AL_REABRIR"
+  "anos_paginas_1_2": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "anos_paginas_3_6": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "revision_estatica": 1263,
+  "comparaciones_independientes_datos": 718227,
+  "comparaciones_dax_multianual": 380,
+  "comparaciones_dax_regresion_2022": 60,
+  "limite": "2026 parcial: caja junio, PIM reportado noviembre; sin saldo compatible para I08. Revision visual Desktop pendiente."
 }

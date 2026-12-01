@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cartera municipal · los saldos corresponden a un corte, no se acumulan entre años'"
+                  "Value": "'Cartera municipal · saldos y recuperación según datos disponibles'"
                 }
               }
             },
@@ -190,13 +190,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO"
             },
             {
@@ -204,13 +204,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Municipalidad"
             },
             {
@@ -218,13 +218,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I08 Saldo sobre caja"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I08 Saldo sobre caja",
+              "queryRef": "FactPredialIntegrado.I08 Saldo sobre caja",
               "nativeQueryRef": "Saldo / caja (%)"
             },
             {
@@ -232,13 +232,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I09 Recuperación anterior por caja"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I09 Recuperación anterior por caja",
+              "queryRef": "FactPredialIntegrado.I09 Recuperación anterior por caja",
               "nativeQueryRef": "Recuperación (%)"
             },
             {
@@ -246,13 +246,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mediana peso coactivo"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mediana peso coactivo",
+              "queryRef": "FactPredialIntegrado.Mediana peso coactivo",
               "nativeQueryRef": "Coactiva (%)"
             },
             {
@@ -260,13 +260,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Saldo millones"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Saldo millones",
+              "queryRef": "FactPredialIntegrado.Saldo millones",
               "nativeQueryRef": "Saldo (S/ M)"
             }
           ]
@@ -279,7 +279,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "FactPredialIntegrado2022"
+                    "Entity": "FactPredialIntegrado"
                   }
                 },
                 "Property": "I08 Saldo sobre caja"
@@ -467,15 +467,15 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "9065e6f9-9cc1-5c9d-9cc6-c4340acc68c6",
+        "name": "d8e38a89-2dc3-5584-a01c-942aabf563ac",
         "field": {
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "FactPredialIntegrado2022"
+                "Entity": "FactPredialIntegrado"
               }
             },
-            "Property": "I08 Saldo sobre caja"
+            "Property": "Hay datos de cartera"
           }
         },
         "type": "Advanced",
@@ -484,7 +484,7 @@
           "From": [
             {
               "Name": "m",
-              "Entity": "FactPredialIntegrado2022",
+              "Entity": "FactPredialIntegrado",
               "Type": 0
             }
           ],
@@ -502,7 +502,7 @@
                               "Source": "m"
                             }
                           },
-                          "Property": "I08 Saldo sobre caja"
+                          "Property": "Hay datos de cartera"
                         }
                       },
                       "Right": {

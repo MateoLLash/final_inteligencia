@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "GrupoArea"
                 }
               },
-              "queryRef": "DimGestion2022.GrupoArea",
+              "queryRef": "DimGestionMunicipal.GrupoArea",
               "nativeQueryRef": "Área coactiva",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I09 Recuperación anterior por caja"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I09 Recuperación anterior por caja",
+              "queryRef": "FactPredialIntegrado.I09 Recuperación anterior por caja",
               "nativeQueryRef": "I09 Recuperación anterior por caja"
             }
           ]

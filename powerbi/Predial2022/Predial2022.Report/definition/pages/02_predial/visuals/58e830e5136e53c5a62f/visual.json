@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "58e830e5136e53c5a62f",
   "position": {
-    "x": 828,
+    "x": 1117,
     "y": 112,
     "z": 17,
     "height": 104,
@@ -58,7 +58,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F3B34C'"
+                      "Value": "'#ED786B'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Contribuyentes · reportados'"
+                  "Value": "'Municipalidades · I03'"
                 }
               }
             },
@@ -177,14 +177,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "Afectos reportados"
+                  "Property": "n indicador 03"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Afectos reportados",
-              "nativeQueryRef": "Afectos reportados"
+              "queryRef": "FactPredialIntegrado.n indicador 03",
+              "nativeQueryRef": "n indicador 03"
             }
           ]
         }

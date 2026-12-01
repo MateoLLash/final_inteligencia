@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "11e7b71107885199b10b",
   "position": {
-    "x": 250,
-    "y": 844,
+    "x": 20,
+    "y": 718,
     "z": 14,
-    "height": 28,
-    "width": 800,
+    "height": 112,
+    "width": 190,
     "tabOrder": 14
   },
   "visual": {
@@ -113,10 +113,10 @@
               {
                 "textRuns": [
                   {
-                    "value": "SIAF · SISMEPRE · RENAMU  |  Ejercicio 2022 · Personal al 31/03/2022",
+                    "value": "El saldo es una foto de la deuda.\n\nNo se suma como si fuera un flujo anual.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "11pt",
                       "color": "#65778C",
                       "fontWeight": "normal"
                     }

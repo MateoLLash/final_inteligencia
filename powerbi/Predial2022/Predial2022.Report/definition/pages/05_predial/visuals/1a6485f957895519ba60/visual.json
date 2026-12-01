@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I11 Brecha Carga"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I11 Brecha Carga",
+              "queryRef": "FactPredialIntegrado.I11 Brecha Carga",
               "nativeQueryRef": "I11 Brecha Carga"
             }
           ]

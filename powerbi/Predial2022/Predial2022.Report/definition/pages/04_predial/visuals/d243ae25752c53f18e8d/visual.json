@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I08 Saldo sobre caja"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I08 Saldo sobre caja",
+              "queryRef": "FactPredialIntegrado.I08 Saldo sobre caja",
               "nativeQueryRef": "I08 Saldo sobre caja"
             }
           ]

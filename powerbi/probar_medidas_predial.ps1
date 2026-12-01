@@ -20,7 +20,7 @@ function Invoke-Dax([string]$query) {
 }
 try {
     $bim=Get-Content (Join-Path $root 'powerbi/Predial2022/Predial2022.SemanticModel/model.bim') -Raw -Encoding UTF8 | ConvertFrom-Json
-    $measures=@(($bim.model.tables | Where-Object name -eq FactPredialIntegrado2022).measures)
+    $measures=@(($bim.model.tables | Where-Object name -eq FactPredialIntegrado).measures)
     $results=[ordered]@{};$errors=@()
     foreach($m in $measures) {
         try {$row=Invoke-Dax ('EVALUATE ROW("Valor", ['+$m.name+'])');$results[$m.name]=$row[0].'[Valor]'}
@@ -31,10 +31,10 @@ try {
         $q='EVALUATE CALCULATETABLE(ROW("n10",[n indicador 10],"n11",[n indicador 11],"n12",[n indicador 12],"I10",[I10 Brecha por área],"I11",[I11 Brecha Carga],"I12",[I12 Brecha conectividad]), TREATAS({"'+$level+'"},TramoRecaudacion[Nivel]))'
         try {$scopes[$level]=Invoke-Dax $q} catch {$errors+=@{contexto=$level;error=$_.Exception.Message}}
     }
-    $coverage=Invoke-Dax 'EVALUATE CALCULATETABLE(ROW("Universo",[Universo municipal],"Elegibles",[n básico sin filtro de capacidad],"Cobertura",[I14 Cobertura utilizable]), TREATAS({"Con pago web"},DimGestion2022[GrupoWeb]))'
-    $groups=Invoke-Dax 'EVALUATE SUMMARIZECOLUMNS(DimGestion2022[GrupoWeb],"n",[n indicador 06],"cumplen",[n cumple referencias],"I06",[I06 Cumplimiento según web])'
-    $priorizar=Invoke-Dax 'EVALUATE FILTER(SUMMARIZECOLUMNS(DimGestion2022[UBIGEO],"Priorizar",[Priorizar municipio]),[Priorizar]=1)'
-    $i13=Invoke-Dax 'EVALUATE SUMMARIZECOLUMNS(DimGestion2022[Categoria],"Brecha",[I13 Brecha sistema por tramo])'
+    $coverage=Invoke-Dax 'EVALUATE CALCULATETABLE(ROW("Universo",[Universo municipal],"Elegibles",[n básico sin filtro de capacidad],"Cobertura",[I14 Cobertura utilizable]), TREATAS({"Con pago web"},DimGestionMunicipal[GrupoWeb]))'
+    $groups=Invoke-Dax 'EVALUATE SUMMARIZECOLUMNS(DimGestionMunicipal[GrupoWeb],"n",[n indicador 06],"cumplen",[n cumple referencias],"I06",[I06 Cumplimiento según web])'
+    $priorizar=Invoke-Dax 'EVALUATE FILTER(SUMMARIZECOLUMNS(DimGestionMunicipal[UBIGEO],"Priorizar",[Priorizar municipio]),[Priorizar]=1)'
+    $i13=Invoke-Dax 'EVALUATE SUMMARIZECOLUMNS(DimGestionMunicipal[Categoria],"Brecha",[I13 Brecha sistema por tramo])'
     $tableCounts=[ordered]@{}
     foreach($t in $bim.model.tables | Where-Object { -not $_.isHidden }) {
         $q="EVALUATE ROW(""Filas"", COUNTROWS('"+$t.name+"'))"

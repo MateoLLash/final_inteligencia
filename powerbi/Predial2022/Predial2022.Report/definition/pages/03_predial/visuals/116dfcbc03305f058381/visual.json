@@ -190,13 +190,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO"
             },
             {
@@ -204,13 +204,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Municipalidad"
             },
             {
@@ -218,13 +218,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I05 Diferencia relativa entre fuentes"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I05 Diferencia relativa entre fuentes",
+              "queryRef": "FactPredialIntegrado.I05 Diferencia relativa entre fuentes",
               "nativeQueryRef": "Diferencia fuentes (%)"
             },
             {
@@ -232,13 +232,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Recaudado millones"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Recaudado millones",
+              "queryRef": "FactPredialIntegrado.Recaudado millones",
               "nativeQueryRef": "SIAF (S/ M)"
             },
             {
@@ -246,13 +246,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Señal de revisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Señal de revisión",
+              "queryRef": "FactPredialIntegrado.Señal de revisión",
               "nativeQueryRef": "Señal de revisión"
             }
           ]
@@ -265,7 +265,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "FactPredialIntegrado2022"
+                    "Entity": "FactPredialIntegrado"
                   }
                 },
                 "Property": "I05 Diferencia relativa entre fuentes"
@@ -458,7 +458,7 @@
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "FactPredialIntegrado2022"
+                "Entity": "FactPredialIntegrado"
               }
             },
             "Property": "I05 Diferencia relativa entre fuentes"
@@ -470,7 +470,7 @@
           "From": [
             {
               "Name": "m",
-              "Entity": "FactPredialIntegrado2022",
+              "Entity": "FactPredialIntegrado",
               "Type": 0
             }
           ],

@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Categoria"
                 }
               },
-              "queryRef": "DimGestion2022.Categoria",
+              "queryRef": "DimGestionMunicipal.Categoria",
               "nativeQueryRef": "Categoría",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I01 Brecha ejecución y cobro"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I01 Brecha ejecución y cobro",
+              "queryRef": "FactPredialIntegrado.I01 Brecha ejecución y cobro",
               "nativeQueryRef": "I01 Brecha ejecución y cobro"
             }
           ]

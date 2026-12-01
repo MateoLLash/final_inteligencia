@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "66aacb61fad158a0b983",
   "position": {
-    "x": 920,
-    "y": 238,
+    "x": 250,
+    "y": 578,
     "z": 20,
-    "height": 320,
-    "width": 470,
+    "height": 253,
+    "width": 1140,
     "tabOrder": 20
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "tableEx",
     "visualContainerObjects": {
       "background": [
         {
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Recaudado y PIM por afecto · S/'"
+                  "Value": "'Detalle municipal · recaudado y presupuesto por contribuyente'"
                 }
               }
             },
@@ -165,179 +165,154 @@
             }
           }
         }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'None'"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true,
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
+                    }
+                  },
+                  "Property": "UBIGEO"
+                }
+              },
+              "queryRef": "DimGestionMunicipal.UBIGEO",
+              "nativeQueryRef": "UBIGEO"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimGestionMunicipal"
+                    }
+                  },
+                  "Property": "Distrito"
+                }
+              },
+              "queryRef": "DimGestionMunicipal.Distrito",
+              "nativeQueryRef": "Municipalidad"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Categoria"
                 }
               },
-              "queryRef": "DimGestion2022.Categoria",
-              "nativeQueryRef": "Categoría",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
+              "queryRef": "DimGestionMunicipal.Categoria",
+              "nativeQueryRef": "Categoría"
+            },
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I03 Recaudado por afecto"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I03 Recaudado por afecto",
-              "nativeQueryRef": "I03 · recaudado por afecto"
+              "queryRef": "FactPredialIntegrado.I03 Recaudado por afecto",
+              "nativeQueryRef": "I03 · S/ por afecto"
             },
             {
               "field": {
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I04 PIM por afecto"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I04 PIM por afecto",
+              "queryRef": "FactPredialIntegrado.I04 PIM por afecto",
               "nativeQueryRef": "I04 · PIM por afecto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPredialIntegrado"
+                    }
+                  },
+                  "Property": "n indicador 03"
+                }
+              },
+              "queryRef": "FactPredialIntegrado.n indicador 03",
+              "nativeQueryRef": "Municipios válidos"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FactPredialIntegrado"
+                  }
+                },
+                "Property": "I03 Recaudado por afecto"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
     "objects": {
-      "categoryAxis": [
+      "columnHeaders": [
         {
           "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
-            "labelColor": {
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#65778C'"
+                      "Value": "'#FFFFFF'"
                     }
                   }
                 }
               }
             },
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
-            "labelColor": {
+            "backColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#65778C'"
+                      "Value": "'#142B49'"
                     }
                   }
-                }
-              }
-            },
-            "labelDisplayUnits": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
-                }
-              }
-            },
-            "gridlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#E9EFF5'"
-                    }
-                  }
-                }
-              }
-            },
-            "showAxisTitle": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
                 }
               }
             },
@@ -348,7 +323,34 @@
                 }
               }
             },
-            "color": {
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontColorPrimary": {
               "solid": {
                 "color": {
                   "expr": {
@@ -359,68 +361,101 @@
                 }
               }
             },
-            "labelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
+            "fontColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#20334D'"
+                    }
+                  }
                 }
               }
             },
-            "labelDisplayUnits": {
+            "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "11D"
+                }
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F0F5F9'"
+                    }
+                  }
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ],
-      "dataPoint": [
+      "grid": [
         {
           "properties": {
-            "fill": {
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "gridHorizontal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridHorizontalColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#00A79D'"
+                      "Value": "'#E1E8F0'"
                     }
                   }
                 }
               }
-            }
-          },
-          "selector": {
-            "metadata": "FactPredialIntegrado2022.I03 Recaudado por afecto"
-          }
-        },
-        {
-          "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#4E75D9'"
-                    }
-                  }
+            },
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "7D"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "FactPredialIntegrado2022.I04 PIM por afecto"
           }
         }
       ],
-      "plotArea": [
+      "total": [
         {
           "properties": {
-            "transparency": {
+            "totals": {
               "expr": {
                 "Literal": {
-                  "Value": "100D"
+                  "Value": "false"
                 }
               }
             }
@@ -428,5 +463,61 @@
         }
       ]
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a7ab567c-3df3-5631-ae2d-e977303abb9d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FactPredialIntegrado"
+              }
+            },
+            "Property": "I03 Recaudado por afecto"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "m",
+              "Entity": "FactPredialIntegrado",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "Comparison": {
+                      "ComparisonKind": 0,
+                      "Left": {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "I03 Recaudado por afecto"
+                        }
+                      },
+                      "Right": {
+                        "Literal": {
+                          "Value": "null"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

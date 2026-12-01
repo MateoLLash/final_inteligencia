@@ -3,10 +3,10 @@
   "name": "3fb87dc6b4e05d1ea693",
   "position": {
     "x": 20,
-    "y": 638,
+    "y": 600,
     "z": 12,
-    "height": 155,
-    "width": 190,
+    "height": 30,
+    "width": 195,
     "tabOrder": 12
   },
   "visual": {
@@ -113,12 +113,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Comparamos perfiles de gestión.\n\nLas diferencias observadas no prueban causalidad.",
+                    "value": "CLAVE DE LECTURA",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "11pt",
-                      "color": "#65778C",
-                      "fontWeight": "normal"
+                      "fontSize": "10pt",
+                      "color": "#00A79D",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

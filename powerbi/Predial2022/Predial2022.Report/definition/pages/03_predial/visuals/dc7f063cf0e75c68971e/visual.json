@@ -3,9 +3,9 @@
   "name": "dc7f063cf0e75c68971e",
   "position": {
     "x": 20,
-    "y": 298,
+    "y": 272,
     "z": 8,
-    "height": 78,
+    "height": 68,
     "width": 190,
     "tabOrder": 8
   },
@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Municipalidad"
                 }
               },
-              "queryRef": "DimGestion2022.Municipalidad",
+              "queryRef": "DimGestionMunicipal.Municipalidad",
               "nativeQueryRef": "Municipalidad",
               "active": true
             }

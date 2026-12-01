@@ -31,12 +31,12 @@
                     "I09 Recuperación anterior por caja":  34.0910430064713,
                     "Mediana ejecución PIM":  99.295957267950968,
                     "Mediana cobro emisión":  47.1488973670971,
-                    "Recaudado millones":  2387.9346532799964,
+                    "Recaudado millones":  2387.93465328,
                     "PIM millones":  2436.341564,
-                    "Emisión millones":  2629.5849216900019,
-                    "Saldo millones":  7788.1593172500015,
-                    "Cobranza corriente millones":  1696.2013708299983,
-                    "Recuperación anterior millones":  569.80705582999883,
+                    "Emisión millones":  2629.5849216900006,
+                    "Saldo millones":  7788.1593172499979,
+                    "Cobranza corriente millones":  1696.2013708299994,
+                    "Recuperación anterior millones":  569.80705582999985,
                     "Afectos reportados":  5838056,
                     "Umbral cobro para web":  47.1488973670971,
                     "n cumple referencias":  111,
@@ -87,7 +87,11 @@
                     "Corte recaudación 12 superior":  1889272.5299999998,
                     "Carga comparada SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Crect%20x=\u002720\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(255,242,239)\u0027/%3E%3Crect%20x=\u0027230\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(239,243,255)\u0027/%3E%3Ctext%20x=\u002735\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECarga%20alta%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECarga%20baja%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E41.9%25%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E49.0%25%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20211%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20212%3C/text%3E%3Crect%20x=\u002720\u0027%20y=\u0027112\u0027%20width=\u0027400\u0027%20height=\u002752\u0027%20rx=\u002722\u0027%20fill=\u0027rgb(243,246,250)\u0027/%3E%3Cline%20x1=\u002740\u0027%20y1=\u0027138\u0027%20x2=\u0027400\u0027%20y2=\u0027138\u0027%20stroke=\u0027rgb(220,229,239)\u0027%20stroke-width=\u00274\u0027/%3E%3Cline%20x1=\u0027191.01\u0027%20y1=\u0027138\u0027%20x2=\u0027216.34\u0027%20y2=\u0027138\u0027%20stroke=\u0027rgb(135,154,179)\u0027%20stroke-width=\u00275\u0027/%3E%3Ccircle%20cx=\u0027191.01\u0027%20cy=\u0027138\u0027%20r=\u002710\u0027%20fill=\u0027rgb(237,120,107)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ccircle%20cx=\u0027216.34\u0027%20cy=\u0027138\u0027%20r=\u002710\u0027%20fill=\u0027rgb(78,117,217)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ctext%20x=\u002740\u0027%20y=\u0027182\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E0%25%3C/text%3E%3Ctext%20x=\u0027400\u0027%20y=\u0027182\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E100%25%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027217\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002722\u0027%20font-weight=\u0027700\u0027%3E-7.0%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3ECobro%20/%20emisión:%20mediana%20de%20cada%20grupo%3C/text%3E%3C/g%3E%3C/svg%3E",
                     "Conectividad comparada SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Ctext%20x=\u0027120\u0027%20y=\u002723\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002716\u0027%20font-weight=\u0027600\u0027%3ECompleta%3C/text%3E%3Ctext%20x=\u0027320\u0027%20y=\u002723\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002716\u0027%20font-weight=\u0027600\u0027%3EParcial%3C/text%3E%3Ctext%20x=\u0027120\u0027%20y=\u002748\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20311%3C/text%3E%3Ctext%20x=\u0027320\u0027%20y=\u002748\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20159%3C/text%3E%3Cg%20fill=\u0027none\u0027%20stroke-width=\u002712\u0027%3E%3Ccircle%20cx=\u0027120\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(234,240,246)\u0027/%3E%3Ccircle%20cx=\u0027320\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(234,240,246)\u0027/%3E%3Ccircle%20cx=\u0027120\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(0,167,157)\u0027%20stroke-linecap=\u0027round\u0027%20transform=\u0027rotate(-90%20120%20133)\u0027%20stroke-dasharray=\u0027142.298%20296\u0027/%3E%3Ccircle%20cx=\u0027320\u0027%20cy=\u0027133\u0027%20r=\u002747\u0027%20stroke=\u0027rgb(78,117,217)\u0027%20stroke-linecap=\u0027round\u0027%20transform=\u0027rotate(-90%20320%20133)\u0027%20stroke-dasharray=\u0027126.922%20296\u0027/%3E%3C/g%3E%3Ctext%20x=\u0027120\u0027%20y=\u0027140\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002722\u0027%20font-weight=\u0027700\u0027%3E48.2%25%3C/text%3E%3Ctext%20x=\u0027320\u0027%20y=\u0027140\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002722\u0027%20font-weight=\u0027700\u0027%3E43.0%25%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027215\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002720\u0027%20font-weight=\u0027700\u0027%3E+5.2%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EArcos%20hasta%20100%25;%20cifras%20sin%20recortar%3C/text%3E%3C/g%3E%3C/svg%3E",
-                    "Peso personal comparado SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Crect%20x=\u002720\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(255,242,239)\u0027/%3E%3Crect%20x=\u0027230\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(239,243,255)\u0027/%3E%3Ctext%20x=\u002735\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EPeso%20alto%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EPeso%20bajo%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E46.1%25%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E46.5%25%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20209%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20210%3C/text%3E%3Crect%20x=\u002740\u0027%20y=\u0027123\u0027%20width=\u0027180\u0027%20height=\u002724\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(252,235,232)\u0027/%3E%3Crect%20x=\u0027220\u0027%20y=\u0027123\u0027%20width=\u0027180\u0027%20height=\u002724\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(227,245,242)\u0027/%3E%3Cline%20x1=\u0027220\u0027%20y1=\u0027113\u0027%20x2=\u0027220\u0027%20y2=\u0027157\u0027%20stroke=\u0027rgb(101,119,140)\u0027%20stroke-width=\u00272\u0027/%3E%3Cline%20x1=\u0027220\u0027%20y1=\u0027135\u0027%20x2=\u0027219.42\u0027%20y2=\u0027135\u0027%20stroke=\u0027rgb(237,120,107)\u0027%20stroke-width=\u00275\u0027/%3E%3Ccircle%20cx=\u0027219.42\u0027%20cy=\u0027135\u0027%20r=\u002710\u0027%20fill=\u0027rgb(237,120,107)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ctext%20x=\u002740\u0027%20y=\u0027178\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E-100%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027178\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E0%3C/text%3E%3Ctext%20x=\u0027400\u0027%20y=\u0027178\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E+100%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027214\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002724\u0027%20font-weight=\u0027700\u0027%20fill=\u0027rgb(237,120,107)\u0027%3E-0.3%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EBrecha%20=%20peso%20alto%20menos%20peso%20bajo;%20escala%20±100%20pp%3C/text%3E%3C/g%3E%3C/svg%3E"
+                    "Peso personal comparado SVG":  "data:image/svg+xml;utf8,%3Csvg%20xmlns=\u0027http://www.w3.org/2000/svg\u0027%20width=\u0027440\u0027%20height=\u0027270\u0027%20viewBox=\u00270%200%20440%20270\u0027%3E%3Crect%20width=\u0027440\u0027%20height=\u0027270\u0027%20rx=\u002716\u0027%20fill=\u0027white\u0027/%3E%3Cg%20font-family=\u0027Segoe%20UI\u0027%20fill=\u0027rgb(32,51,77)\u0027%3E%3Crect%20x=\u002720\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(255,242,239)\u0027/%3E%3Crect%20x=\u0027230\u0027%20y=\u00278\u0027%20width=\u0027190\u0027%20height=\u002787\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(239,243,255)\u0027/%3E%3Ctext%20x=\u002735\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EPeso%20alto%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002730\u0027%20font-size=\u002714\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EPeso%20bajo%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E46.1%25%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002757\u0027%20font-size=\u002723\u0027%20font-weight=\u0027700\u0027%3E46.5%25%3C/text%3E%3Ctext%20x=\u002735\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20209%3C/text%3E%3Ctext%20x=\u0027245\u0027%20y=\u002780\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3En%20=%20210%3C/text%3E%3Crect%20x=\u002740\u0027%20y=\u0027123\u0027%20width=\u0027180\u0027%20height=\u002724\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(252,235,232)\u0027/%3E%3Crect%20x=\u0027220\u0027%20y=\u0027123\u0027%20width=\u0027180\u0027%20height=\u002724\u0027%20rx=\u002712\u0027%20fill=\u0027rgb(227,245,242)\u0027/%3E%3Cline%20x1=\u0027220\u0027%20y1=\u0027113\u0027%20x2=\u0027220\u0027%20y2=\u0027157\u0027%20stroke=\u0027rgb(101,119,140)\u0027%20stroke-width=\u00272\u0027/%3E%3Cline%20x1=\u0027220\u0027%20y1=\u0027135\u0027%20x2=\u0027219.42\u0027%20y2=\u0027135\u0027%20stroke=\u0027rgb(237,120,107)\u0027%20stroke-width=\u00275\u0027/%3E%3Ccircle%20cx=\u0027219.42\u0027%20cy=\u0027135\u0027%20r=\u002710\u0027%20fill=\u0027rgb(237,120,107)\u0027%20stroke=\u0027white\u0027%20stroke-width=\u00273\u0027/%3E%3Ctext%20x=\u002740\u0027%20y=\u0027178\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E-100%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027178\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E0%3C/text%3E%3Ctext%20x=\u0027400\u0027%20y=\u0027178\u0027%20text-anchor=\u0027end\u0027%20font-size=\u002712\u0027%20fill=\u0027rgb(101,119,140)\u0027%3E+100%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027214\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002724\u0027%20font-weight=\u0027700\u0027%20fill=\u0027rgb(237,120,107)\u0027%3E-0.3%20pp%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027240\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EDiferencia%20de%20medianas;%20asociación,%20no%20causalidad%3C/text%3E%3Ctext%20x=\u0027220\u0027%20y=\u0027259\u0027%20text-anchor=\u0027middle\u0027%20font-size=\u002710\u0027%20fill=\u0027rgb(101,119,140)\u0027%3EBrecha%20=%20peso%20alto%20menos%20peso%20bajo;%20escala%20±100%20pp%3C/text%3E%3C/g%3E%3C/svg%3E",
+                    "Año seleccionado":  2022,
+                    "Hay datos de cartera":  1,
+                    "Cobertura I01 e I02":  "n I01: 469 · I02: 470",
+                    "Nota de periodo":  "2022 · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03."
                 },
     "errores":  [
 
@@ -133,13 +137,13 @@
                               },
     "gruposWeb":  [
                       {
-                          "DimGestion2022[GrupoWeb]":  "Sin pago web",
+                          "DimGestionMunicipal[GrupoWeb]":  "Sin pago web",
                           "[n]":  420,
                           "[cumplen]":  89,
                           "[I06]":  21.19047619047619
                       },
                       {
-                          "DimGestion2022[GrupoWeb]":  "Con pago web",
+                          "DimGestionMunicipal[GrupoWeb]":  "Con pago web",
                           "[n]":  49,
                           "[cumplen]":  22,
                           "[I06]":  44.897959183673471
@@ -147,291 +151,291 @@
                   ],
     "priorizar":  [
                       {
-                          "DimGestion2022[UBIGEO]":  "021809",
+                          "DimGestionMunicipal[UBIGEO]":  "120413",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "030602",
+                          "DimGestionMunicipal[UBIGEO]":  "140108",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "040204",
+                          "DimGestionMunicipal[UBIGEO]":  "120421",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "040206",
+                          "DimGestionMunicipal[UBIGEO]":  "190111",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "050104",
+                          "DimGestionMunicipal[UBIGEO]":  "150406",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "050501",
+                          "DimGestionMunicipal[UBIGEO]":  "150102",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "050601",
+                          "DimGestionMunicipal[UBIGEO]":  "250301",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "050906",
+                          "DimGestionMunicipal[UBIGEO]":  "050501",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "051102",
+                          "DimGestionMunicipal[UBIGEO]":  "120201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "060701",
+                          "DimGestionMunicipal[UBIGEO]":  "150703",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "060901",
+                          "DimGestionMunicipal[UBIGEO]":  "110201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "061001",
+                          "DimGestionMunicipal[UBIGEO]":  "081201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "061101",
+                          "DimGestionMunicipal[UBIGEO]":  "060901",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "080301",
+                          "DimGestionMunicipal[UBIGEO]":  "040206",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "081201",
+                          "DimGestionMunicipal[UBIGEO]":  "021809",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "081211",
+                          "DimGestionMunicipal[UBIGEO]":  "200301",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "090308",
+                          "DimGestionMunicipal[UBIGEO]":  "080301",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "100608",
+                          "DimGestionMunicipal[UBIGEO]":  "050601",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "100701",
+                          "DimGestionMunicipal[UBIGEO]":  "120301",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "110110",
+                          "DimGestionMunicipal[UBIGEO]":  "061001",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "110112",
+                          "DimGestionMunicipal[UBIGEO]":  "150810",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "110201",
+                          "DimGestionMunicipal[UBIGEO]":  "220701",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120201",
+                          "DimGestionMunicipal[UBIGEO]":  "130801",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120210",
+                          "DimGestionMunicipal[UBIGEO]":  "220914",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120301",
+                          "DimGestionMunicipal[UBIGEO]":  "230102",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120413",
+                          "DimGestionMunicipal[UBIGEO]":  "040204",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120421",
+                          "DimGestionMunicipal[UBIGEO]":  "061101",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120432",
+                          "DimGestionMunicipal[UBIGEO]":  "230301",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120701",
+                          "DimGestionMunicipal[UBIGEO]":  "200607",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "120806",
+                          "DimGestionMunicipal[UBIGEO]":  "100701",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "130103",
+                          "DimGestionMunicipal[UBIGEO]":  "030602",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "130105",
+                          "DimGestionMunicipal[UBIGEO]":  "211001",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "130106",
+                          "DimGestionMunicipal[UBIGEO]":  "160701",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "130201",
+                          "DimGestionMunicipal[UBIGEO]":  "051102",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "130704",
+                          "DimGestionMunicipal[UBIGEO]":  "220905",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "130801",
+                          "DimGestionMunicipal[UBIGEO]":  "110112",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "140108",
+                          "DimGestionMunicipal[UBIGEO]":  "150123",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "140120",
+                          "DimGestionMunicipal[UBIGEO]":  "160201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "150102",
+                          "DimGestionMunicipal[UBIGEO]":  "050104",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "150123",
+                          "DimGestionMunicipal[UBIGEO]":  "200606",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "150406",
+                          "DimGestionMunicipal[UBIGEO]":  "200706",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "150703",
+                          "DimGestionMunicipal[UBIGEO]":  "160501",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "150704",
+                          "DimGestionMunicipal[UBIGEO]":  "140120",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "150810",
+                          "DimGestionMunicipal[UBIGEO]":  "240105",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "151004",
+                          "DimGestionMunicipal[UBIGEO]":  "130704",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "151021",
+                          "DimGestionMunicipal[UBIGEO]":  "250201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "160113",
+                          "DimGestionMunicipal[UBIGEO]":  "090308",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "160201",
+                          "DimGestionMunicipal[UBIGEO]":  "130106",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "160501",
+                          "DimGestionMunicipal[UBIGEO]":  "220301",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "160701",
+                          "DimGestionMunicipal[UBIGEO]":  "120432",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "190111",
+                          "DimGestionMunicipal[UBIGEO]":  "120701",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "190112",
+                          "DimGestionMunicipal[UBIGEO]":  "151021",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "190113",
+                          "DimGestionMunicipal[UBIGEO]":  "110110",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "200301",
+                          "DimGestionMunicipal[UBIGEO]":  "130105",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "200606",
+                          "DimGestionMunicipal[UBIGEO]":  "160113",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "200607",
+                          "DimGestionMunicipal[UBIGEO]":  "130201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "200706",
+                          "DimGestionMunicipal[UBIGEO]":  "100608",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "211001",
+                          "DimGestionMunicipal[UBIGEO]":  "190113",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "220301",
+                          "DimGestionMunicipal[UBIGEO]":  "050906",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "220701",
+                          "DimGestionMunicipal[UBIGEO]":  "151004",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "220905",
+                          "DimGestionMunicipal[UBIGEO]":  "081211",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "220914",
+                          "DimGestionMunicipal[UBIGEO]":  "190112",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "230102",
+                          "DimGestionMunicipal[UBIGEO]":  "060701",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "230301",
+                          "DimGestionMunicipal[UBIGEO]":  "120806",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "240105",
+                          "DimGestionMunicipal[UBIGEO]":  "120210",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "250201",
+                          "DimGestionMunicipal[UBIGEO]":  "150704",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestion2022[UBIGEO]":  "250301",
+                          "DimGestionMunicipal[UBIGEO]":  "130103",
                           "[Priorizar]":  1
                       }
                   ],
     "brechasSistema":  [
                            {
-                               "DimGestion2022[Categoria]":  "E",
-                               "[Brecha]":  -10.413773646745739
+                               "DimGestionMunicipal[Categoria]":  "B",
+                               "[Brecha]":  -14.1939586684462
                            },
                            {
-                               "DimGestion2022[Categoria]":  "B",
-                               "[Brecha]":  -14.1939586684462
+                               "DimGestionMunicipal[Categoria]":  "E",
+                               "[Brecha]":  -10.413773646745739
                            }
                        ],
     "filasGold":  {
-                      "DimGestion2022":  {
-                                             "[Filas]":  1874
-                                         },
-                      "FactPredialIntegrado2022":  {
-                                                       "[Filas]":  1874
-                                                   },
+                      "DimGestionMunicipal":  {
+                                                  "[Filas]":  18909
+                                              },
+                      "FactPredialIntegrado":  {
+                                                   "[Filas]":  18909
+                                               },
                       "DimAno":  {
                                      "[Filas]":  18
                                  },
@@ -444,6 +448,9 @@
                       "DimGenerica":  {
                                           "[Filas]":  9
                                       },
+                      "DimGestion2022":  {
+                                             "[Filas]":  1874
+                                         },
                       "DimMunicipalidad":  {
                                                "[Filas]":  1894
                                            },
@@ -453,6 +460,9 @@
                       "FactPredialAnual":  {
                                                "[Filas]":  8763
                                            },
+                      "FactPredialIntegrado2022":  {
+                                                       "[Filas]":  1874
+                                                   },
                       "FactPresupuesto":  {
                                               "[Filas]":  421897
                                           },
@@ -462,8 +472,14 @@
                       "FactSaldosPredial":  {
                                                 "[Filas]":  7354
                                             },
+                      "FactSiafPredial":  {
+                                              "[Filas]":  15662
+                                          },
                       "FactSiafPredial2022":  {
                                                   "[Filas]":  1567
+                                              },
+                      "FactSismeprePredial":  {
+                                                  "[Filas]":  7860
                                               },
                       "FactSismeprePredial2022":  {
                                                       "[Filas]":  836

@@ -3,9 +3,9 @@
   "name": "24d36f42830f558bb764",
   "position": {
     "x": 20,
-    "y": 205,
+    "y": 192,
     "z": 7,
-    "height": 78,
+    "height": 68,
     "width": 190,
     "tabOrder": 7
   },
@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Provincia"
                 }
               },
-              "queryRef": "DimGestion2022.Provincia",
+              "queryRef": "DimGestionMunicipal.Provincia",
               "nativeQueryRef": "Provincia",
               "active": true
             }

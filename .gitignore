@@ -1,6 +1,7 @@
 # Datos originales: se distribuyen en el paquete descargable de Bronze.
 /medallion/bronze/**/*.csv
 /distribucion/
+/entradas/RENAMU/
 
 # Estado local, dependencias y archivos temporales.
 **/.pbi/

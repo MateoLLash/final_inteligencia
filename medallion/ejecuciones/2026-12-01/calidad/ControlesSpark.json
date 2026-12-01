@@ -1,0 +1,117 @@
+[
+  {
+    "regla": "SISMEPRE_REFERENCIA_INDEPENDIENTE",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_SISMEPRE_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": "7860 filas / 7860 claves"
+  },
+  {
+    "regla": "CLASIFICADOR_PREDIAL_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "COBERTURA_SIAF_2018",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2019",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2020",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2021",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2022",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2023",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2024",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2025",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 12 / SIS 12"
+  },
+  {
+    "regla": "COBERTURA_SIAF_2026",
+    "resultado": "CUMPLE",
+    "detalle": "SIAF 11 / SIS 6"
+  },
+  {
+    "regla": "PK_SIAF_PREDIAL_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": "15662 filas / 15662 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2022",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2023",
+    "resultado": "CUMPLE",
+    "detalle": "1891 filas / 1891 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2024",
+    "resultado": "CUMPLE",
+    "detalle": "1891 filas / 1891 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2025",
+    "resultado": "CUMPLE",
+    "detalle": "1891 filas / 1891 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2026",
+    "resultado": "CUMPLE",
+    "detalle": "1892 filas / 1892 claves"
+  },
+  {
+    "regla": "UBIGEO_RENAMU_CON_REFERENCIA",
+    "resultado": "CUMPLE",
+    "detalle": "Los nuevos municipios sin categoría deben conservarse; nunca se imputan categorías."
+  },
+  {
+    "regla": "PK_INTEGRADO_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": "18909 filas / 18909 claves"
+  },
+  {
+    "regla": "PK_DIM_GESTION_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": "18909 filas / 18909 claves"
+  },
+  {
+    "regla": "CLAVES_MUNICIPIO_ANO",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "REGRESION_EXACTA_2022",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  }
+]

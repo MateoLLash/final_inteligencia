@@ -1,4 +1,4 @@
-﻿param([string]$Server='localhost:64667',[string]$Database='Predial2022_Validacion_Codex')
+﻿param([string]$Server='localhost:64667',[string]$Database='Predial2022_Validacion_Codex',[int]$Year=2022)
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot -Parent
 $out=Join-Path $root 'calidad/powerbi_predial/figuras_capacidad'
@@ -6,10 +6,11 @@ New-Item -ItemType Directory -Path $out -Force | Out-Null
 Add-Type -Path 'C:/Users/MATEO/.cache/codex-analysis/powerbi-sdk/microsoft.analysisservices.adomdclient.retail.amd64/19.84.1/lib/net45/Microsoft.AnalysisServices.AdomdClient.dll'
 $cn=New-Object Microsoft.AnalysisServices.AdomdClient.AdomdConnection("Data Source=$Server;Initial Catalog=$Database")
 $cn.Open()
+if($Year -ne 2022){$out=Join-Path $root ('calidad/powerbi_predial/figuras_capacidad/'+$Year);New-Item -ItemType Directory -Path $out -Force | Out-Null}
 $scenarios=@{
     Nacional=''
-    Lima=', TREATAS({"LIMA"}, DimGestion2022[Departamento]), TREATAS({"LIMA"}, DimGestion2022[Provincia])'
-    UnMunicipio=', TOPN(1, ALL(DimGestion2022), DimGestion2022[UBIGEO], ASC)'
+    Lima=', TREATAS({"LIMA"}, DimGestionMunicipal[Departamento]), TREATAS({"LIMA"}, DimGestionMunicipal[Provincia])'
+    UnMunicipio=', TOPN(1, ALL(DimGestionMunicipal), DimGestionMunicipal[UBIGEO], ASC)'
 }
 $names=@('Carga comparada SVG','Conectividad comparada SVG','Peso personal comparado SVG')
 $checks=@()
@@ -17,7 +18,7 @@ try {
     foreach($scenario in $scenarios.Keys) {
         foreach($name in $names) {
             $cmd=$cn.CreateCommand()
-            $cmd.CommandText='EVALUATE CALCULATETABLE(ROW("SVG", ['+$name+'])'+$scenarios[$scenario]+')'
+            $cmd.CommandText='EVALUATE CALCULATETABLE(ROW("SVG", ['+$name+'])'+', TREATAS({'+$Year+'}, DimAno[Ano])'+$scenarios[$scenario]+')'
             $reader=$cmd.ExecuteReader()
             try {
                 if(-not $reader.Read()){throw 'No se obtuvo figura'}

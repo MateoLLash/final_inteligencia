@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I05 Diferencia relativa entre fuentes"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I05 Diferencia relativa entre fuentes",
+              "queryRef": "FactPredialIntegrado.I05 Diferencia relativa entre fuentes",
               "nativeQueryRef": "I05 Diferencia relativa entre fuentes"
             }
           ]

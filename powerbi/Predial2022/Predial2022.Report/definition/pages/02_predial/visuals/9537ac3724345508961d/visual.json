@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Provincia"
                 }
               },
-              "queryRef": "DimGestion2022.Provincia",
+              "queryRef": "DimGestionMunicipal.Provincia",
               "nativeQueryRef": "Provincia",
               "active": true
             }

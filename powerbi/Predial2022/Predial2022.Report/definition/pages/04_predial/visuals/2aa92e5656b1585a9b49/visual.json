@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "GrupoArea"
                 }
               },
-              "queryRef": "DimGestion2022.GrupoArea",
+              "queryRef": "DimGestionMunicipal.GrupoArea",
               "nativeQueryRef": "Área coactiva",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mediana peso coactivo"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mediana peso coactivo",
+              "queryRef": "FactPredialIntegrado.Mediana peso coactivo",
               "nativeQueryRef": "Mediana peso coactivo"
             }
           ]
@@ -214,13 +214,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "n indicador 10"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n indicador 10",
+              "queryRef": "FactPredialIntegrado.n indicador 10",
               "nativeQueryRef": "n indicador 10"
             }
           ]

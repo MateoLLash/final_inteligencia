@@ -16,8 +16,8 @@ def main():
     with zipfile.ZipFile(target, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=3, allowZip64=True) as archive:
         for i, source in enumerate(fuentes, 1):
             path = (ROOT/source['Bronze']).resolve()
-            if not path.is_relative_to(ROOT.resolve()):
-                raise ValueError('Fuente fuera del proyecto')
+            try:path.relative_to(ROOT.resolve())
+            except ValueError:raise ValueError('Fuente fuera del proyecto')
             if path.stat().st_size != source['Bytes']:
                 raise ValueError('Tamaño inesperado: '+source['Fuente'])
             digest = hashlib.sha256()
@@ -35,8 +35,10 @@ def main():
         failed = archive.testzip()
         if failed:
             raise ValueError('ZIP corrupto: '+failed)
+    digest=hashlib.sha256()
     with target.open('rb') as stream:
-        sha = hashlib.file_digest(stream, 'sha256').hexdigest()
+        while chunk := stream.read(4*1024*1024):digest.update(chunk)
+    sha=digest.hexdigest()
     result = {'archivo':target.name,'bytes':target.stat().st_size,'sha256':sha,'fuentes':len(manifest),'estado':'VERIFICADO'}
     (OUT/'Fuentes_Bronze.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps(result, ensure_ascii=False), flush=True)

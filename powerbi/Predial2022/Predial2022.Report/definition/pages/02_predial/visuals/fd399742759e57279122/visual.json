@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Categoría'"
+                  "Value": "'Categoría (referencia)'"
                 }
               }
             },
@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Categoria"
                 }
               },
-              "queryRef": "DimGestion2022.Categoria",
+              "queryRef": "DimGestionMunicipal.Categoria",
               "nativeQueryRef": "Categoria",
               "active": true
             }

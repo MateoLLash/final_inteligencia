@@ -64,8 +64,9 @@ def ratio(a, b, scale=100):
 
 
 # %% 2. Bronze → Silver: atributos RENAMU con fecha de referencia
-def gestion(c):
-    raw = c.read(c.config["renamu"])
+def gestion(c, ano=2022, fuente=None, destino="gestion_renamu_2022"):
+    raw = c.read(fuente or c.config["renamu"])
+    equipos = list(range(1, 10)) + ([10] if "P13A_10" in raw.columns else [])
     staff = number("P32_2_T")
     valid_staff = (
         (F.trim(F.col("VFI_P32")) == "1")
@@ -80,8 +81,8 @@ def gestion(c):
         "Provincia",
         "Distrito",
         F.col("Tipomuni").alias("TipoMunicipal"),
-        F.lit(2022).alias("AnoReferencia"),
-        F.to_date(F.lit("2022-03-31")).alias("FechaPersonal"),
+        F.lit(ano).alias("AnoReferencia"),
+        F.to_date(F.lit(f"{ano}-03-31")).alias("FechaPersonal"),
         option("VFI_P17", "P17_7", 7).alias("SistemaRentas"),
         option("VFI_P31", "P31_3", 3).alias("PagoWeb"),
         option("VFI_P22", "P22_AT2", 2).alias("AsistenciaTributaria"),
@@ -100,9 +101,10 @@ def gestion(c):
             "PersonalTotalDeclarado"
         ),
         *[option("VFI_P31", f"P31_{i}", i).alias(f"Canal{i}") for i in range(1, 5)],
+        (option("VFI_P31", "P31_6", 6) if "P31_6" in raw.columns else F.lit(None).cast('int')).alias('CanalBilleteraDigital'),
         *[
             conditional_count("VFI_P13", f"P13_{i}", f"P13A_{i}").alias(f"Equipos{i}")
-            for i in range(1, 10)
+            for i in equipos
         ],
         conditional_count("VFI_P14", "P14", "P14A_1").alias("ComputadorasInternet"),
         "_source_file",
@@ -111,7 +113,7 @@ def gestion(c):
     df = (
         df.withColumn("Canales", strict_sum([f"Canal{i}" for i in range(1, 5)]))
         .withColumn(
-            "ComputadorasOperativas", strict_sum([f"Equipos{i}" for i in range(1, 10)])
+            "ComputadorasOperativas", strict_sum([f"Equipos{i}" for i in equipos])
         )
         .withColumn(
             "ConflictoPersonal",
@@ -141,8 +143,10 @@ def gestion(c):
         )
         .withColumn("PesoPersonal", ratio("PersonalTributario", "PersonalTotal"))
     )
-    c.unique(df, ["UBIGEO"], "GESTION_RENAMU2022")
-    c.write(df, "gestion_renamu_2022")
+    c.unique(df, ["UBIGEO"], f"GESTION_RENAMU{ano}")
+    if destino:
+        c.write(df, destino)
+    return df
 
 
 # %% 3. Bronze → Silver: predial SIAF con clasificadores conservados
@@ -292,25 +296,14 @@ def silver(c):
 
 
 # %% 5. Silver → Gold: universo integrado y elegibilidad municipal
-def gold(c):
-    ren = c.load("gestion_renamu_2022")
-    sa = c.load("predial_siaf_2022")
-    si = c.load("predial_sismepre_2022")
-    # No unir SEC_EJEC como si fuera equivalente a UBIGEO.
-    dim_path = c.silver / "dim_municipalidad"
-    if not dim_path.exists():
-        dim_path = ROOT / "medallion/silver/dim_municipalidad"
-    dim = c.spark.read.parquet(str(dim_path)).selectExpr(
-        "ubigeo UBIGEO", "categoria Categoria", "estado_categoria EstadoCategoria"
-    )
-    c.unique(dim, ["UBIGEO"], "PREDIAL_DIM_REFERENCIA")
+def calcular_integrado(ren, sa, si, dim, ano=2022):
     df = (
         ren.join(sa.drop("Ano", "_source_file"), "UBIGEO", "left")
         .join(si.drop("Ano"), "UBIGEO", "left")
         .join(dim, "UBIGEO", "left")
     )
     df = (
-        df.withColumn("Ano", F.lit(2022))
+        df.withColumn("Ano", F.lit(ano))
         .withColumn("CobranzaActual", strict_sum(["ActualOrdinaria", "ActualCoactiva"]))
         .withColumn(
             "CobranzaAnterior", strict_sum(["AnteriorOrdinaria", "AnteriorCoactiva"])
@@ -379,6 +372,22 @@ def gold(c):
             F.when(F.col("SistemaRentas").isNull(), "SIN_RESPUESTA_RENTAS"),
         ),
     )
+    return df
+
+
+def gold(c):
+    ren = c.load("gestion_renamu_2022")
+    sa = c.load("predial_siaf_2022")
+    si = c.load("predial_sismepre_2022")
+    # No unir SEC_EJEC como si fuera equivalente a UBIGEO.
+    dim_path = c.silver / "dim_municipalidad"
+    if not dim_path.exists():
+        dim_path = ROOT / "medallion/silver/dim_municipalidad"
+    dim = c.spark.read.parquet(str(dim_path)).selectExpr(
+        "ubigeo UBIGEO", "categoria Categoria", "estado_categoria EstadoCategoria"
+    )
+    c.unique(dim, ["UBIGEO"], "PREDIAL_DIM_REFERENCIA")
+    df = calcular_integrado(ren, sa, si, dim, 2022)
     c.unique(df, ["Ano", "UBIGEO"], "PREDIAL_INTEGRADO2022")
     c.check("PREDIAL_UNIVERSO_CONSERVADO", df.count() == ren.count())
     c.write(ren.join(dim, "UBIGEO", "left"), "DimGestion2022", "gold")

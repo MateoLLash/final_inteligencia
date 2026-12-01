@@ -58,7 +58,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#00A79D'"
+                      "Value": "'#4E75D9'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Recaudado SIAF · total'"
+                  "Value": "'I02 · PIM / emisión inicial'"
                 }
               }
             },
@@ -177,14 +177,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "Recaudado millones"
+                  "Property": "I02 PIM sobre emisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Recaudado millones",
-              "nativeQueryRef": "Recaudado millones"
+              "queryRef": "FactPredialIntegrado.I02 PIM sobre emisión",
+              "nativeQueryRef": "I02 PIM sobre emisión"
             }
           ]
         }

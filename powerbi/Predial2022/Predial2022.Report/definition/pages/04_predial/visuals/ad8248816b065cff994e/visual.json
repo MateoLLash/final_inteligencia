@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I10 Brecha por área"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I10 Brecha por área",
+              "queryRef": "FactPredialIntegrado.I10 Brecha por área",
               "nativeQueryRef": "I10 Brecha por área"
             }
           ]

@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Categoria"
                 }
               },
-              "queryRef": "DimGestion2022.Categoria",
+              "queryRef": "DimGestionMunicipal.Categoria",
               "nativeQueryRef": "Categoría",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "GrupoSistema"
                 }
               },
-              "queryRef": "DimGestion2022.GrupoSistema",
+              "queryRef": "DimGestionMunicipal.GrupoSistema",
               "nativeQueryRef": "GrupoSistema",
               "active": true
             }
@@ -215,13 +215,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Cobro por sistema y tramo"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Cobro por sistema y tramo",
+              "queryRef": "FactPredialIntegrado.Cobro por sistema y tramo",
               "nativeQueryRef": "Cobro por sistema y tramo"
             }
           ]
@@ -233,13 +233,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "n sistema por tramo"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n sistema por tramo",
+              "queryRef": "FactPredialIntegrado.n sistema por tramo",
               "nativeQueryRef": "n sistema por tramo"
             },
             {
@@ -247,13 +247,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I13 Brecha sistema por tramo"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I13 Brecha sistema por tramo",
+              "queryRef": "FactPredialIntegrado.I13 Brecha sistema por tramo",
               "nativeQueryRef": "I13 Brecha sistema por tramo"
             }
           ]

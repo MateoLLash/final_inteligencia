@@ -196,13 +196,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Cobranza por vía millones"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Cobranza por vía millones",
+              "queryRef": "FactPredialIntegrado.Cobranza por vía millones",
               "nativeQueryRef": "Cobranza por vía millones"
             }
           ]

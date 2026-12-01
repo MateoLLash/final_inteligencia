@@ -27,7 +27,7 @@ def main():
     check('Cobertura I14',values['I14 Cobertura utilizable'],Decimal(100)*len(eligible(14))/len(data))
     web_base=eligible(6);cut=median(number(r,'CobroEmisionInicial') for r in web_base)
     for group in native['gruposWeb']:
-        flag='1' if group['DimGestion2022[GrupoWeb]']=='Con pago web' else '0'
+        flag='1' if group['DimGestionMunicipal[GrupoWeb]']=='Con pago web' else '0'
         rows=[r for r in web_base if r['PagoWeb']==flag]
         successes=[r for r in rows if number(r,'Ejecucion')>=100 and number(r,'CobroEmisionInicial')>=cut]
         check('Web n '+flag,group['[n]'],len(rows))
@@ -38,7 +38,7 @@ def main():
     check('A revisar',values['n municipios a revisar'],len(review))
     check('Solicitan',values['n a revisar con solicitud'],len(requests))
     check('I15',values['I15 Solicitan asistencia'],Decimal(100)*len(requests)/len(review))
-    assert {r['DimGestion2022[UBIGEO]'] for r in native['priorizar']}=={r['UBIGEO'] for r in requests}
+    assert {r['DimGestionMunicipal[UBIGEO]'] for r in native['priorizar']}=={r['UBIGEO'] for r in requests}
     def percentile(xs,q):
         xs=sorted(xs);index=Decimal(len(xs)-1)*q;lo=int(index);hi=min(lo+1,len(xs)-1)
         return xs[lo]+(xs[hi]-xs[lo])*(index-lo)

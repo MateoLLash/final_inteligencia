@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I14 Cobertura utilizable"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I14 Cobertura utilizable",
+              "queryRef": "FactPredialIntegrado.I14 Cobertura utilizable",
               "nativeQueryRef": "I14 Cobertura utilizable"
             }
           ]

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "5fe92c187f1e5190aab9",
   "position": {
-    "x": 250,
-    "y": 844,
+    "x": 20,
+    "y": 638,
     "z": 13,
-    "height": 28,
-    "width": 800,
+    "height": 155,
+    "width": 190,
     "tabOrder": 13
   },
   "visual": {
@@ -113,10 +113,10 @@
               {
                 "textRuns": [
                   {
-                    "value": "SIAF · SISMEPRE · RENAMU  |  Ejercicio 2022 · Personal al 31/03/2022",
+                    "value": "Comparamos perfiles de gestión.\n\nLas diferencias observadas no prueban causalidad.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10pt",
+                      "fontSize": "11pt",
                       "color": "#65778C",
                       "fontWeight": "normal"
                     }

@@ -19,9 +19,11 @@ El repositorio es privado: el propietario debe invitar a sus compañeros para qu
 
 ## Informe vigente
 
-Las seis páginas analizan **2022**, cruzando SIAF, SISMEPRE y RENAMU. El modelo contiene las **15 tablas de Gold**, incluidos los hechos históricos de SIAF 2009–2026. El selector histórico de las dos primeras páginas es una ampliación pendiente.
+Las páginas **1–2 permiten seleccionar 2017–2026**, con información predial compatible de SIAF y SISMEPRE. Las páginas **3–6 permiten seleccionar 2022–2026**, incorporando el RENAMU del ejercicio elegido. El SIAF general 2009–2026 se conserva, pero no todos sus años tienen componentes SISMEPRE para estos indicadores.
 
-Las medidas están dentro de `FactPredialIntegrado2022`, organizadas por indicador. Consulta [la guía del informe](powerbi/Predial2022/GUIA.md) y [su estado de validación](powerbi/Predial2022/EstadoValidacion.json). El proyecto anterior se conserva en `powerbi/InformeMunicipal` como antecedente.
+El modelo contiene **19 tablas visibles de Gold**, cinco auxiliares ocultas y **91 medidas** dentro de `FactPredialIntegrado`. Las tablas terminadas en `2022` conservan la instantánea original. Consulta [la guía](powerbi/Predial2022/GUIA.md), [la ampliación multianual](documentacion/Ampliacion_multianual.md) y [la validación](powerbi/Predial2022/EstadoValidacion.json).
+
+**2026 es parcial:** caja hasta junio, PIM reportado hasta noviembre y sin saldos SISMEPRE 2026 para I08. En 2017 I01 no tiene recaudación SISMEPRE compatible, aunque I02–I04 sí tienen componentes. El pie del informe informa los cortes.
 
 | Carpeta | Contenido |
 |---|---|
@@ -38,7 +40,7 @@ Las medidas están dentro de `FactPredialIntegrado2022`, organizadas por indicad
 
 ## Ejecutar desde Bronze
 
-Para reconstruir todo, descarga el paquete de fuentes de la **entrega de GitHub** y extráelo en la raíz, conservando `medallion/bronze/...`. [fuentes.json](pipelines/spark/fuentes.json) identifica los 29 originales, tamaños y SHA-256. Los archivos grandes se distribuyen fuera del historial Git; no se han eliminado del proyecto original.
+Para reconstruir todo, descarga el paquete de 29 fuentes de la **entrega inicial de GitHub** y el paquete adicional RENAMU_2023_2026.zip de la [actualizacion multianual](https://github.com/MateoLLash/final_inteligencia/releases/tag/actualizacion-multianual-2026-12-01) y extráelo en la raíz, conservando `medallion/bronze/...`. [fuentes.json](pipelines/spark/fuentes.json) identifica los 33 originales, tamaños y SHA-256. Los archivos grandes se distribuyen fuera del historial Git; no se han eliminado del proyecto original.
 
 Con Docker Desktop iniciado:
 

@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I15 Solicitan asistencia"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I15 Solicitan asistencia",
+              "queryRef": "FactPredialIntegrado.I15 Solicitan asistencia",
               "nativeQueryRef": "I15 Solicitan asistencia"
             }
           ]

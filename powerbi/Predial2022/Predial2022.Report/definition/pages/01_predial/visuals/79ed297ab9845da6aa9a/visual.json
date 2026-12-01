@@ -58,7 +58,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#ED786B'"
+                      "Value": "'#F3B34C'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I01 · brecha mediana'"
+                  "Value": "'PIM predial · reportado'"
                 }
               }
             },
@@ -177,14 +177,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "I01 Brecha ejecución y cobro"
+                  "Property": "PIM millones"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I01 Brecha ejecución y cobro",
-              "nativeQueryRef": "I01 Brecha ejecución y cobro"
+              "queryRef": "FactPredialIntegrado.PIM millones",
+              "nativeQueryRef": "PIM millones"
             }
           ]
         }

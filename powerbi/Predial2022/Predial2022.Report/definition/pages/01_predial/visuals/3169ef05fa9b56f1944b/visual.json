@@ -190,13 +190,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO"
             },
             {
@@ -204,13 +204,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Municipalidad"
             },
             {
@@ -218,13 +218,27 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
+                    }
+                  },
+                  "Property": "I02 PIM sobre emisión"
+                }
+              },
+              "queryRef": "FactPredialIntegrado.I02 PIM sobre emisión",
+              "nativeQueryRef": "PIM / emisión (%)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mediana ejecución PIM"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mediana ejecución PIM",
+              "queryRef": "FactPredialIntegrado.Mediana ejecución PIM",
               "nativeQueryRef": "Ejecución PIM (%)"
             },
             {
@@ -232,28 +246,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mediana cobro emisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mediana cobro emisión",
+              "queryRef": "FactPredialIntegrado.Mediana cobro emisión",
               "nativeQueryRef": "Cobro / emisión (%)"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
-                    }
-                  },
-                  "Property": "I02 PIM sobre emisión"
-                }
-              },
-              "queryRef": "FactPredialIntegrado2022.I02 PIM sobre emisión",
-              "nativeQueryRef": "PIM / emisión (%)"
             }
           ]
         }
@@ -265,10 +265,10 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "FactPredialIntegrado2022"
+                    "Entity": "FactPredialIntegrado"
                   }
                 },
-                "Property": "Mediana ejecución PIM"
+                "Property": "I02 PIM sobre emisión"
               }
             },
             "direction": "Descending"
@@ -458,10 +458,10 @@
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "FactPredialIntegrado2022"
+                "Entity": "FactPredialIntegrado"
               }
             },
-            "Property": "Mediana ejecución PIM"
+            "Property": "I02 PIM sobre emisión"
           }
         },
         "type": "Advanced",
@@ -470,7 +470,7 @@
           "From": [
             {
               "Name": "m",
-              "Entity": "FactPredialIntegrado2022",
+              "Entity": "FactPredialIntegrado",
               "Type": 0
             }
           ],
@@ -488,7 +488,7 @@
                               "Source": "m"
                             }
                           },
-                          "Property": "Mediana ejecución PIM"
+                          "Property": "I02 PIM sobre emisión"
                         }
                       },
                       "Right": {

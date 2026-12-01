@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I07 Ordinaria por caja"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I07 Ordinaria por caja",
+              "queryRef": "FactPredialIntegrado.I07 Ordinaria por caja",
               "nativeQueryRef": "I07 Ordinaria por caja"
             }
           ]

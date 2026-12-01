@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "n municipios a revisar"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n municipios a revisar",
+              "queryRef": "FactPredialIntegrado.n municipios a revisar",
               "nativeQueryRef": "n municipios a revisar"
             }
           ]

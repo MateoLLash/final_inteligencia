@@ -190,13 +190,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO"
             },
             {
@@ -204,13 +204,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Municipalidad"
             },
             {
@@ -218,13 +218,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mediana ejecución PIM"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mediana ejecución PIM",
+              "queryRef": "FactPredialIntegrado.Mediana ejecución PIM",
               "nativeQueryRef": "Ejecución PIM (%)"
             },
             {
@@ -232,13 +232,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mediana cobro emisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mediana cobro emisión",
+              "queryRef": "FactPredialIntegrado.Mediana cobro emisión",
               "nativeQueryRef": "Cobro / emisión (%)"
             },
             {
@@ -246,13 +246,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Señal de revisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Señal de revisión",
+              "queryRef": "FactPredialIntegrado.Señal de revisión",
               "nativeQueryRef": "Señal de revisión"
             }
           ]
@@ -265,7 +265,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "FactPredialIntegrado2022"
+                    "Entity": "FactPredialIntegrado"
                   }
                 },
                 "Property": "Mediana cobro emisión"
@@ -458,7 +458,7 @@
           "Measure": {
             "Expression": {
               "SourceRef": {
-                "Entity": "FactPredialIntegrado2022"
+                "Entity": "FactPredialIntegrado"
               }
             },
             "Property": "Priorizar municipio"
@@ -470,7 +470,7 @@
           "From": [
             {
               "Name": "m",
-              "Entity": "FactPredialIntegrado2022",
+              "Entity": "FactPredialIntegrado",
               "Type": 0
             }
           ],

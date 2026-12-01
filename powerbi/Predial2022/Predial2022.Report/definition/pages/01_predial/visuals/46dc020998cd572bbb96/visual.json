@@ -58,7 +58,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F3B34C'"
+                      "Value": "'#00A79D'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Municipalidades · I01'"
+                  "Value": "'Recaudado SIAF · al corte'"
                 }
               }
             },
@@ -177,14 +177,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "n indicador 01"
+                  "Property": "Recaudado millones"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n indicador 01",
-              "nativeQueryRef": "n indicador 01"
+              "queryRef": "FactPredialIntegrado.Recaudado millones",
+              "nativeQueryRef": "Recaudado millones"
             }
           ]
         }

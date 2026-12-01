@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "34668f641cf35950985f",
   "position": {
-    "x": 539,
+    "x": 828,
     "y": 112,
     "z": 16,
     "height": 104,
@@ -58,7 +58,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#4E75D9'"
+                      "Value": "'#F3B34C'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'I04 · PIM por afecto'"
+                  "Value": "'Contribuyentes · reportados'"
                 }
               }
             },
@@ -177,14 +177,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "I04 PIM por afecto"
+                  "Property": "Afectos reportados"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I04 PIM por afecto",
-              "nativeQueryRef": "I04 PIM por afecto"
+              "queryRef": "FactPredialIntegrado.Afectos reportados",
+              "nativeQueryRef": "Afectos reportados"
             }
           ]
         }

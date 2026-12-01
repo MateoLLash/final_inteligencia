@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I12 Brecha conectividad"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I12 Brecha conectividad",
+              "queryRef": "FactPredialIntegrado.I12 Brecha conectividad",
               "nativeQueryRef": "I12 Brecha conectividad"
             }
           ]

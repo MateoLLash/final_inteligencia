@@ -190,13 +190,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Mosaico cobertura SVG"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Mosaico cobertura SVG",
+              "queryRef": "FactPredialIntegrado.Mosaico cobertura SVG",
               "nativeQueryRef": "Mosaico cobertura SVG"
             }
           ]
@@ -265,7 +265,7 @@
             }
           },
           "selector": {
-            "metadata": "FactPredialIntegrado2022.Mosaico cobertura SVG"
+            "metadata": "FactPredialIntegrado.Mosaico cobertura SVG"
           }
         }
       ],

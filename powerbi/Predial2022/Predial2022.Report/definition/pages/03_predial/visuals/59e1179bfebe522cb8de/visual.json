@@ -190,13 +190,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Comparación web SVG"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Comparación web SVG",
+              "queryRef": "FactPredialIntegrado.Comparación web SVG",
               "nativeQueryRef": "Comparación web SVG"
             }
           ]
@@ -265,7 +265,7 @@
             }
           },
           "selector": {
-            "metadata": "FactPredialIntegrado2022.Comparación web SVG"
+            "metadata": "FactPredialIntegrado.Comparación web SVG"
           }
         }
       ],

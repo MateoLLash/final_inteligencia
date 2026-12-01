@@ -134,7 +134,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'PIM y emisión inicial · S/ millones'"
+                  "Value": "'I02 · PIM y emisión inicial · S/ millones'"
                 }
               }
             },
@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Categoria"
                 }
               },
-              "queryRef": "DimGestion2022.Categoria",
+              "queryRef": "DimGestionMunicipal.Categoria",
               "nativeQueryRef": "Categoría",
               "active": true
             }
@@ -215,13 +215,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Punto PIM"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Punto PIM",
+              "queryRef": "FactPredialIntegrado.Punto PIM",
               "nativeQueryRef": "PIM predial (S/ M)"
             }
           ]
@@ -233,13 +233,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Punto emisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Punto emisión",
+              "queryRef": "FactPredialIntegrado.Punto emisión",
               "nativeQueryRef": "Emisión inicial (S/ M)"
             }
           ]
@@ -251,13 +251,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Distrito",
               "active": true
             },
@@ -266,14 +266,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
-                  "Property": "I01 Brecha ejecución y cobro"
+                  "Property": "I02 PIM sobre emisión"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I01 Brecha ejecución y cobro",
-              "nativeQueryRef": "I01 Brecha ejecución y cobro"
+              "queryRef": "FactPredialIntegrado.I02 PIM sobre emisión",
+              "nativeQueryRef": "I02 PIM sobre emisión"
             }
           ]
         }

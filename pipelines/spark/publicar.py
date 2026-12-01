@@ -98,6 +98,12 @@ def publish(run, finalizar=False):
                 "gold": GOLD,
             },
         )
+    if summary.get('extensionMultianual') == 'VALIDADA':
+        from predial_multianual import SILVER as SILVER_MULTI, GOLD as GOLD_MULTI
+        info=json.loads((stage/'ResumenMultianual.json').read_text())
+        json_save(ROOT/'medallion/ultima_extension_multianual.json',{
+            'run':run,'estado':'PUBLICADO_LOCAL','tipo':'EXTENSION_MULTIANUAL',
+            'silver':SILVER_MULTI,'gold':GOLD_MULTI,'anos_financieros':info['anos_financieros'],'anos_gestion':info['anos_gestion']})
     print("Silver y Gold publicados. Verificar antes de finalizar.", flush=True)
 
 

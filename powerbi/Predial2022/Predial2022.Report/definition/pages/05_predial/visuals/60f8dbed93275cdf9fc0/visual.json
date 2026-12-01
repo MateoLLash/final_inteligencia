@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Categoria"
                 }
               },
-              "queryRef": "DimGestion2022.Categoria",
+              "queryRef": "DimGestionMunicipal.Categoria",
               "nativeQueryRef": "Categoría",
               "active": true
             }
@@ -215,13 +215,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Punto carga"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Punto carga",
+              "queryRef": "FactPredialIntegrado.Punto carga",
               "nativeQueryRef": "Afectos por trabajador"
             }
           ]
@@ -233,13 +233,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Punto cobro carga"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Punto cobro carga",
+              "queryRef": "FactPredialIntegrado.Punto cobro carga",
               "nativeQueryRef": "Cobro / emisión (%)"
             }
           ]
@@ -251,13 +251,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Distrito",
               "active": true
             },
@@ -266,13 +266,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "n indicador 11"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n indicador 11",
+              "queryRef": "FactPredialIntegrado.n indicador 11",
               "nativeQueryRef": "n indicador 11"
             }
           ]

@@ -190,13 +190,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Anillos comparativos SVG"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Anillos comparativos SVG",
+              "queryRef": "FactPredialIntegrado.Anillos comparativos SVG",
               "nativeQueryRef": "Anillos comparativos SVG"
             }
           ]
@@ -265,7 +265,7 @@
             }
           },
           "selector": {
-            "metadata": "FactPredialIntegrado2022.Anillos comparativos SVG"
+            "metadata": "FactPredialIntegrado.Anillos comparativos SVG"
           }
         }
       ],

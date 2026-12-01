@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "CanalesPago"
                 }
               },
-              "queryRef": "DimGestion2022.CanalesPago",
+              "queryRef": "DimGestionMunicipal.CanalesPago",
               "nativeQueryRef": "CanalesPago",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I07 Ordinaria por caja"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I07 Ordinaria por caja",
+              "queryRef": "FactPredialIntegrado.I07 Ordinaria por caja",
               "nativeQueryRef": "I07 Ordinaria por caja"
             }
           ]
@@ -214,13 +214,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "n indicador 07"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.n indicador 07",
+              "queryRef": "FactPredialIntegrado.n indicador 07",
               "nativeQueryRef": "n indicador 07"
             }
           ]

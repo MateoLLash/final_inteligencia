@@ -3,10 +3,10 @@
   "name": "f6f666c16c9c5583a336",
   "position": {
     "x": 20,
-    "y": 718,
+    "y": 680,
     "z": 13,
-    "height": 112,
-    "width": 190,
+    "height": 30,
+    "width": 195,
     "tabOrder": 13
   },
   "visual": {
@@ -113,12 +113,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "El saldo es una foto de la deuda.\n\nNo se suma como si fuera un flujo anual.",
+                    "value": "CLAVE DE LECTURA",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "11pt",
-                      "color": "#65778C",
-                      "fontWeight": "normal"
+                      "fontSize": "10pt",
+                      "color": "#00A79D",
+                      "fontWeight": "bold"
                     }
                   }
                 ]

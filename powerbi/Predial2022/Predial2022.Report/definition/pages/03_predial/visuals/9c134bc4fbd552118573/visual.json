@@ -177,13 +177,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "I06 Cumplimiento según web"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.I06 Cumplimiento según web",
+              "queryRef": "FactPredialIntegrado.I06 Cumplimiento según web",
               "nativeQueryRef": "I06 Cumplimiento según web"
             }
           ]

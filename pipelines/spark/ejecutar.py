@@ -8,7 +8,7 @@ import argparse
 import json
 import shutil
 from datetime import datetime, timezone
-from comun import Context, session
+from comun import ROOT, Context, session
 import plata
 import oro
 import predial
@@ -51,9 +51,19 @@ def main():
                 perfilar_originales()
                 predial.gold(c)
                 predial.verify(c)
+                if (ROOT / 'calidad/renamu_multianual/Descargas.json').exists():
+                    from preparar_multianual import preparar, perfilar_sismepre
+                    import predial_multianual
+                    stage_multi, sources_multi, catalog_multi = preparar(args.run)
+                    c.catalog = catalog_multi
+                    cuts_multi = perfilar_sismepre(stage_multi, catalog_multi)
+                    predial_multianual.construir(c, sources_multi, cuts_multi)
                 summary_path = c.stage / "calidad/ResumenSpark.json"
                 summary = json.loads(summary_path.read_text())
                 summary["extensionPredial"] = "VALIDADA_2022"
+                if (c.stage / 'ResumenMultianual.json').exists():
+                    summary['extensionMultianual'] = 'VALIDADA'
+                    summary['tablasGold'].update({name:c.load(name,'gold').count() for name in predial_multianual.GOLD})
                 summary["tablasGold"].update(
                     {name: c.load(name, "gold").count() for name in predial.GOLD}
                 )

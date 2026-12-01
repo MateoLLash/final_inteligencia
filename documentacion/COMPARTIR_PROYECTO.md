@@ -18,7 +18,7 @@ Necesitas Power BI Desktop para Windows compatible con el formato del proyecto. 
 - Gold y Silver: datos Parquet listos para consultar.
 - Pipelines Python/PySpark, Docker Compose y Dockerfile.
 - Notebook del recorrido Medallion y documentación.
-- Manifiestos de las 29 fuentes originales y evidencia de calidad.
+- Manifiestos de las 33 fuentes originales y evidencia de calidad.
 
 No se distribuyen cachés locales de Power BI, checkpoints de Jupyter, dependencias instaladas ni copias de respaldo. No forman parte de los datos analíticos.
 
@@ -32,9 +32,9 @@ Con Docker Desktop iniciado, sigue `pipelines/spark/LEEME.md` para ejecutar `Eje
 
 ## Sobre los años y las medidas
 
-Las seis páginas actuales corresponden al análisis predial integrado de **2022**. Los hechos históricos de SIAF 2009–2026 también están en el modelo, pero las dos primeras páginas todavía no tienen un selector histórico habilitado.
+Las paginas 1-2 permiten elegir 2017-2026; las paginas 3-6, 2022-2026 con RENAMU del ejercicio correspondiente. Las 91 medidas estan dentro de `FactPredialIntegrado` y las 19 tablas de Gold estan visibles. Consulta `powerbi/Predial2022/GUIA.md` para revisar cortes y coberturas.
 
-Las medidas están dentro de `FactPredialIntegrado2022`; no existe una tabla independiente Medidas. Las dimensiones y los hechos mantienen sus nombres de Gold. Consulta `powerbi/Predial2022/GUIA.md` para interpretar los indicadores y las figuras.
+Para reconstruir las nuevas ediciones, descarga tambien [RENAMU_2023_2026.zip](https://github.com/MateoLLash/final_inteligencia/releases/download/actualizacion-multianual-2026-12-01/RENAMU_2023_2026.zip) y extraelo en la raiz. Para ver Power BI basta Gold incluido.
 
 ## Si aparece un error
 

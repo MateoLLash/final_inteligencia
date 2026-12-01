@@ -177,13 +177,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "UBIGEO"
                 }
               },
-              "queryRef": "DimGestion2022.UBIGEO",
+              "queryRef": "DimGestionMunicipal.UBIGEO",
               "nativeQueryRef": "UBIGEO",
               "active": true
             }
@@ -196,13 +196,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "GrupoWeb"
                 }
               },
-              "queryRef": "DimGestion2022.GrupoWeb",
+              "queryRef": "DimGestionMunicipal.GrupoWeb",
               "nativeQueryRef": "Pago por web",
               "active": true
             }
@@ -215,13 +215,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Punto ejecución"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Punto ejecución",
+              "queryRef": "FactPredialIntegrado.Punto ejecución",
               "nativeQueryRef": "Ejecución del PIM (%)"
             }
           ]
@@ -233,13 +233,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "FactPredialIntegrado2022"
+                      "Entity": "FactPredialIntegrado"
                     }
                   },
                   "Property": "Punto cobro"
                 }
               },
-              "queryRef": "FactPredialIntegrado2022.Punto cobro",
+              "queryRef": "FactPredialIntegrado.Punto cobro",
               "nativeQueryRef": "Cobro / emisión (%)"
             }
           ]
@@ -251,13 +251,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DimGestion2022"
+                      "Entity": "DimGestionMunicipal"
                     }
                   },
                   "Property": "Distrito"
                 }
               },
-              "queryRef": "DimGestion2022.Distrito",
+              "queryRef": "DimGestionMunicipal.Distrito",
               "nativeQueryRef": "Distrito",
               "active": true
             }
