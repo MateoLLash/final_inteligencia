@@ -1,7 +1,205 @@
 {
   "estado": "CORRECTO",
-  "comparaciones": 38,
+  "comparaciones": 74,
   "controles": [
+    [
+      2019,
+      "grupo n",
+      0
+    ],
+    [
+      2019,
+      "grupo porcentaje",
+      0
+    ],
+    [
+      2019,
+      "grupo n",
+      1
+    ],
+    [
+      2019,
+      "grupo porcentaje",
+      1
+    ],
+    [
+      2019,
+      "tramo",
+      6,
+      0
+    ],
+    [
+      2019,
+      "tramo",
+      6,
+      1
+    ],
+    [
+      2019,
+      "tramo",
+      6,
+      2
+    ],
+    [
+      2019,
+      "suma de tramos",
+      6
+    ],
+    [
+      2019,
+      "tramo",
+      11,
+      0
+    ],
+    [
+      2019,
+      "tramo",
+      11,
+      1
+    ],
+    [
+      2019,
+      "tramo",
+      11,
+      2
+    ],
+    [
+      2019,
+      "suma de tramos",
+      11
+    ],
+    [
+      2020,
+      "grupo n",
+      0
+    ],
+    [
+      2020,
+      "grupo porcentaje",
+      0
+    ],
+    [
+      2020,
+      "grupo n",
+      1
+    ],
+    [
+      2020,
+      "grupo porcentaje",
+      1
+    ],
+    [
+      2020,
+      "tramo",
+      6,
+      0
+    ],
+    [
+      2020,
+      "tramo",
+      6,
+      1
+    ],
+    [
+      2020,
+      "tramo",
+      6,
+      2
+    ],
+    [
+      2020,
+      "suma de tramos",
+      6
+    ],
+    [
+      2020,
+      "tramo",
+      11,
+      0
+    ],
+    [
+      2020,
+      "tramo",
+      11,
+      1
+    ],
+    [
+      2020,
+      "tramo",
+      11,
+      2
+    ],
+    [
+      2020,
+      "suma de tramos",
+      11
+    ],
+    [
+      2021,
+      "grupo n",
+      0
+    ],
+    [
+      2021,
+      "grupo porcentaje",
+      0
+    ],
+    [
+      2021,
+      "grupo n",
+      1
+    ],
+    [
+      2021,
+      "grupo porcentaje",
+      1
+    ],
+    [
+      2021,
+      "tramo",
+      6,
+      0
+    ],
+    [
+      2021,
+      "tramo",
+      6,
+      1
+    ],
+    [
+      2021,
+      "tramo",
+      6,
+      2
+    ],
+    [
+      2021,
+      "suma de tramos",
+      6
+    ],
+    [
+      2021,
+      "tramo",
+      11,
+      0
+    ],
+    [
+      2021,
+      "tramo",
+      11,
+      1
+    ],
+    [
+      2021,
+      "tramo",
+      11,
+      2
+    ],
+    [
+      2021,
+      "suma de tramos",
+      11
+    ],
     [
       2022,
       "grupo n",

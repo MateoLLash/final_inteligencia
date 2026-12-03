@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-01",
+  "run": "2026-12-02",
   "estado": "PUBLICADO_LOCAL",
   "tipo": "EXTENSION_MULTIANUAL",
   "silver": [
@@ -26,6 +26,9 @@
     2026
   ],
   "anos_gestion": [
+    2019,
+    2020,
+    2021,
     2022,
     2023,
     2024,

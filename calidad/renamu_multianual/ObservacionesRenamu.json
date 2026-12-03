@@ -1,5 +1,50 @@
 [
   {
+    "ano": 2019,
+    "procesadores_incluidos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "observaciones": {}
+  },
+  {
+    "ano": 2020,
+    "procesadores_incluidos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "observaciones": {}
+  },
+  {
+    "ano": 2021,
+    "procesadores_incluidos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "observaciones": {}
+  },
+  {
     "ano": 2022,
     "procesadores_incluidos": [
       1,

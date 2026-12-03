@@ -1,5 +1,5 @@
 {
-  "estado": "VALIDADO_CALCULOS_Y_ESTRUCTURA_REVISION_VISUAL_PARCIAL",
+  "estado": "VALIDADO_DATOS_MOTOR_Y_ESTRUCTURA_PENDIENTE_REVISION_VISUAL",
   "modelo": "PredialMunicipalMultianual",
   "fuente": "Gold Parquet local",
   "tablas": 25,
@@ -22,10 +22,37 @@
     "Cobertura ignora filtros de capacidad y conserva filtros territoriales/categoría.",
     "Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo."
   ],
+  "run": "2026-12-02",
+  "anos_paginas_1_2": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "anos_paginas_3_6": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "fuentes_bronze": 73,
+  "observaciones_renamu": 15061,
+  "observaciones_integradas": 18909,
+  "comparaciones_independientes": 791313,
+  "controles_dax_anuales": 452,
+  "controles_dax_2022": 60,
+  "controles_exposicion": 74,
   "revision_estatica": 1373,
-  "controles_exposicion": 38,
-  "controles_dax_regresion": 60,
-  "controles_dax_anuales": 380,
-  "revision_visual": "Capturas del usuario de las seis paginas revisadas; paneles SVG 2026 renderizados e inspeccionados. Pendiente comprobar el lienzo actualizado completo en Desktop.",
-  "alcance_motor": "Bloque de indicadores y dimensiones procesado en base temporal separada. Tablas historicas ajenas al cambio sin reprocesar."
+  "regresion": "2022-2026 identicos; finanzas 2017-2026 conservadas.",
+  "limite": "Motor sobre bloque de indicadores y dimensiones; interfaz completa de Desktop pendiente de revision. Notas de personal 2019/2021, definiciones 2025 y corte parcial 2026."
 }

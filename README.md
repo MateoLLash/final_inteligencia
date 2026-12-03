@@ -19,7 +19,7 @@ El repositorio está configurado como público: tus compañeros pueden descargar
 
 ## Informe vigente
 
-Las páginas **1–2 permiten seleccionar 2017–2026**, con información predial compatible de SIAF y SISMEPRE. Las páginas **3–6 permiten seleccionar 2022–2026**, incorporando el RENAMU del ejercicio elegido. El SIAF general 2009–2026 se conserva, pero no todos sus años tienen componentes SISMEPRE para estos indicadores.
+Las páginas **1–2 permiten seleccionar 2017–2026**, con información predial compatible de SIAF y SISMEPRE. Las páginas **3–6 permiten seleccionar 2019–2026**, incorporando el RENAMU del ejercicio elegido. El SIAF general 2009–2026 se conserva, pero no todos sus años tienen componentes SISMEPRE para estos indicadores.
 
 El modelo contiene **19 tablas visibles de Gold**, seis auxiliares ocultas y **104 medidas** dentro de `FactPredialIntegrado`. Las tablas terminadas en `2022` conservan la instantánea original. Consulta [la guía](powerbi/Predial2022/GUIA.md), [la ampliación multianual](documentacion/Ampliacion_multianual.md) y [la validación](powerbi/Predial2022/EstadoValidacion.json).
 
@@ -40,7 +40,7 @@ El modelo contiene **19 tablas visibles de Gold**, seis auxiliares ocultas y **1
 
 ## Ejecutar desde Bronze
 
-Para reconstruir todo, descarga el paquete de 29 fuentes de la **entrega inicial de GitHub** y el paquete adicional RENAMU_2023_2026.zip de la [actualizacion multianual](https://github.com/MateoLLash/final_inteligencia/releases/tag/actualizacion-multianual-2026-12-01) y extráelo en la raíz, conservando `medallion/bronze/...`. [fuentes.json](pipelines/spark/fuentes.json) identifica los 33 originales, tamaños y SHA-256. Los archivos grandes se distribuyen fuera del historial Git; no se han eliminado del proyecto original.
+Para reconstruir todo, descarga el paquete de 29 fuentes de la **entrega inicial de GitHub** y el paquete adicional RENAMU_2023_2026.zip de la [actualizacion multianual](https://github.com/MateoLLash/final_inteligencia/releases/tag/actualizacion-multianual-2026-12-01) y extráelo en la raíz, conservando `medallion/bronze/...`. [fuentes.json](pipelines/spark/fuentes.json) identifica los 73 originales, tamaños y SHA-256. Los archivos grandes se distribuyen fuera del historial Git; no se han eliminado del proyecto original.
 
 Con Docker Desktop iniciado:
 
@@ -62,3 +62,7 @@ UBIGEO conecta las municipalidades. Los faltantes no se convierten automáticame
 ## Archivos locales excluidos
 
 No se versionan cachés `.pbi`, checkpoints de Jupyter, entornos virtuales, secretos, logs, respaldos ni binarios PBIX. Esto no elimina los archivos de tu computadora. Silver y Gold sí están incluidos.
+
+## RENAMU desde 2019
+
+La [ampliación 2019–2021](documentacion/RENAMU_2019_2021.md) incorpora las tres ediciones antiguas y sus equivalencias. Para reconstruir desde Bronze descarga también [RENAMU_2019_2021.zip](https://github.com/MateoLLash/final_inteligencia/releases/download/renamu-2019-2021-2026-12-02/RENAMU_2019_2021.zip). Hay 73 originales registrados: 45 archivos RENAMU de ocho ediciones, 20 SIAF, 7 SISMEPRE y categorías. Gold conserva los importes financieros y los resultados anteriores de 2022–2026.

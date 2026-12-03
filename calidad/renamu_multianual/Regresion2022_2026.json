@@ -1,0 +1,32 @@
+{
+  "estado": "CORRECTO",
+  "pruebas": [
+    {
+      "ano": 2022,
+      "estado": "IDENTICO",
+      "columnas": 115
+    },
+    {
+      "ano": 2023,
+      "estado": "IDENTICO",
+      "columnas": 115
+    },
+    {
+      "ano": 2024,
+      "estado": "IDENTICO",
+      "columnas": 115
+    },
+    {
+      "ano": 2025,
+      "estado": "IDENTICO",
+      "columnas": 115
+    },
+    {
+      "ano": 2026,
+      "estado": "IDENTICO",
+      "columnas": 115
+    }
+  ],
+  "excluido": "Solo metadatos tecnicos de archivo y fecha de ingesta.",
+  "finanzas_2017_2026": "IDENTICAS: filas y componentes de I01-I04 conservados, incluso sin respuesta RENAMU."
+}

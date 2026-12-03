@@ -1,6 +1,6 @@
 """Bronze → Silver → Gold multianual, conservando las tablas históricas publicadas.
 
-RENAMU: 2022–2026. Finanzas: años con emisión o afectos SISMEPRE verificables.
+RENAMU: 2019–2026. Finanzas: años con emisión o afectos SISMEPRE verificables.
 Las recaudaciones se alinean al corte SISMEPRE; el PIM conserva su corte disponible.
 """
 import argparse
@@ -87,10 +87,22 @@ def siaf(c,cuts):
     c.unique(df,['Ano','UBIGEO'],'SIAF_PREDIAL_MULTIANUAL');c.write(df,SILVER[1]);raw.unpersist();return df
 
 
-def construir(c,sources,cuts):
-    si=sismepre(c);sa=siaf(c,cuts)
-    ren_frames=[gestion(c,ano=year,fuente=logical,destino=None) for year,logical in sorted(sources.items())]
-    ren=union(ren_frames).persist();c.write(ren,SILVER[0])
+def construir(c,sources,cuts,reusar_finanzas=False,reusar_gestion=False):
+    if reusar_finanzas:
+        si=c.spark.read.parquet(str(ROOT/'medallion/silver'/SILVER[2])).persist()
+        sa=c.spark.read.parquet(str(ROOT/'medallion/silver'/SILVER[1])).persist()
+        c.write(si,SILVER[2]);c.write(sa,SILVER[1])
+        c.check('REUSO_FINANZAS_PUBLICADAS',True,'Se conservan las tablas financieras previamente conciliadas; solo se amplía RENAMU.')
+    else:si=sismepre(c);sa=siaf(c,cuts)
+    if reusar_gestion:
+        path=c.silver/SILVER[0]
+        if not path.exists():path=ROOT/'medallion/silver'/SILVER[0]
+        ren=c.spark.read.parquet(str(path)).persist()
+        if path.parent!=c.silver:c.write(ren,SILVER[0])
+        c.check('REUSO_GESTION_VALIDADA',True,'Parquet de capacidades validado y contrastado con CSV independientes.')
+    else:
+        ren_frames=[gestion(c,ano=year,fuente=logical,destino=None) for year,logical in sorted(sources.items())]
+        ren=union(ren_frames).persist();c.write(ren,SILVER[0])
     dim_path=c.silver/'dim_municipalidad'
     if not dim_path.exists():dim_path=ROOT/'medallion/silver/dim_municipalidad'
     reference=c.spark.read.parquet(str(dim_path)).selectExpr(
@@ -103,10 +115,17 @@ def construir(c,sources,cuts):
     # El selector financiero solo incluye años con emisión o afectos positivos.
     years=[r['Ano'] for r in si.filter('(Emision>0 OR Afectos>0)').select('Ano').distinct().orderBy('Ano').collect()]
     all_frames=[];dimensions=[];year_report=[]
-    ren_schema=ren_frames[0].schema
+    ren_schema=ren.schema
     for year in years:
         if year in sources:
             rr=ren.filter(F.col('AnoReferencia')==year).drop('Ano')
+            if year<2022:
+                # Conserva la base financiera histórica previa a esta ampliación.
+                # La ausencia de cuestionario RENAMU no elimina importes SIAF/SISMEPRE.
+                missing=names.join(rr.select('UBIGEO'),'UBIGEO','left_anti')
+                geography={'UBIGEO','Departamento','Provincia','Distrito'}
+                extra=missing.select(*[(F.col(f.name) if f.name in geography else F.lit(None).cast(f.dataType)).alias(f.name) for f in ren_schema])
+                rr=rr.unionByName(extra,allowMissingColumns=True)
         else:
             # Antes de 2022 no se arrastran capacidades del RENAMU 2022 hacia atrás.
             available={'UBIGEO':'UBIGEO','Departamento':'Departamento','Provincia':'Provincia','Distrito':'Distrito'}
@@ -116,13 +135,13 @@ def construir(c,sources,cuts):
         # Metadatos de corte se conservan en el propio hecho para explicar los resultados.
         integrated=integrated.withColumn('EsParcial',F.coalesce((F.col('MesCorteCaja')<12)|(F.col('MesCorteRECAUDACION')<12),F.lit(False)))
         integrated=integrated.withColumn('ClaveMunicipioAno',F.concat(F.lit(str(year)+'|'),F.col('UBIGEO')))
-        integrated=integrated.withColumn('TieneRENAMU',F.lit(year in sources)).persist()
+        integrated=integrated.withColumn('TieneRENAMU',F.col('AnoReferencia').isNotNull()).persist()
         all_frames.append(integrated)
         dd=rr.join(reference,'UBIGEO','left').join(names.select('UBIGEO','Municipalidad'),'UBIGEO','left')
         dd=dd.withColumn('Municipalidad',F.coalesce('Municipalidad','Distrito'))
         dd=dd.withColumn('Categoria',F.coalesce('Categoria',F.lit('Sin categoria identificada')))
         dd=dd.withColumn('Ano',F.lit(year)).withColumn('ClaveMunicipioAno',F.concat(F.lit(str(year)+'|'),F.col('UBIGEO')))
-        dd=dd.withColumn('TieneRENAMU',F.lit(year in sources));dimensions.append(dd)
+        dd=dd.withColumn('TieneRENAMU',F.col('AnoReferencia').isNotNull());dimensions.append(dd)
         counts=integrated.agg(F.count('*').alias('Municipios'),*[F.sum(F.col(f'Elegible{i:02}').cast('int')).alias(f'I{i:02}') for i in range(1,17)]).first().asDict()
         year_report.append({'Ano':year,'RENAMU':year in sources,**counts,
                             'CorteSIS':cuts.get((year,'RECAUDACION'),{}),'Estado':'PARCIAL' if year==2026 else 'ANUAL'})
@@ -150,25 +169,41 @@ def construir(c,sources,cuts):
     ren.unpersist();return report
 
 
-def publicar(c,report):
-    for layer,names in [('silver',SILVER),('gold',GOLD)]:
-        for name in names:
-            source=(c.silver if layer=='silver' else c.gold)/name;dest=ROOT/'medallion'/layer/name
-            if dest.exists():raise ValueError('La tabla ya existe; revisar antes de reemplazar: '+str(dest))
-            shutil.move(str(source),str(dest))
+def publicar(c,report,reemplazar=False):
+    backup=c.stage/'respaldo_publicacion'
+    if backup.exists():raise ValueError('Existe un respaldo de publicación; revisar antes de continuar.')
+    moved=[];previous=[]
+    try:
+        for layer,names in [('silver',SILVER),('gold',GOLD)]:
+            for name in names:
+                source=(c.silver if layer=='silver' else c.gold)/name;dest=ROOT/'medallion'/layer/name
+                if dest.exists():
+                    if not reemplazar:raise ValueError('La tabla ya existe: '+str(dest))
+                    old=backup/layer/name;old.parent.mkdir(parents=True,exist_ok=True)
+                    shutil.move(str(dest),str(old));previous.append((dest,old))
+                shutil.move(str(source),str(dest));moved.append((source,dest))
+    except Exception:
+        for source,dest in reversed(moved):shutil.move(str(dest),str(source))
+        for dest,old in reversed(previous):shutil.move(str(old),str(dest))
+        raise
     catalog={p.name:c.spark.read.parquet(str(p)).schema.jsonValue() for p in (ROOT/'medallion/gold').iterdir() if p.is_dir()}
     (ROOT/'calidad/renamu_multianual/CatalogoGold.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2),encoding='utf-8')
     state={'run':c.run,'estado':'PUBLICADO_LOCAL','tipo':'EXTENSION_MULTIANUAL','silver':SILVER,'gold':GOLD,
            'anos_financieros':report['anos_financieros'],'anos_gestion':report['anos_gestion']}
     (ROOT/'medallion/ultima_extension_multianual.json').write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
     (c.stage/'estado_multianual.json').write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
+    (c.stage/'estado.json').write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--run',required=True);p.add_argument('--publicar',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--run',required=True);p.add_argument('--publicar',action='store_true')
+    p.add_argument('--reusar-finanzas',action='store_true');p.add_argument('--reusar-gestion',action='store_true');p.add_argument('--reemplazar',action='store_true');args=p.parse_args()
     stage,sources,catalog=preparar(args.run);cuts=perfilar_sismepre(stage,catalog)
     spark=session();c=Context(spark,args.run)
+    previous_checks=c.stage/'calidad/ControlesSpark.json'
+    if args.reusar_gestion and previous_checks.exists():c.checks=json.loads(previous_checks.read_text())
     try:
-        report=construir(c,sources,cuts)
-        if args.publicar:publicar(c,report)
+        report=construir(c,sources,cuts,args.reusar_finanzas,args.reusar_gestion)
+        c.save_checks()
+        if args.publicar:publicar(c,report,args.reemplazar)
     finally:spark.stop()

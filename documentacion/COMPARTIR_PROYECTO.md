@@ -18,7 +18,7 @@ Necesitas Power BI Desktop para Windows compatible con el formato del proyecto. 
 - Gold y Silver: datos Parquet listos para consultar.
 - Pipelines Python/PySpark, Docker Compose y Dockerfile.
 - Notebook del recorrido Medallion y documentación.
-- Manifiestos de las 33 fuentes originales y evidencia de calidad.
+- Manifiestos de las 73 fuentes originales y evidencia de calidad.
 
 No se distribuyen cachés locales de Power BI, checkpoints de Jupyter, dependencias instaladas ni copias de respaldo. No forman parte de los datos analíticos.
 
@@ -42,3 +42,5 @@ Para reconstruir las nuevas ediciones, descarga tambien [RENAMU_2023_2026.zip](h
 - **Falta un archivo del proyecto:** descarga todas las carpetas, no solo el `.pbip`.
 - **No hay datos tras la primera apertura:** pulsa Actualizar; no se incluye la caché local de otra computadora.
 - **PowerShell bloquea el script:** configura manualmente `FolderGold` en Transformar datos → Administrar parámetros para que apunte a `medallion\gold` de tu descarga.
+
+Para incorporar las fuentes antiguas a una reconstrucción, extrae también [RENAMU_2019_2021.zip](https://github.com/MateoLLash/final_inteligencia/releases/download/renamu-2019-2021-2026-12-02/RENAMU_2019_2021.zip). Las tres entregas contienen los 73 originales registrados. Para abrir Power BI basta Gold del repositorio.

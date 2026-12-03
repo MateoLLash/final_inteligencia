@@ -1,0 +1,11 @@
+﻿{
+    "schema":  "codex.powerbi.unifiedReview.v1",
+    "generated":  "2026-12-02T21:24:33",
+    "source":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\powerbi\\Predial2022",
+    "outputDirectory":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\respaldo_revision_renamu_2019_2026-12-02",
+    "offlineReview":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\respaldo_revision_renamu_2019_2026-12-02\\offline-review\\README.md",
+    "liveStatus":  "Skipped",
+    "liveDetail":  "Skipped by request.",
+    "liveReview":  null,
+    "externalToolRegistration":  "C:\\Users\\MATEO\\Desktop\\final_inteligencia\\calidad\\powerbi_predial\\respaldo_revision_renamu_2019_2026-12-02\\external-tool\\Codex Power BI Workbench.pbitool.json"
+}

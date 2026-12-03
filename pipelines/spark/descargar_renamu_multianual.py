@@ -1,5 +1,6 @@
-"""Descarga bases completas RENAMU 2023–2026 y sus diccionarios oficiales."""
+"""Descarga bases completas RENAMU con los años indicados y sus diccionarios oficiales."""
 from concurrent.futures import ThreadPoolExecutor
+import argparse
 import hashlib
 from html import unescape
 import json
@@ -46,6 +47,12 @@ def download(year):
 
 
 if __name__=='__main__':
-    with ThreadPoolExecutor(max_workers=4) as pool:results=list(pool.map(download,range(2023,2027)))
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--anos',nargs='+',type=int,default=list(range(2023,2027)))
+    args=parser.parse_args()
+    with ThreadPoolExecutor(max_workers=3) as pool:results=list(pool.map(download,args.anos))
     out=ROOT/'calidad/renamu_multianual';out.mkdir(parents=True,exist_ok=True)
-    (out/'Descargas.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
+    previous=json.loads((out/'Descargas.json').read_text(encoding='utf-8')) if (out/'Descargas.json').exists() else []
+    merged={x['ano']:x for x in previous}
+    merged.update({x['ano']:x for x in results})
+    (out/'Descargas.json').write_text(json.dumps([merged[y] for y in sorted(merged)],ensure_ascii=False,indent=2),encoding='utf-8')

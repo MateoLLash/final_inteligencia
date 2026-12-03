@@ -1,9 +1,42 @@
 {
   "version": 3,
   "motor": "PySpark 3.5.7 dentro de Docker",
-  "anos_siaf": [2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026],
-  "versiones_siaf": {"2025":"2025-Ingreso-Mensual.csv","2026":"2026-Ingreso-Diario.csv"},
+  "anos_siaf": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "versiones_siaf": {
+    "2025": "2025-Ingreso-Mensual.csv",
+    "2026": "2026-Ingreso-Diario.csv"
+  },
   "renamu": "RENAMU/Base_RENAMU_2022_f.csv",
   "categorias": "municipalidades/CategoriasMunicipalidades.csv",
-  "nota": "Bronze crudo; Silver y Gold exclusivamente Parquet. Categorías regeneradas; homónimos no se imputan. UBIGEO es la PK municipal y FK de los hechos."
+  "nota": "Bronze crudo; Silver y Gold exclusivamente Parquet. Categorías regeneradas; homónimos no se imputan. UBIGEO es la PK municipal y FK de los hechos.",
+  "renamu_ediciones": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "nota_renamu": "La clave renamu conserva la fuente base 2022. La extension multianual utiliza Descargas.json y FuentesRenamu.json para las ediciones 2019-2026."
 }

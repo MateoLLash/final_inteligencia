@@ -1,0 +1,38 @@
+{
+  "run": "2026-12-02",
+  "estado": "PUBLICADO_LOCAL",
+  "tipo": "EXTENSION_MULTIANUAL",
+  "silver": [
+    "gestion_renamu_multianual",
+    "predial_siaf_multianual",
+    "predial_sismepre_multianual"
+  ],
+  "gold": [
+    "DimGestionMunicipal",
+    "FactSiafPredial",
+    "FactSismeprePredial",
+    "FactPredialIntegrado"
+  ],
+  "anos_financieros": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "anos_gestion": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ]
+}

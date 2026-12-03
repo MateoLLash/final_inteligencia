@@ -39,7 +39,12 @@ IF(A=2025,"2025: SISMEPRE mezcla insoluto e insoluto más reajuste; revisar esa 
             '"A revisar: ejecución menor a 100 % y cobro bajo la mediana. I15: solicitudes de asistencia / municipios a revisar."'),
     }
     for i, (one, two) in lines.items():
-        expression = common + f'''VAR L1 = {one}
+        context=common
+        if i==5:
+            context=common.replace('VAR Aviso =','VAR AvisoGeneral =')+'''VAR Aviso = IF(A=2019,"2019: total de personal incluye locación de servicios; desde 2020 se registra aparte. Comparar I16 con cautela.",
+IF(A=2021,"2021: la etiqueta del total de personal dice 2020; el bloque y componentes indican 2021. Ver nota de fuente.",AvisoGeneral))
+'''
+        expression = context + f'''VAR L1 = {one}
 VAR L2 = {two}
 VAR S = "<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='96' viewBox='0 0 1100 96'><rect width='1100' height='96' rx='10' fill='#E8F4F3'/><g font-family='Segoe UI' font-size='16' fill='#20334D'><text x='16' y='24' font-weight='600'>" & L1 & "</text><text x='16' y='51'>" & L2 & "</text><text x='16' y='79' fill='#53677F'>" & Aviso & "</text></g></svg>"
 RETURN "data:image/svg+xml;utf8," & SUBSTITUTE(S,"#","%23")'''

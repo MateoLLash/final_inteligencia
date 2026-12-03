@@ -86,7 +86,7 @@ def main():
             ):
                 year_slicers.append(v)
                 years=v['filterConfig']['filters'][0]['filter']['Where'][0]['Condition']['In']['Values']
-                expected=range(2017 if page_path.parent.name[:2] in ['01','02'] else 2022,2027)
+                expected=range(2017 if page_path.parent.name[:2] in ['01','02'] else 2019,2027)
                 check('Anios permitidos '+name,[int(x[0]['Literal']['Value'].rstrip('L')) for x in years]==list(expected))
                 obj=v['visual']['objects']
                 check('Seleccion anual unica '+name,obj['selection'][0]['properties']['singleSelect']['expr']['Literal']['Value']=='true')

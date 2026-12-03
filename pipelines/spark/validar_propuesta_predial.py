@@ -15,7 +15,7 @@ from statistics import median
 
 from conceptos import role
 
-ROOT = Path("/workspace")
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "calidad/indicadores/propuesta_predial_2022"
 REG = json.loads((ROOT / "pipelines/spark/fuentes.json").read_text())
 PATHS = {r["Fuente"]: ROOT / r["Bronze"] for r in REG}

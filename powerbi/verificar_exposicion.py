@@ -11,7 +11,7 @@ out=ROOT/'calidad/powerbi_predial/exposicion'
 native=json.loads((out/'Consultas.json').read_text(encoding='utf-8-sig'))
 db=duckdb.connect()
 checks=[]
-for year in [2022,2023,2026]:
+for year in sorted(int(x) for x in native):
     cur=db.execute('SELECT * FROM read_parquet(?) WHERE Ano=?',[str(ROOT/'medallion/gold/FactPredialIntegrado/*.parquet'),year])
     cols=[c[0] for c in cur.description];rows=[dict(zip(cols,r)) for r in cur.fetchall()]
     actual=native[str(year)];eligible=[r for r in rows if r['Elegible06']]

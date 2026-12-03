@@ -77,116 +77,854 @@
              },
     "2019":  {
                  "tramos":  {
-
+                                "Todos":  {
+                                              "[n10]":  365,
+                                              "[n11]":  282,
+                                              "[n12]":  288,
+                                              "[I10]":  3.3861030772948539,
+                                              "[I11]":  -13.3017073606376,
+                                              "[I12]":  6.919066730136251
+                                          },
+                                "Baja":  {
+                                             "[n10]":  122,
+                                             "[n11]":  94,
+                                             "[n12]":  96,
+                                             "[I10]":  0,
+                                             "[I11]":  -18.591253635884883,
+                                             "[I12]":  9.578078639494727
+                                         },
+                                "Media":  {
+                                              "[n10]":  121,
+                                              "[n11]":  94,
+                                              "[n12]":  96,
+                                              "[I10]":  0,
+                                              "[I11]":  -9.05720571271599,
+                                              "[I12]":  0.7154088551532638
+                                          },
+                                "Alta":  {
+                                             "[n10]":  122,
+                                             "[n11]":  94,
+                                             "[n12]":  96,
+                                             "[I10]":  null,
+                                             "[I11]":  -9.3269398840027478,
+                                             "[I12]":  8.9155903049632457
+                                         }
                             },
-                 "priorizar":  {
-
-                               },
+                 "priorizar":  [
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150143",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140108",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "240101",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050116",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150406",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100102",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220809",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200108",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "170301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200507",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100604",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "020101",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220701",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120215",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "230102",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150801",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150504",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200105",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160701",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040108",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150123",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "230109",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160201",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050104",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110501",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160501",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "250305",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120801",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220105",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120432",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150129",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050110",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150806",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140206",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "151004",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130702",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150805",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130402",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "090401",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110108",
+                                       "[Priorizar]":  1
+                                   }
+                               ],
                  "coberturaConWeb":  {
                                          "[Universo]":  1894,
-                                         "[I14]":  null
+                                         "[I14]":  15.153115100316789
                                      },
                  "metricas":  {
                                   "[Ano]":  2019,
                                   "[Universo]":  1894,
-                                  "[I14]":  null,
+                                  "[I14]":  15.153115100316789,
                                   "[I01]":  42.17494667055697,
                                   "[I02]":  86.3578377606596,
                                   "[I03]":  150.64682015855911,
                                   "[I04]":  162.2064106390086,
-                                  "[Nota]":  "2019 · SIAF + SISMEPRE; sin capacidades RENAMU imputadas. Categoría CSV de referencia.",
+                                  "[Nota]":  "2019 · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03.",
                                   "[n01]":  287,
                                   "[n02]":  433,
                                   "[n03]":  436,
                                   "[n04]":  436,
-                                  "[n05]":  null,
-                                  "[n06]":  null,
-                                  "[n07]":  null,
-                                  "[n08]":  null,
-                                  "[n09]":  null,
-                                  "[n10]":  null,
-                                  "[n11]":  null,
-                                  "[n12]":  null,
-                                  "[n13]":  null,
-                                  "[n14]":  null,
-                                  "[n15]":  null,
-                                  "[n16]":  null
+                                  "[n05]":  381,
+                                  "[n06]":  287,
+                                  "[n07]":  381,
+                                  "[n08]":  504,
+                                  "[n09]":  381,
+                                  "[n10]":  365,
+                                  "[n11]":  282,
+                                  "[n12]":  288,
+                                  "[n13]":  287,
+                                  "[n14]":  287,
+                                  "[n15]":  252,
+                                  "[n16]":  282
                               }
              },
     "2020":  {
                  "tramos":  {
-
+                                "Todos":  {
+                                              "[n10]":  533,
+                                              "[n11]":  412,
+                                              "[n12]":  436,
+                                              "[I10]":  0,
+                                              "[I11]":  -8.6728497922484635,
+                                              "[I12]":  -3.2663360781067823
+                                          },
+                                "Baja":  {
+                                             "[n10]":  178,
+                                             "[n11]":  138,
+                                             "[n12]":  146,
+                                             "[I10]":  0,
+                                             "[I11]":  -20.366047712173806,
+                                             "[I12]":  -7.5628488988368332
+                                         },
+                                "Media":  {
+                                              "[n10]":  177,
+                                              "[n11]":  137,
+                                              "[n12]":  145,
+                                              "[I10]":  0,
+                                              "[I11]":  -2.0503813692679174,
+                                              "[I12]":  0.7290305036162863
+                                          },
+                                "Alta":  {
+                                             "[n10]":  178,
+                                             "[n11]":  137,
+                                             "[n12]":  145,
+                                             "[I10]":  4.0141793189350574,
+                                             "[I11]":  -6.3250874447833,
+                                             "[I12]":  7.7358259556517268
+                                         }
                             },
-                 "priorizar":  {
-
-                               },
+                 "priorizar":  [
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100606",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "190111",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "021901",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050116",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150406",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220908",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040520",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110201",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120136",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "080108",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110106",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "170301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130205",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "021808",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140114",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200802",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150404",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220701",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220914",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "030401",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "230110",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140113",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200105",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150512",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140311",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "051102",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040116",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150123",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160201",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050104",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200606",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160501",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120433",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130704",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130106",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "180301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140111",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110508",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150401",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "190301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120407",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100608",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "190113",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "240302",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220705",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "151004",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220803",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "030109",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "081211",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040208",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150729",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140117",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100111",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "090401",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120806",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120210",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130103",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100501",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "090601",
+                                       "[Priorizar]":  1
+                                   }
+                               ],
                  "coberturaConWeb":  {
                                          "[Universo]":  1894,
-                                         "[I14]":  null
+                                         "[I14]":  23.125659978880677
                                      },
                  "metricas":  {
                                   "[Ano]":  2020,
                                   "[Universo]":  1894,
-                                  "[I14]":  null,
+                                  "[I14]":  23.125659978880677,
                                   "[I01]":  52.740734397302134,
                                   "[I02]":  62.21096653065942,
                                   "[I03]":  114.7192838865339,
                                   "[I04]":  119.33630423713927,
-                                  "[Nota]":  "2020 · SIAF + SISMEPRE; sin capacidades RENAMU imputadas. Categoría CSV de referencia.",
+                                  "[Nota]":  "2020 · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03.",
                                   "[n01]":  438,
                                   "[n02]":  440,
                                   "[n03]":  442,
                                   "[n04]":  442,
-                                  "[n05]":  null,
-                                  "[n06]":  null,
-                                  "[n07]":  null,
-                                  "[n08]":  null,
-                                  "[n09]":  null,
-                                  "[n10]":  null,
-                                  "[n11]":  null,
-                                  "[n12]":  null,
-                                  "[n13]":  null,
-                                  "[n14]":  null,
-                                  "[n15]":  null,
-                                  "[n16]":  null
+                                  "[n05]":  550,
+                                  "[n06]":  438,
+                                  "[n07]":  550,
+                                  "[n08]":  500,
+                                  "[n09]":  550,
+                                  "[n10]":  533,
+                                  "[n11]":  412,
+                                  "[n12]":  436,
+                                  "[n13]":  438,
+                                  "[n14]":  438,
+                                  "[n15]":  376,
+                                  "[n16]":  410
                               }
              },
     "2021":  {
                  "tramos":  {
-
+                                "Todos":  {
+                                              "[n10]":  552,
+                                              "[n11]":  410,
+                                              "[n12]":  457,
+                                              "[I10]":  0.15093335961058379,
+                                              "[I11]":  -10.968830291201662,
+                                              "[I12]":  4.4042980143196786
+                                          },
+                                "Baja":  {
+                                             "[n10]":  184,
+                                             "[n11]":  137,
+                                             "[n12]":  153,
+                                             "[I10]":  0,
+                                             "[I11]":  -13.447429323919962,
+                                             "[I12]":  1.4876047460081665
+                                         },
+                                "Media":  {
+                                              "[n10]":  184,
+                                              "[n11]":  136,
+                                              "[n12]":  152,
+                                              "[I10]":  0,
+                                              "[I11]":  -9.1138781813643845,
+                                              "[I12]":  -1.7281428178005243
+                                          },
+                                "Alta":  {
+                                             "[n10]":  184,
+                                             "[n11]":  137,
+                                             "[n12]":  152,
+                                             "[I10]":  null,
+                                             "[I11]":  -4.3805006246444194,
+                                             "[I12]":  6.5184832281469625
+                                         }
                             },
-                 "priorizar":  {
-
-                               },
+                 "priorizar":  [
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120421",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "021901",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "190111",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130401",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050116",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150507",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100102",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150102",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "250301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150703",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120302",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "021809",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "030213",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160108",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040205",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200507",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "081304",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130205",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "010301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040109",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040204",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140113",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100701",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140201",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "090201",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "051006",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150604",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110112",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "040116",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150123",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160201",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050104",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "190202",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "160501",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140120",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "130704",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "090308",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "100301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "020801",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "180301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140111",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140301",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110110",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120407",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "050110",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "190113",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220705",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "060601",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "081203",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200703",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "150805",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "140117",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "200110",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "051010",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "220909",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120806",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "120303",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "180201",
+                                       "[Priorizar]":  1
+                                   }
+                               ],
                  "coberturaConWeb":  {
                                          "[Universo]":  1894,
-                                         "[I14]":  null
+                                         "[I14]":  24.023231256599789
                                      },
                  "metricas":  {
                                   "[Ano]":  2021,
                                   "[Universo]":  1894,
-                                  "[I14]":  null,
+                                  "[I14]":  24.023231256599789,
                                   "[I01]":  52.049622750778184,
                                   "[I02]":  79.682328175875625,
                                   "[I03]":  169.62041803278689,
                                   "[I04]":  163.23525701671397,
-                                  "[Nota]":  "2021 · SIAF + SISMEPRE; sin capacidades RENAMU imputadas. Categoría CSV de referencia.",
+                                  "[Nota]":  "2021 · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03.",
                                   "[n01]":  455,
                                   "[n02]":  458,
                                   "[n03]":  459,
                                   "[n04]":  459,
-                                  "[n05]":  null,
-                                  "[n06]":  null,
-                                  "[n07]":  null,
-                                  "[n08]":  null,
-                                  "[n09]":  null,
-                                  "[n10]":  null,
-                                  "[n11]":  null,
-                                  "[n12]":  null,
-                                  "[n13]":  null,
-                                  "[n14]":  null,
-                                  "[n15]":  null,
-                                  "[n16]":  null
+                                  "[n05]":  573,
+                                  "[n06]":  455,
+                                  "[n07]":  573,
+                                  "[n08]":  842,
+                                  "[n09]":  573,
+                                  "[n10]":  552,
+                                  "[n11]":  410,
+                                  "[n12]":  457,
+                                  "[n13]":  455,
+                                  "[n14]":  455,
+                                  "[n15]":  455,
+                                  "[n16]":  407
                               }
              },
     "2022":  {
@@ -402,11 +1140,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "130704",
+                                       "DimGestionMunicipal[UBIGEO]":  "250201",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "250201",
+                                       "DimGestionMunicipal[UBIGEO]":  "130704",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -758,11 +1496,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "200606",
+                                       "DimGestionMunicipal[UBIGEO]":  "100602",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "100602",
+                                       "DimGestionMunicipal[UBIGEO]":  "200606",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -802,19 +1540,19 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "220804",
-                                       "[Priorizar]":  1
-                                   },
-                                   {
                                        "DimGestionMunicipal[UBIGEO]":  "120701",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "110102",
+                                       "DimGestionMunicipal[UBIGEO]":  "220804",
                                        "[Priorizar]":  1
                                    },
                                    {
                                        "DimGestionMunicipal[UBIGEO]":  "040106",
+                                       "[Priorizar]":  1
+                                   },
+                                   {
+                                       "DimGestionMunicipal[UBIGEO]":  "110102",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -1018,11 +1756,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "120136",
+                                       "DimGestionMunicipal[UBIGEO]":  "211201",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "211201",
+                                       "DimGestionMunicipal[UBIGEO]":  "120136",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -1286,11 +2024,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "120136",
+                                       "DimGestionMunicipal[UBIGEO]":  "211201",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "211201",
+                                       "DimGestionMunicipal[UBIGEO]":  "120136",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -1314,11 +2052,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "010301",
+                                       "DimGestionMunicipal[UBIGEO]":  "150505",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "150505",
+                                       "DimGestionMunicipal[UBIGEO]":  "010301",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -1550,11 +2288,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "051009",
+                                       "DimGestionMunicipal[UBIGEO]":  "250301",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "250301",
+                                       "DimGestionMunicipal[UBIGEO]":  "051009",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -1690,11 +2428,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "200308",
+                                       "DimGestionMunicipal[UBIGEO]":  "030220",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "030220",
+                                       "DimGestionMunicipal[UBIGEO]":  "200308",
                                        "[Priorizar]":  1
                                    },
                                    {
@@ -1746,11 +2484,11 @@
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "050403",
+                                       "DimGestionMunicipal[UBIGEO]":  "120604",
                                        "[Priorizar]":  1
                                    },
                                    {
-                                       "DimGestionMunicipal[UBIGEO]":  "120604",
+                                       "DimGestionMunicipal[UBIGEO]":  "050403",
                                        "[Priorizar]":  1
                                    },
                                    {

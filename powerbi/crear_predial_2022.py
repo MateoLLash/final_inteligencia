@@ -420,7 +420,7 @@ def begin(number,title,question,n):
     if number>=3:common.append(('TipoMunicipalNombre','Tipo municipal'))
     for i,(field,label) in enumerate(common):
         slicer(field,label,20,112+i*(80 if number>=3 else 93),190,68 if number>=3 else 78)
-    years=list(range(2022,2027)) if number>=3 else list(range(2017,2027))
+    years=list(range(2019,2027)) if number>=3 else list(range(2017,2027))
     yr=slicer('Ano','Año de análisis',20,512 if number>=3 else 484,190,68 if number>=3 else 78,table='DimAno',selected=2022)
     yr['filterConfig']={'filters':[{'name':'anos_disponibles','field':C('Ano','DimAno')['field'],'type':'Categorical',
         'filter':{'Version':2,'From':[{'Name':'a','Entity':'DimAno','Type':0}],
@@ -545,7 +545,7 @@ def main():
                     'Terciles dinámicos por recaudación para I10, I11 e I12; empates se mantienen y no hay respaldo automático a otro grupo.']}
     save(OUT/'EstadoValidacion.json',plan)
     save(ROOT/'calidad/powerbi_predial/PlanDiseno.json',plan)
-    (OUT/'LEEME.md').write_text('# Predial integrado multianual\n\nAbrir `Predial2022.pbip` en Power BI Desktop y actualizar. Páginas 1–2: 2017–2026; páginas 3–6: 2022–2026. Las consultas leen Gold Parquet. Revisar GUIA.md para cortes y cobertura; 2026 es parcial.\n\nSe mantienen las instantáneas anteriores. El estado de validación distingue revisión estática, cálculo nativo y revisión visual.\n',encoding='utf-8')
+    (OUT/'LEEME.md').write_text('# Predial integrado multianual\n\nAbrir `Predial2022.pbip` en Power BI Desktop y actualizar. Páginas 1–2: 2017–2026; páginas 3–6: 2019–2026. Las consultas leen Gold Parquet. Revisar GUIA.md para cortes y cobertura; 2026 es parcial.\n\nSe mantienen las instantáneas anteriores. El estado de validación distingue revisión estática, cálculo nativo y revisión visual.\n',encoding='utf-8')
     print(json.dumps(plan,ensure_ascii=False,indent=2))
 
 

@@ -8,10 +8,10 @@ El punto de entrada sigue siendo `Predial2022.pbip`, para conservar los enlaces 
 |---|---|---|
 | 1. Presupuesto y recaudación | 2017–2026 | SIAF y SISMEPRE |
 | 2. Base tributaria | 2017–2026 | SIAF y SISMEPRE |
-| 3. Eficiencia de cobranza | 2022–2026 | SIAF, SISMEPRE y RENAMU |
-| 4. Deuda y cobranza coactiva | 2022–2026 | SISMEPRE y RENAMU |
-| 5. Capacidad tributaria | 2022–2026 | SISMEPRE y RENAMU |
-| 6. Capacidad y resultados | 2022–2026 | SIAF, SISMEPRE y RENAMU |
+| 3. Eficiencia de cobranza | 2019–2026 | SIAF, SISMEPRE y RENAMU |
+| 4. Deuda y cobranza coactiva | 2019–2026 | SISMEPRE y RENAMU |
+| 5. Capacidad tributaria | 2019–2026 | SISMEPRE y RENAMU |
+| 6. Capacidad y resultados | 2019–2026 | SIAF, SISMEPRE y RENAMU |
 
 Cada página empieza en 2022 y permite elegir un solo año. La cabecera y el pie cambian con la selección. I02, PIM sobre emisión, aparece también como tarjeta en la primera página. SIAF 2009–2016 se conserva en Gold, pero esos años no tienen los componentes SISMEPRE necesarios para estos indicadores.
 
@@ -39,7 +39,7 @@ La relación central utiliza **ClaveMunicipioAno**, por ejemplo `2024|150101`. U
 - Cada indicador tiene su propia población válida. Un espacio vacío puede indicar un componente ausente o menos de diez municipios en alguno de los grupos.
 - Los terciles se recalculan para el año y territorio seleccionados; los empates permanecen juntos.
 - La cobertura conserva año, territorio y categoría e ignora filtros de capacidades.
-- Antes de 2022 no se imputan capacidades RENAMU. Las categorías del CSV se usan como referencia, sin inventar vigencia anual.
+- Antes de 2019 no se imputan capacidades RENAMU. Las categorías del CSV se usan como referencia, sin inventar vigencia anual.
 - Los SVG reaccionan a filtros, aunque sus elementos internos no permiten seleccionar grupos. Los arcos llegan a 100 %, conservando el valor numérico completo.
 - Las diferencias entre grupos describen asociaciones, no causalidad.
 
@@ -57,7 +57,7 @@ Para canales de pago se utilizan cuatro canales comunes a todas las ediciones. L
 
 ## Validación
 
-Se procesó el bloque de indicadores y sus dimensiones en una base temporal del motor de Power BI Desktop, separada del informe abierto. Las 104 medidas se ejecutaron sin errores. El resultado de 2022 pasó 60 controles independientes; la ampliación de datos pasó 718 227 comparaciones. Diez ejercicios y los tramos de las cinco ediciones RENAMU pasaron 380 comprobaciones DAX independientes.
+Se procesó el bloque de indicadores y sus dimensiones en una base temporal del motor de Power BI Desktop, separada del informe abierto. Las 104 medidas se ejecutaron sin errores. El resultado de 2022 pasó 60 controles independientes; la ampliación de datos pasó 791 313 comparaciones. Diez ejercicios y los tramos de las cinco ediciones RENAMU pasaron 452 comprobaciones DAX independientes.
 
 Evidencias: `calidad/powerbi_predial/ResultadosDAX.json`, `ContrasteIndependienteDAX.json`, `RevisionEstatica.json` y `calidad/renamu_multianual/ContrasteIndependiente.json`, `ContrasteDAXporAno.json`.
 
@@ -67,4 +67,8 @@ Los esquemas, referencias y márgenes se verifican estáticamente. La apariencia
 
 Las tarjetas distinguen municipios validos y universo del ambito. Cada pagina incluye tres frases dinamicas sobre cobertura, calculo y limites del periodo. Las tablas tienen encabezados cortos y anchos explicitos. Las paginas 3 y 5 usan tres tramos exhaustivos de cobro en lugar de dispersiones comprimidas por extremos. I06 muestra 0 % cuando no hay exitos y el denominador es positivo; I08 avisa cuando falta el saldo.
 
-Guion con ejemplos: `documentacion/Guion_dashboards_multianual.md`. Los 104 calculos DAX pasaron sin errores; 38 controles independientes verifican los nuevos tramos, ceros y faltantes. La ultima prueba nativa reproceso solo las tablas implicadas en los indicadores, sus dimensiones y auxiliares. Las tablas historicas de Gold no cambiaron. Falta revisar el lienzo actualizado completo en Desktop.
+Guion con ejemplos: `documentacion/Guion_dashboards_multianual.md`. Los 104 calculos DAX pasaron sin errores; 74 controles independientes verifican los nuevos tramos, ceros y faltantes. La ultima prueba nativa reproceso solo las tablas implicadas en los indicadores, sus dimensiones y auxiliares. Las tablas historicas de Gold no cambiaron. Falta revisar el lienzo actualizado completo en Desktop.
+
+## RENAMU 2019–2021
+
+Las equivalencias de las ediciones antiguas se documentan en `documentacion/RENAMU_2019_2021.md`. En 2019 el personal total incluye locación de servicios, presentada aparte desde 2020. El diccionario 2021 tiene una discrepancia temporal en la etiqueta de P19M_T; se documenta la interpretación según el bloque. El panel de la página 5 muestra estas advertencias al elegir esos años.

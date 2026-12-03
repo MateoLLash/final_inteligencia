@@ -1,0 +1,147 @@
+[
+  {
+    "regla": "PK_RENAMU_2019_MODULO_0",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_RENAMU_2019_MODULO_1",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "MODULOS_IGUAL_UNIVERSO_2019_1",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_RENAMU_2019_MODULO_2",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "MODULOS_IGUAL_UNIVERSO_2019_2",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_RENAMU_2019_MODULO_3",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "MODULOS_IGUAL_UNIVERSO_2019_3",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2019",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_RENAMU_2020_MODULO_0",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_RENAMU_2020_MODULO_1",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "MODULOS_IGUAL_UNIVERSO_2020_1",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_RENAMU_2020_MODULO_2",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "MODULOS_IGUAL_UNIVERSO_2020_2",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_RENAMU_2020_MODULO_3",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "MODULOS_IGUAL_UNIVERSO_2020_3",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2020",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2021",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2022",
+    "resultado": "CUMPLE",
+    "detalle": "1874 filas / 1874 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2023",
+    "resultado": "CUMPLE",
+    "detalle": "1891 filas / 1891 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2024",
+    "resultado": "CUMPLE",
+    "detalle": "1891 filas / 1891 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2025",
+    "resultado": "CUMPLE",
+    "detalle": "1891 filas / 1891 claves"
+  },
+  {
+    "regla": "PK_GESTION_RENAMU2026",
+    "resultado": "CUMPLE",
+    "detalle": "1892 filas / 1892 claves"
+  },
+  {
+    "regla": "REUSO_FINANZAS_PUBLICADAS",
+    "resultado": "CUMPLE",
+    "detalle": "Se conservan las tablas financieras previamente conciliadas; solo se amplía RENAMU."
+  },
+  {
+    "regla": "REUSO_GESTION_VALIDADA",
+    "resultado": "CUMPLE",
+    "detalle": "Parquet de capacidades validado y contrastado con CSV independientes."
+  },
+  {
+    "regla": "UBIGEO_RENAMU_CON_REFERENCIA",
+    "resultado": "CUMPLE",
+    "detalle": "Los nuevos municipios sin categoría deben conservarse; nunca se imputan categorías."
+  },
+  {
+    "regla": "PK_INTEGRADO_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": "18909 filas / 18909 claves"
+  },
+  {
+    "regla": "PK_DIM_GESTION_MULTIANUAL",
+    "resultado": "CUMPLE",
+    "detalle": "18909 filas / 18909 claves"
+  },
+  {
+    "regla": "CLAVES_MUNICIPIO_ANO",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  },
+  {
+    "regla": "REGRESION_EXACTA_2022",
+    "resultado": "CUMPLE",
+    "detalle": ""
+  }
+]

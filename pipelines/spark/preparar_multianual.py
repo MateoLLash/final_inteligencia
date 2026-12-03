@@ -34,6 +34,11 @@ def preparar(run):
     downloads=json.loads((quality/'Descargas.json').read_text(encoding='utf-8'))
     sources={2022:'RENAMU/Base_RENAMU_2022_f.csv'};evidence=[]
     for item in downloads:
+        if item['ano']<2022:
+            from renamu_antiguo import registrar
+            src,records=registrar(item,catalog,registry)
+            sources[item['ano']]=src;evidence.extend(records)
+            continue
         start=time.monotonic();year=item['ano'];folder=ROOT/'entradas/RENAMU'/str(year)
         files=list((folder/'contenido').rglob('*.csv'))
         if not files:

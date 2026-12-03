@@ -21,7 +21,7 @@ try {
         foreach($i in 1..16) {$label=('{0:00}' -f $i);$expr+=',"n'+$label+'",[n indicador '+$label+']'}
         $metrics=Query ('EVALUATE CALCULATETABLE(ROW('+$expr+'),TREATAS({'+$year+'},DimAno[Ano]))')
         $scopes=[ordered]@{}
-        if($year -ge 2022) {
+        if($year -ge 2019) {
             foreach($level in @('Todos','Baja','Media','Alta')) {
                 $q='EVALUATE CALCULATETABLE(ROW("n10",[n indicador 10],"n11",[n indicador 11],"n12",[n indicador 12],"I10",[I10 Brecha por área],"I11",[I11 Brecha Carga],"I12",[I12 Brecha conectividad]),TREATAS({'+$year+'},DimAno[Ano]),TREATAS({"'+$level+'"},TramoRecaudacion[Nivel]))'
                 $scopes[$level]=Query $q

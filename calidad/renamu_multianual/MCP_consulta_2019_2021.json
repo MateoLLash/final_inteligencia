@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"message\":\"DAX query executed successfully, returned 3 rows in 270ms\",\"operation\":\"Execute\",\"data\":{\"rowCount\":3,\"isTruncated\":false,\"columns\":[{\"name\":\"DimAno[Ano]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":0},{\"name\":\"[RegistrosRENAMU]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":1},{\"name\":\"[Universo]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":2},{\"name\":\"[ValidosI06]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":3},{\"name\":\"[I06]\",\"dataType\":\"Double\",\"isNullable\":true,\"ordinal\":4},{\"name\":\"[ValidosI11]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":5},{\"name\":\"[ValidosI12]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":6},{\"name\":\"[ValidosI16]\",\"dataType\":\"Int64\",\"isNullable\":true,\"ordinal\":7}],\"rows\":[{\"DimAno[Ano]\":2019,\"[RegistrosRENAMU]\":1874,\"[Universo]\":1894,\"[ValidosI06]\":287,\"[I06]\":17.421602787456447,\"[ValidosI11]\":282,\"[ValidosI12]\":288,\"[ValidosI16]\":282},{\"DimAno[Ano]\":2020,\"[RegistrosRENAMU]\":1874,\"[Universo]\":1894,\"[ValidosI06]\":438,\"[I06]\":24.200913242009133,\"[ValidosI11]\":412,\"[ValidosI12]\":436,\"[ValidosI16]\":410},{\"DimAno[Ano]\":2021,\"[RegistrosRENAMU]\":1874,\"[Universo]\":1894,\"[ValidosI06]\":455,\"[I06]\":27.032967032967033,\"[ValidosI11]\":410,\"[ValidosI12]\":457,\"[ValidosI16]\":407}],\"executionTimeMs\":270}}"
+    }
+  ],
+  "isError": false
+}

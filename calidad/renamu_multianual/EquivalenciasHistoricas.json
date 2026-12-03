@@ -1,0 +1,66 @@
+[
+  {
+    "ano": 2019,
+    "diccionario": "documentacion/fuentes/Diccionario_RENAMU_2019_INEI.pdf",
+    "sha256": "142c58fc7a670c133487afd01d7246bb8e88b7571bcbdece411567ce43691577",
+    "paginas_inspeccionadas": [
+      3,
+      4,
+      5,
+      9,
+      28
+    ],
+    "equivalencias": {
+      "SistemaRentas": "C02.P18_7",
+      "PersonalTotal": "C03.P20M_T",
+      "Equipos": "C02.P14A_1..9",
+      "Internet": "C02.P15A_1",
+      "Area": "C06.P33_1..3"
+    },
+    "codificacion": "windows-1252",
+    "llave": "ccdd + ccpp + ccdi con dos posiciones cada uno; 2021 Ubigeo",
+    "observacion": "El total incluye locacion de servicios (SM/SH); desde 2020 se presenta aparte. I16 comparar con cautela."
+  },
+  {
+    "ano": 2020,
+    "diccionario": "documentacion/fuentes/Diccionario_RENAMU_2020_INEI.pdf",
+    "sha256": "1f61cd24e0647f089ddbd56e70f4aac466cb5f44717e4eb1d233a88a796fead1",
+    "paginas_inspeccionadas": [
+      3,
+      5,
+      8,
+      25,
+      26
+    ],
+    "equivalencias": {
+      "SistemaRentas": "C02.P17_7",
+      "PersonalTotal": "C03.P19M_T",
+      "Equipos": "C02.P13A_1..9",
+      "Internet": "C02.P14A_1",
+      "Area": "C06.P33_1..3"
+    },
+    "codificacion": "windows-1252",
+    "llave": "ccdd + ccpp + ccdi con dos posiciones cada uno; 2021 Ubigeo"
+  },
+  {
+    "ano": 2021,
+    "diccionario": "documentacion/fuentes/Diccionario_RENAMU_2021_INEI.pdf",
+    "sha256": "339af2e8be592b36279cc8ab1958265a6951e2c6f9e6431f61329c49432890ee",
+    "paginas_inspeccionadas": [
+      4,
+      5,
+      8,
+      21
+    ],
+    "equivalencias": {
+      "SistemaRentas": "P17_7",
+      "PersonalTotal": "P19M_T",
+      "Equipos": "P13A_1..9 y P13_1..9",
+      "Internet": "P14A_1",
+      "Area": "P33A"
+    },
+    "codificacion": "windows-1252",
+    "llave": "ccdd + ccpp + ccdi con dos posiciones cada uno; 2021 Ubigeo",
+    "observacion": "P19M_T dice marzo 2020 en la celda, pero bloque y componentes indican marzo 2021. Interpretacion segun bloque, no rectificacion oficial."
+  }
+]

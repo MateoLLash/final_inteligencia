@@ -1,5 +1,7 @@
 # Ampliación multianual: RENAMU 2023–2026
 
+Esta sección conserva la ampliación inicial del 1 de diciembre. La versión vigente incorpora también [RENAMU 2019–2021](RENAMU_2019_2021.md).
+
 Publicación local: **1 de diciembre de 2026**. Ejecución: `2026-12-01`.
 
 ## Fuentes descargadas

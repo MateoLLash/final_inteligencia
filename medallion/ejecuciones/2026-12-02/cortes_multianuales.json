@@ -1,0 +1,226 @@
+[
+  {
+    "Ano": 2017,
+    "Rol": "EMISION",
+    "Aplicacion": 2021,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2018,
+    "Rol": "EMISION",
+    "Aplicacion": 2022,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2019,
+    "Rol": "EMISION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2020,
+    "Rol": "EMISION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2021,
+    "Rol": "EMISION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2018,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2021,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2019,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2022,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2020,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2021,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2017,
+    "Rol": "SALDOS",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2018,
+    "Rol": "SALDOS",
+    "Aplicacion": 2023,
+    "Periodo": 2,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2019,
+    "Rol": "SALDOS",
+    "Aplicacion": 2023,
+    "Periodo": 2,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2020,
+    "Rol": "SALDOS",
+    "Aplicacion": 2023,
+    "Periodo": 2,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2021,
+    "Rol": "SALDOS",
+    "Aplicacion": 2024,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2022,
+    "Rol": "EMISION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2022,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2023,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2022,
+    "Rol": "SALDOS",
+    "Aplicacion": 2024,
+    "Periodo": 2,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2023,
+    "Rol": "EMISION",
+    "Aplicacion": 2024,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2023,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2024,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2023,
+    "Rol": "SALDOS",
+    "Aplicacion": 2026,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2024,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2024,
+    "Periodo": null,
+    "Modo": "MENSUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2024,
+    "Rol": "EMISION",
+    "Aplicacion": 2025,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2024,
+    "Rol": "SALDOS",
+    "Aplicacion": 2026,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2025,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2025,
+    "Periodo": null,
+    "Modo": "MENSUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2025,
+    "Rol": "SALDOS",
+    "Aplicacion": 2026,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2025,
+    "Rol": "EMISION",
+    "Aplicacion": 2026,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2026,
+    "Rol": "EMISION",
+    "Aplicacion": 2026,
+    "Periodo": 1,
+    "Modo": "ANUAL",
+    "MesCorte": 12
+  },
+  {
+    "Ano": 2026,
+    "Rol": "RECAUDACION",
+    "Aplicacion": 2026,
+    "Periodo": null,
+    "Modo": "MENSUAL",
+    "MesCorte": 6
+  }
+]

@@ -1,5 +1,121 @@
 [
   {
+    "ano": 2019,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2019-instituto-nacional-de-estad%C3%ADstica-e",
+    "zip": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2019.zip",
+      "archivo": "entradas/RENAMU/2019/RENAMU_2019_completo.zip",
+      "bytes": 2570232,
+      "sha256": "0d5cb2598d989c19a98af5d44e00b708383057b78006d3026d846fac42494a7d"
+    },
+    "diccionario": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2019/Diccionario.pdf",
+      "archivo": "entradas/RENAMU/2019/Diccionario_RENAMU_2019.pdf",
+      "bytes": 825549,
+      "sha256": "142c58fc7a670c133487afd01d7246bb8e88b7571bcbdece411567ce43691577"
+    },
+    "archivos_zip": [
+      "656-Modulo1486/",
+      "656-Modulo1486/C10.csv",
+      "656-Modulo1486/C11.csv",
+      "656-Modulo1486/C12.csv",
+      "656-Modulo1486/C13.csv",
+      "656-Modulo1486/C14.csv",
+      "656-Modulo1486/C15.csv",
+      "656-Modulo1486/C16.csv",
+      "656-Modulo1486/C17.csv",
+      "656-Modulo1486/C18.csv",
+      "656-Modulo1486/C19.csv",
+      "656-Modulo1486/Módulo V.pdf",
+      "656-Modulo1482/",
+      "656-Modulo1482/CDIR.csv",
+      "656-Modulo1482/Módulo I.pdf",
+      "656-Modulo1483/",
+      "656-Modulo1483/C01.csv",
+      "656-Modulo1483/C02.csv",
+      "656-Modulo1483/Módulo II.pdf",
+      "656-Modulo1484/",
+      "656-Modulo1484/C03.csv",
+      "656-Modulo1484/C04.csv",
+      "656-Modulo1484/Módulo III.pdf",
+      "656-Modulo1485/",
+      "656-Modulo1485/C05.csv",
+      "656-Modulo1485/C06.csv",
+      "656-Modulo1485/C07.csv",
+      "656-Modulo1485/C08.csv",
+      "656-Modulo1485/C09.csv",
+      "656-Modulo1485/Módulo IV.pdf"
+    ]
+  },
+  {
+    "ano": 2020,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2020-instituto-nacional-de-estad%C3%ADstica-e",
+    "zip": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2020.zip",
+      "archivo": "entradas/RENAMU/2020/RENAMU_2020_completo.zip",
+      "bytes": 2590903,
+      "sha256": "03a7bc7d58344e92fb9ad43358c1dd481016e470b1251e0306b0bc59b7b2a012"
+    },
+    "diccionario": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2020/Diccionario.pdf",
+      "archivo": "entradas/RENAMU/2020/Diccionario_RENAMU_2020.pdf",
+      "bytes": 867927,
+      "sha256": "1f61cd24e0647f089ddbd56e70f4aac466cb5f44717e4eb1d233a88a796fead1"
+    },
+    "archivos_zip": [
+      "730-Modulo1589/",
+      "730-Modulo1589/C03.csv",
+      "730-Modulo1589/C04.csv",
+      "730-Modulo1589/Módulo III.pdf",
+      "730-Modulo1590/",
+      "730-Modulo1590/C05.csv",
+      "730-Modulo1590/C06.csv",
+      "730-Modulo1590/C07.csv",
+      "730-Modulo1590/C08.csv",
+      "730-Modulo1590/Módulo IV.pdf",
+      "730-Modulo1591/",
+      "730-Modulo1591/C09.csv",
+      "730-Modulo1591/C10.csv",
+      "730-Modulo1591/C11.csv",
+      "730-Modulo1591/C12.csv",
+      "730-Modulo1591/C13.csv",
+      "730-Modulo1591/C14.csv",
+      "730-Modulo1591/C15.csv",
+      "730-Modulo1591/C16.csv",
+      "730-Modulo1591/C17.csv",
+      "730-Modulo1591/C18.csv",
+      "730-Modulo1591/Módulo V.pdf",
+      "730-Modulo1587/",
+      "730-Modulo1587/CDIR.csv",
+      "730-Modulo1587/Módulo I.pdf",
+      "730-Modulo1588/",
+      "730-Modulo1588/C01.csv",
+      "730-Modulo1588/C02.csv",
+      "730-Modulo1588/Módulo II.pdf"
+    ]
+  },
+  {
+    "ano": 2021,
+    "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2021-instituto-nacional-de-estad%C3%ADstica-e",
+    "zip": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DATA/2021.zip",
+      "archivo": "entradas/RENAMU/2021/RENAMU_2021_completo.zip",
+      "bytes": 1819406,
+      "sha256": "097c561b6d202878114cbc7bf0d8f038356ef40e3a297e627a871c5d7bc18972"
+    },
+    "diccionario": {
+      "url": "https://www.inei.gob.pe/media/DATOS_ABIERTOS/RENAMU/DICCIONARIO/2021/Diccionario.pdf",
+      "archivo": "entradas/RENAMU/2021/Diccionario_RENAMU_2021.pdf",
+      "bytes": 678178,
+      "sha256": "339af2e8be592b36279cc8ab1958265a6951e2c6f9e6431f61329c49432890ee"
+    },
+    "archivos_zip": [
+      "756-Modulo1658/",
+      "756-Modulo1658/Base_Renamu_2021_vf.csv",
+      "756-Modulo1658/Diccionario_BD_2021.pdf"
+    ]
+  },
+  {
     "ano": 2023,
     "pagina": "https://www.datosabiertos.gob.pe/dataset/registro-nacional-de-municipalidades-renamu-2023-instituto-nacional-de-estad%C3%ADstica-e",
     "zip": {

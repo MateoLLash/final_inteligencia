@@ -5,5 +5,6 @@ RUN python3 -m pip install --no-cache-dir \
     openpyxl==3.1.5 \
     jupyterlab==4.2.5 \
     ipykernel==6.29.5 \
-    nbconvert==7.16.6
+    nbconvert==7.16.6 \
+    duckdb==1.1.3
 WORKDIR /workspace

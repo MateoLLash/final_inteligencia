@@ -65,7 +65,10 @@ def ratio(a, b, scale=100):
 
 # %% 2. Bronze → Silver: atributos RENAMU con fecha de referencia
 def gestion(c, ano=2022, fuente=None, destino="gestion_renamu_2022"):
-    raw = c.read(fuente or c.config["renamu"])
+    if isinstance(fuente,list):
+        from renamu_antiguo import leer_spark
+        raw=leer_spark(c,fuente,ano)
+    else:raw = c.read(fuente or c.config["renamu"])
     equipos = list(range(1, 10)) + ([10] if "P13A_10" in raw.columns else [])
     staff = number("P32_2_T")
     valid_staff = (
@@ -103,7 +106,8 @@ def gestion(c, ano=2022, fuente=None, destino="gestion_renamu_2022"):
         *[option("VFI_P31", f"P31_{i}", i).alias(f"Canal{i}") for i in range(1, 5)],
         (option("VFI_P31", "P31_6", 6) if "P31_6" in raw.columns else F.lit(None).cast('int')).alias('CanalBilleteraDigital'),
         *[
-            conditional_count("VFI_P13", f"P13_{i}", f"P13A_{i}").alias(f"Equipos{i}")
+            (F.when((F.trim('VFI_P13')=='1') & (number(f'P13A_{i}')>=0) & (number(f'P13A_{i}')==F.floor(number(f'P13A_{i}'))),number(f'P13A_{i}')).cast('long')
+             if ano<=2020 else conditional_count("VFI_P13", f"P13_{i}", f"P13A_{i}")).alias(f"Equipos{i}")
             for i in equipos
         ],
         conditional_count("VFI_P14", "P14", "P14A_1").alias("ComputadorasInternet"),

@@ -14,7 +14,7 @@ function Query([string]$dax){
 }
 $results=[ordered]@{}
 try{
-    foreach($year in @(2022,2023,2026)){
+    foreach($year in @(2019,2020,2021,2022,2023,2026)){
         $groups=Query ('EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(DimGestionMunicipal[GrupoWeb],"n",[n indicador 06],"porcentaje",[I06 Cumplimiento según web]),TREATAS({'+$year+'},DimAno[Ano]))')
         $levels=Query ('EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(NivelCobro[Nivel],"n06",[Municipios por nivel 06],"n11",[Municipios por nivel 11]),TREATAS({'+$year+'},DimAno[Ano]))')
         $totals=Query ('EVALUATE CALCULATETABLE(ROW("n06",[n indicador 06],"n11",[n indicador 11],"saldo",[Saldo disponible tarjeta],"cobertura08",[Cobertura visible 08]),TREATAS({'+$year+'},DimAno[Ano]))')

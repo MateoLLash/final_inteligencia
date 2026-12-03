@@ -34,9 +34,9 @@
                     "Recaudado millones":  2387.93465328,
                     "PIM millones":  2436.341564,
                     "Emisión millones":  2629.5849216900006,
-                    "Saldo millones":  7788.1593172499979,
-                    "Cobranza corriente millones":  1696.2013708299994,
-                    "Recuperación anterior millones":  569.80705582999985,
+                    "Saldo millones":  7788.15931725,
+                    "Cobranza corriente millones":  1696.2013708299999,
+                    "Recuperación anterior millones":  569.80705583,
                     "Afectos reportados":  5838056,
                     "Umbral cobro para web":  47.1488973670971,
                     "n cumple referencias":  111,
@@ -340,11 +340,11 @@
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestionMunicipal[UBIGEO]":  "130704",
+                          "DimGestionMunicipal[UBIGEO]":  "250201",
                           "[Priorizar]":  1
                       },
                       {
-                          "DimGestionMunicipal[UBIGEO]":  "250201",
+                          "DimGestionMunicipal[UBIGEO]":  "130704",
                           "[Priorizar]":  1
                       },
                       {

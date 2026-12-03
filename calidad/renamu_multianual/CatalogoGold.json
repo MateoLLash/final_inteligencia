@@ -592,6 +592,12 @@
         "metadata": {}
       },
       {
+        "name": "Equipos10",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
         "name": "Categoria",
         "type": "string",
         "nullable": true,
@@ -624,12 +630,6 @@
       {
         "name": "TieneRENAMU",
         "type": "boolean",
-        "nullable": true,
-        "metadata": {}
-      },
-      {
-        "name": "Equipos10",
-        "type": "long",
         "nullable": true,
         "metadata": {}
       }
@@ -1046,6 +1046,12 @@
       {
         "name": "PesoPersonal",
         "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "Equipos10",
+        "type": "long",
         "nullable": true,
         "metadata": {}
       },
@@ -1502,12 +1508,6 @@
       {
         "name": "TieneRENAMU",
         "type": "boolean",
-        "nullable": true,
-        "metadata": {}
-      },
-      {
-        "name": "Equipos10",
-        "type": "long",
         "nullable": true,
         "metadata": {}
       }

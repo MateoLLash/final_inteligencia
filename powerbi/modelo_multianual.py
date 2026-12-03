@@ -22,7 +22,7 @@ in Tipo'''.replace('FIELDS',fields(dim_types)).replace('TYPES',m_types(dim_types
     fact_m='let Base = Table.SelectColumns(LeerGold("FactPredialIntegrado"), '+fields(fact_types)+'), Tipos = Table.TransformColumnTypes(Base, '+m_types(fact_types)+') in Tipos'
     tables=[table('DimGestionMunicipal',[column(k,v) for k,v in dim_types.items()]+[column(k) for k in b['DIM_NEW']],dim_m),
             table('FactPredialIntegrado',[column(k,v) for k,v in fact_types.items()],fact_m)]
-    tables[0]['description']='Dimensión municipal por ejercicio: RENAMU 2022–2026 y universo financiero sin capacidades imputadas para años anteriores. PK ClaveMunicipioAno.'
+    tables[0]['description']='Dimensión municipal por ejercicio: RENAMU 2019–2026 y universo financiero sin capacidades imputadas para años anteriores. PK ClaveMunicipioAno.'
     tables[1]['description']='Hecho por municipalidad y año. Caja alineada al corte de SISMEPRE; PIM reportado disponible. No se reutilizan capacidades de otro año.'
     for c in tables[1]['columns']:
         c['displayFolder']='Control de calidad' if c['name'].startswith(('Elegible','Revisar')) else ('Periodo y cortes' if c['name'].startswith('MesCorte') or c['name'] in ['Ano','EsParcial','DefinicionRECAUDACION'] else 'Datos de Gold')
@@ -40,7 +40,7 @@ VAR MP = MAX(FactPredialIntegrado[MesCortePresupuesto])
 RETURN IF(A=2026, "2026 PARCIAL · Caja SIAF/SIS hasta mes " & FORMAT(MC,"0") & "; PIM reportado mes " & FORMAT(MP,"0") & ". SIS: insoluto; sin saldos 2026.",
 IF(A=2025,"2025 · Caja anual; SIS mezcla insoluto+reajuste e insoluto. Comparar según definición reportada.",
 IF(A=2017,"2017 · Hay emisión y afectos SISMEPRE; no hay recaudación SIS compatible para I01. Sin RENAMU imputado.",
-IF(A<2022, FORMAT(A,"0") & " · SIAF + SISMEPRE; sin capacidades RENAMU imputadas. Categoría CSV de referencia.",FORMAT(A,"0") & " · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03."))))''','@','Periodo y cortes')
+IF(A<2019, FORMAT(A,"0") & " · SIAF + SISMEPRE; sin capacidades RENAMU imputadas. Categoría CSV de referencia.",FORMAT(A,"0") & " · SIAF + SISMEPRE + RENAMU del mismo año. Personal al 31/03."))))''','@','Periodo y cortes')
     from lectura_exposicion import agregar_medidas
     agregar_medidas(b, tables)
     for m in b['MEASURES']:

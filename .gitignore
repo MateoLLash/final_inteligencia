@@ -7,6 +7,7 @@
 **/.pbi/
 **/.ipynb_checkpoints/
 **/__pycache__/
+/medallion/ejecuciones/*/respaldo_publicacion/
 *.py[cod]
 .venv/
 .env
